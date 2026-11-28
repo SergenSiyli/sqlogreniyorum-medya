@@ -1,0 +1,26 @@
+{
+ "ad": "mizah_where_siz_delete",
+ "seri": "PAZARTESİ MİZAHI",
+ "tema": "koyu",
+ "hesap": "sqlogreniyorum",
+ "slaytlar": [
+  {
+   "tip": "kapak",
+   "ust": "Pazartesi 09:00 😅",
+   "baslik": "Müdür: \"Müşteri tablosu neden *boş?*\"",
+   "alt": "Log: Cuma 17:59, ben:\nDELETE FROM musteri;\nWHERE yazmayı unutmuşum.",
+   "ikonlar": [
+    "calendar",
+    "exploding_head",
+    "wastebasket"
+   ]
+  },
+  {
+   "tip": "son",
+   "baslik": "Bunu yaşayan iş arkadaşını *etiketle*",
+   "metin": "DELETE'ten önce aynı WHERE ile SELECT çalıştır. Her gün SQL için takip et.",
+   "gonder": "Cuma akşamı sorgu yazan arkadaşına gönder 😄",
+   "ikonlar": []
+  }
+ ]
+}

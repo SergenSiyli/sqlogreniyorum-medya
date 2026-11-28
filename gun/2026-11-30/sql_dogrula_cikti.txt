@@ -1,0 +1,8 @@
+tablo: [('Ayşe', 'İstanbul'), ('Can', 'Ankara'), ('Ece', 'İzmir'), ('Mert', 'İstanbul'), ('Deniz', 'Bursa')]
+EKRAN YANLIS: []
+NEDEN (= ile aynı): []
+EKRAN DOGRU: [('Ayşe', 'İstanbul'), ('Can', 'Ankara'), ('Mert', 'İstanbul')]
+EKRAN YORUM: [(2,)]
+GUNAYDIN 2 IN (1,2,3): [(1,)]
+ANKET 3 NOT IN (1,2,NULL): [(None,)]
+GUVENLIK parametreli: [] | yapistirma: [('Ayşe',), ('Can',), ('Ece',), ('Mert',), ('Deniz',)]

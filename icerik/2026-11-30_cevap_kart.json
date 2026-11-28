@@ -1,0 +1,1 @@
+{"ad":"story_2100_cevap_kart","seri":"BUGÜNÜN CEVAPLARI 🎯","tema":"koyu","hesap":"sqlogreniyorum","slaytlar":[{"tip":"kapak","ust":"Anket: SELECT 3 NOT IN (1, 2, NULL)","baslik":"Cevap: *NULL*","alt":"3, NULL'a eşit mi bilinmiyor; NOT IN'de tek NULL sonucu NULL yapar. Günaydın sorusu: A) 1, 2 listede var. Reels sorusu: IN ('İzmir', 'Bursa') → 2 satır (Ece, Deniz)."}]}
