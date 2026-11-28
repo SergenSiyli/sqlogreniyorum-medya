@@ -1,0 +1,19 @@
+29 KASIM PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: yeni doğan panda yavrusu annesinin ~900'de biri (Smithsonian Ulusal Hayvanat Bahçesi)
+soru_hamilelik.png + cevap_hamilelik.png — İlk hamilelikte bebek hareketleri genellikle 16–24. hafta; azalırsa beklemeden doktora (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Doyunca ağzını kapatıp "istemiyorum" demek en geç 6. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Banyo küfüne karşı duştan sonra havalandır (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Alerji yapabilen besinler (yumurta) teker teker, az az; yumurta iyice pişmiş (NHS) — Aren'in yumurta sarısı denemesine bağlanabilir → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Kalıcı halkı olmayan kıta: Antarktika (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Kar kristalleri hemen her zaman altı kollu (NOAA)
+bilgi_2.png — Mavi balina bilinen en büyük hayvan (NOAA Balıkçılık)
+iyi_geceler.png — Yarın için küçük not: 30 Kasım 1835 Mark Twain doğdu (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POSTLAR (Pazar boş gün; Pazartesi post gününde kullanabilirsin):
+secenek_A.png — Eşime küçük bir not: gece ikimiz de uyuyor numarası… "kaybeden yine ben olacağım" (mizah, ETİKETLETİR)
+secenek_B.png — Anne sözlüğü: "Bir dakika" = 15 dk, "Sıcak kahve" = efsane (mizah)
+secenek_C.png — Bunu annene gönder: "Kaç kez kalktığını hiç sormadım. Şimdi biliyorum anne: Her seferinde." (ETİKETLETİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

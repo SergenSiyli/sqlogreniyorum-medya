@@ -222,3 +222,15 @@ SÖZ: 2026-11-27 POST seçenek "Eskiden: 'Cuma akşamı nereye gidiyoruz?' Şimd
 SÖZ: 2026-11-28 POST seçenek "Babama küçük bir not: Bir zamanlar beni omzunda uyuturdun. Şimdi torununu aynı omuzda uyuturken seni izliyorum… En güzel ninni hâlâ sende."
 SÖZ: 2026-11-28 POST seçenek "Annelik Günlüğü · Sayfa 3: 21.10 Uyudu… 21.11 Kapı gıcırdadı. 21.12 Gözler kocaman açık: 'Nereye anne?'"
 SÖZ: 2026-11-28 POST seçenek "Anne olunca anladım ki annem hiç 'Canım istemiyor' demezmiş. Son dilimi bize bırakmak için öyle dermiş."
+2026-11-29 günaydın: yeni doğan panda annesinin ~1/900'ü — Smithsonian Ulusal Hayvanat Bahçesi
+2026-11-29 hamilelik soru-cevap: ilk hareketler genellikle 16–24. hafta, azalırsa beklemeden doktora — NHS
+2026-11-29 bebek soru-cevap: doyunca dudaklarını kapatma en geç 6. ay — CDC
+2026-11-29 temizlik soru-cevap: banyo küfü, duştan sonra pencere/aspiratör — NHS
+2026-11-29 ek gıda soru-cevap: alerjen besinler teker teker, az miktarla; yumurta iyice pişmiş — NHS
+2026-11-29 bilgi soru-cevap: kalıcı halkı olmayan kıta Antarktika — Britannica
+2026-11-29 bilgi kartı: kar kristalleri altı kollu — NOAA
+2026-11-29 bilgi kartı: mavi balina bilinen en büyük hayvan — NOAA Fisheries
+2026-11-29 iyi geceler (küçük not, tarihli): 30 Kasım 1835 Mark Twain doğdu (Missouri, ABD) — Britannica
+SÖZ: 2026-11-29 POST seçenek "Eşime küçük bir not: Gece bebek ağlayınca ikimiz de uyuyor numarası yapıyoruz. Bir gün biri kazanacak… Ama kaybeden yine ben olacağım, biliyorum."
+SÖZ: 2026-11-29 POST seçenek "Anne sözlüğü: 'Bir dakika' = en az on beş dakika. 'Uyudu' = gözlerini kapattı… 'Sıcak kahve' = bir efsane."
+SÖZ: 2026-11-29 POST seçenek "Bunu annene gönder: Ben küçükken geceleri kaç kez kalktığını hiç sormadım. Şimdi biliyorum anne: Her seferinde."
