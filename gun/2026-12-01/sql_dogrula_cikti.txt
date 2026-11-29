@@ -1,0 +1,7 @@
+tablo: [('Ahmet',), ('Ayşe',), ('Ahu',), ('Mehmet',), ('Can',)]
+EKRAN YANLIS: []
+NEDEN (= ile aynı): []
+EKRAN DOGRU: [('Ahmet',), ('Ahu',)]
+EKRAN YORUM %met: [(2,)] [('Ahmet',), ('Mehmet',)]
+GUNAYDIN LIKE % NULL getirir mi: [('Ali',)]
+ANKET 'Kalem' LIKE 'K_l%': [(1,)]

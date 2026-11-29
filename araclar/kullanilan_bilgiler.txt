@@ -73,3 +73,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-11-30 09:00 günaydın: PostgreSQL adı Post-Ingres'ten (Michael Stonebraker, Berkeley); mini soru 2 IN (1,2,3) → 1 (A) — kaynak: postgresql.org, Wikipedia
 2026-11-30 10:15 özel gün: Bilgisayar Güvenliği Günü (30 Kasım, 1988'den beri); SQL injection ' OR '1'='1 vs parametreli sorgu
 2026-11-30 23:00 iyi geceler: Pong 1972 Atari, Allan Alcorn'a alıştırma projesi — kaynak: Wikipedia, Britannica
+2026-12-01 09:00 günaydın: MySQL yunusu Sakila, adı yarışmayla seçildi, örnek veritabanı da Sakila; mini soru LIKE '%' NULL satırı getirmez (B) — kaynak: MySQL, Wikipedia
+2026-12-01 23:00 iyi geceler: Pac-Man 1980 Namco, Toru Iwatani, 'paku paku' — kaynak: Wikipedia, Britannica
