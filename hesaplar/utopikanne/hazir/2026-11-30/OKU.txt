@@ -1,0 +1,20 @@
+30 KASIM PAZARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: imparator penguen babası yumurtayı yaklaşık iki ay ayaklarının üstünde tutar (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte karaciğer ve karaciğer ezmesi yenmez, A vitamini çok yüksek (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Yüzüstüyken kollarıyla kendini yukarı itme en geç 6. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Son tüketim tarihi geçen yiyecek iyi görünse de atılır; "tavsiye edilen tüketim tarihi" kaliteyi gösterir (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Pirinç sütü (pirinç içeceği) 5 yaşından önce verilmez, arsenik (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Everest Nepal–Çin sınırında (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Deniz yıldızlarının beyni yoktur (Smithsonian Okyanus Portalı)
+bilgi_2.png — Tembel hayvanlar tuvalet için yaklaşık haftada bir ağaçtan iner (Smithsonian Ulusal Hayvanat Bahçesi)
+iyi_geceler.png — Yarın için küçük not: 1 Aralık 1955 Rosa Parks, Montgomery (Alabama, ABD) (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+(alya_b2 klasörü başka bir işe ait, dokunulmadı.)
+
+POSTLAR (Pazartesi post günü):
+secenek_A.png — Eşime küçük bir not: "önce bebeğe koşuyorsun… ama ikinci sırada olmak hiç bu kadar güzel olmamıştı" (ETİKETLETİR)
+secenek_B.png — Annelik nedir? Kendi saçını taramayan annenin bebeğin üç tel saçına şekil vermesi (mizah)
+secenek_C.png — Annelere en çok huzur veren şeyler (anne arkadaşına gönderilir)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

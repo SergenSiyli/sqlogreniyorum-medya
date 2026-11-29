@@ -234,3 +234,15 @@ SÖZ: 2026-11-28 POST seçenek "Anne olunca anladım ki annem hiç 'Canım istem
 SÖZ: 2026-11-29 POST seçenek "Eşime küçük bir not: Gece bebek ağlayınca ikimiz de uyuyor numarası yapıyoruz. Bir gün biri kazanacak… Ama kaybeden yine ben olacağım, biliyorum."
 SÖZ: 2026-11-29 POST seçenek "Anne sözlüğü: 'Bir dakika' = en az on beş dakika. 'Uyudu' = gözlerini kapattı… 'Sıcak kahve' = bir efsane."
 SÖZ: 2026-11-29 POST seçenek "Bunu annene gönder: Ben küçükken geceleri kaç kez kalktığını hiç sormadım. Şimdi biliyorum anne: Her seferinde."
+2026-11-30 günaydın: imparator penguen babası yumurtayı ~2 ay ayaklarının üstünde tutar — Britannica
+2026-11-30 hamilelik soru-cevap: karaciğer/karaciğer ezmesi yenmez, A vitamini yüksek — NHS
+2026-11-30 bebek soru-cevap: yüzüstüyken kollarıyla kendini yukarı itme en geç 6. ay — CDC
+2026-11-30 temizlik soru-cevap: son tüketim tarihi geçen yiyecek atılır, TETT kalite — FSA
+2026-11-30 ek gıda soru-cevap: pirinç içeceği 5 yaş altı verilmez (arsenik) — NHS
+2026-11-30 bilgi soru-cevap: Everest Nepal–Çin sınırında — Britannica
+2026-11-30 bilgi kartı: deniz yıldızlarının beyni yok — Smithsonian Okyanus Portalı
+2026-11-30 bilgi kartı: tembel hayvanlar ~haftada bir tuvalet için ağaçtan iner — Smithsonian Ulusal Hayvanat Bahçesi
+2026-11-30 iyi geceler (küçük not, tarihli): 1 Aralık 1955 Rosa Parks, Montgomery (Alabama, ABD) — Britannica
+SÖZ: 2026-11-30 POST seçenek "Eşime küçük bir not: Akşam eve girince önce bebeğe koşuyorsun, biliyorum. Ama ikinci sırada olmak hiç bu kadar güzel olmamıştı."
+SÖZ: 2026-11-30 POST seçenek "Annelik nedir? İki haftadır kendi saçını taramamış bir kadının, bebeğinin üç tel saçına her sabah özenle şekil vermesi."
+SÖZ: 2026-11-30 POST seçenek "Annelere en çok huzur veren şeyler: Bebeğin kendi kendine uyuması, çayın sıcakken içilmesi, beş dakikalık sessiz duş, 'Sen dinlen, ben hallederim' diyen bir ses."
