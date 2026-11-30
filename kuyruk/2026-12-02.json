@@ -1,0 +1,56 @@
+[
+ {
+  "id": "2026-12-02_0900_story_gunaydin_v5",
+  "hedef": "2026-12-02T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-02_1230_carousel_kopya_fonksiyon",
+  "hedef": "2026-12-02T12:30",
+  "tur": "CAROUSEL",
+  "medya": [
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_01.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_02.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_03.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_04.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_05.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_06.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_07.jpg",
+   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_08.jpg"
+  ],
+  "aciklama": "COUNT(*) 5 dedi, COUNT(tutar) 4. Fark tek bir NULL 📌\n📩 SQL öğrenen arkadaşına gönder.\n\nEn çok kullanılan 10 SQL fonksiyonu, tek tabloyla:\n1-2) COUNT, SUM: COUNT(sütun) NULL'u saymaz.\n3) AVG: NULL'u yok sayar (545 / 4 = 136.25).\n4-5) MIN, MAX\n6-7) ROUND, COALESCE: NULL'u 0'a çevir, AVG 109 olur.\n8-10) LENGTH, SUBSTR, CAST\n\nEn çok hangisini kullanıyorsun? Yorumlara yaz 👇\n🔖 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat #sqlmülakat #veritabanı"
+ },
+ {
+  "id": "2026-12-02_1300_story_anket_v5",
+  "hedef": "2026-12-02T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-02_1800_reel_30gun_gun9_is_null",
+  "hedef": "2026-12-02T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/reel_30gun_sql_gun09_is_null.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/reel_30gun_sql_gun09_is_null_kapak.png",
+  "aciklama": "Telefonu boş olanları istedim, 0 satır geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 9/30: IS NULL. Her gün 18:00'de yeni gün, takip et.\n\nWHERE telefon = NULL → 0 satır. Çünkü NULL bir değer değil, \"bilinmiyor\" demek: NULL = NULL bile doğru değil, NULL döner. WHERE yalnız doğru olan satırları alır.\n\nDoğrusu: WHERE telefon IS NULL; → Can, Mert.\nKural: NULL'a = değil, IS NULL yazılır.\n\nSoru: Aynı tabloda WHERE telefon IS NOT NULL kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 10/30: BETWEEN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #null"
+ },
+ {
+  "id": "2026-12-02_1805_story_duyuru_gun9",
+  "hedef": "2026-12-02T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-02_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-02T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-02_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-02T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_2300_iyigeceler_v5.png"
+ }
+]
