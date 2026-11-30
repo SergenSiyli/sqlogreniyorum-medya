@@ -1,0 +1,19 @@
+1 ARALIK SALI — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: dişi deniz kaplumbağaları yumurtlamak için çoğunlukla doğdukları sahile döner (NOAA)
+soru_hamilelik.png + cevap_hamilelik.png — Yerden bir şey kaldırırken dizleri bük, sırtı düz tut (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Yemeği parmaklarıyla kendine çekme (tırmıklama) en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Pişmiş yemek yalnızca bir kez yeniden ısıtılır (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — 1 yaş altı içecek: anne sütü/mama ve su; meyve suyu ve çay yok (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Güneş'e en yakın gezegen Merkür (NASA) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Türkiye'de doğup denize dökülen en uzun nehir Kızılırmak (Britannica)
+bilgi_2.png — Kahve çekirdeği aslında kiraza benzeyen bir meyvenin tohumu (Britannica)
+iyi_geceler.png — Yarın için küçük not: 2 Aralık 1971 Birleşik Arap Emirlikleri kuruldu (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POSTLAR (Salı Reels günü; seçenekler saklanır, Çarşamba post gününde de kullanılabilir):
+secenek_A.png — Hoş geldin Aralık: "Bu ay dileğim büyük değil: bebek uyuyunca ben de uyuyabileyim." (mizah + anne arkadaşını ETİKETLETİR; bugün paylaşılırsa en iyisi)
+secenek_B.png — Anneme küçük bir not: ninnilerin sözleri oğlumu uyuturken kendiliğinden geldi (ETİKETLETİR)
+secenek_C.png — Bebekle "hızlıca" dışarı çıkmak: 45 dk hazırlık, 5 dk market (mizah)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

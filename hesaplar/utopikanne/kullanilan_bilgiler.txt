@@ -246,3 +246,15 @@ SÖZ: 2026-11-29 POST seçenek "Bunu annene gönder: Ben küçükken geceleri ka
 SÖZ: 2026-11-30 POST seçenek "Eşime küçük bir not: Akşam eve girince önce bebeğe koşuyorsun, biliyorum. Ama ikinci sırada olmak hiç bu kadar güzel olmamıştı."
 SÖZ: 2026-11-30 POST seçenek "Annelik nedir? İki haftadır kendi saçını taramamış bir kadının, bebeğinin üç tel saçına her sabah özenle şekil vermesi."
 SÖZ: 2026-11-30 POST seçenek "Annelere en çok huzur veren şeyler: Bebeğin kendi kendine uyuması, çayın sıcakken içilmesi, beş dakikalık sessiz duş, 'Sen dinlen, ben hallederim' diyen bir ses."
+2026-12-01 günaydın: dişi deniz kaplumbağaları yumurtlamak için çoğunlukla doğdukları sahile döner — NOAA Fisheries
+2026-12-01 hamilelik soru-cevap: yerden kaldırırken dizleri bük, sırtı düz tut, ağır yükten kaçın — NHS
+2026-12-01 bebek soru-cevap: yemeği parmaklarıyla kendine çekme (tırmıklama) en geç 9. ay — CDC
+2026-12-01 temizlik soru-cevap: pişmiş yemek yalnızca bir kez yeniden ısıtılır — FSA
+2026-12-01 ek gıda soru-cevap: 1 yaş altı içecek anne sütü/mama ve su (6. aydan bardakla), meyve suyu/çay yok — NHS
+2026-12-01 bilgi soru-cevap: Güneş'e en yakın gezegen Merkür, en küçük gezegen — NASA
+2026-12-01 bilgi kartı: Türkiye'de doğup denize dökülen en uzun nehir Kızılırmak — Britannica
+2026-12-01 bilgi kartı: kahve çekirdeği kiraza benzer meyvenin tohumu — Britannica
+2026-12-01 iyi geceler (küçük not, tarihli): 2 Aralık 1971 Birleşik Arap Emirlikleri kuruldu — Britannica
+SÖZ: 2026-12-01 POST seçenek "Hoş geldin Aralık: Bu ay dileğim büyük değil: bebek uyuyunca ben de uyuyabileyim."
+SÖZ: 2026-12-01 POST seçenek "Anneme küçük bir not: Ninnilerinin sözlerini unuttum sanıyordum anne. Oğlumu uyuturken hepsi kendiliğinden geldi. Meğer hepsini kalbime yazmışsın."
+SÖZ: 2026-12-01 POST seçenek "Bebekle 'hızlıca' dışarı çıkmak: Hazırlık 45 dakika. Bez çantası 1 dolu valiz. Yolda uyuyan bebek 1. Marketteki süre 5 dakika."
