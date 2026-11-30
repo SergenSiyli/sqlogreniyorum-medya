@@ -17,7 +17,7 @@
   "tur": "REEL",
   "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f92a42c73c648a77ce4c8ebf9f427fd880bcb1c0/gun/2026-12-01/reel_30gun_sql_gun08_like.mp4",
   "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f92a42c73c648a77ce4c8ebf9f427fd880bcb1c0/gun/2026-12-01/reel_30gun_sql_gun08_like_kapak.png",
-  "aciklama": "30 Günde SQL · Gün 8/30: LIKE. Ah ile başlayanları istedim, 0 satır geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\nHer gün 18:00'de yeni gün, takip et.\n\nWHERE ad LIKE 'Ah' → 0 satır. Çünkü joker yok: LIKE 'Ah' tam olarak 'Ah' adını arar, yani ad = 'Ah' gibi çalışır. Adı tam 'Ah' olan kimse yok.\n\nDoğrusu: WHERE ad LIKE 'Ah%'; → Ahmet, Ahu.\nKural: % = 'arkası ne olursa'. _ ise tam bir karakter.\n\nSoru: Aynı tabloda WHERE ad LIKE '%met' kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 9/30: IS NULL.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #like"
+  "aciklama": "Ah ile başlayanları istedim, 0 satır geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\n30 Günde SQL · Gün 8/30: LIKE. Her gün 18:00'de yeni gün, takip et.\n\nWHERE ad LIKE 'Ah' → 0 satır. Çünkü joker yok: LIKE 'Ah' tam olarak 'Ah' adını arar, yani ad = 'Ah' gibi çalışır. Adı tam 'Ah' olan kimse yok.\n\nDoğrusu: WHERE ad LIKE 'Ah%'; → Ahmet, Ahu.\nKural: % = 'arkası ne olursa'. _ ise tam bir karakter.\n\nSoru: Aynı tabloda WHERE ad LIKE '%met' kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 9/30: IS NULL.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #like"
  },
  {
   "id": "2026-12-01_1805_story_duyuru_gun8",
