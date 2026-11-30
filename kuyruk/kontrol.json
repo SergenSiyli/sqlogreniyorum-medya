@@ -1,16 +1,16 @@
 {
- "zaman": "2026-11-30T07:33:41+03:00",
+ "zaman": "2026-11-30T21:49:16+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
   "id": "17841460768999553",
-  "media_count": 120,
+  "media_count": 123,
   "username": "sqlogreniyorum"
  },
  "kota": {
   "data": [
    {
-    "quota_usage": 6,
+    "quota_usage": 8,
     "config": {
      "quota_total": 100,
      "quota_duration": 86400
@@ -20,14 +20,6 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_0900_gunaydin_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_1015_bilgisayar_guvenligi_gunu_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/mizah_where_siz_delete_01.jpg": "image/jpeg",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/mizah_where_siz_delete_02.jpg": "image/jpeg",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/reel_30gun_sql_gun07_in.mp4": "video/mp4",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_2100_cevap_kart_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4005e71dd688abdbe2c85535d1c1af4a184eb5a2/gun/2026-11-30/story_2300_iyigeceler_v5.png": "image/png"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_0900_gunaydin_v5.png,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_01.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_02.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_03.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_04.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_05.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_06.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_07.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/kopya_fonksiyon_08.jpg,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_1300_anket_v5.png,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/reel_30gun_sql_gun09_is_null.mp4,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_1805_duyuru_v5.png,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_2100_cevap_kart_v5.png,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/story_2300_iyigeceler_v5.png,https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f4777cfec39f62ffcc3b370fc1c7740597c93754/gun/2026-12-02/reel_30gun_sql_gun09_is_null_kapak.png": "HATA HTTP Error 400: Bad Request"
  }
 }
