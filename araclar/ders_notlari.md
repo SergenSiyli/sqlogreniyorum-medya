@@ -57,3 +57,5 @@ Biçim: tarih · sorun · neden · kalıcı çözüm · sorumlu rol
 - 2026-11-28 (sabah nöbeti) · 19-26 Kasım net +9 takipçi, 26 Kasım net -2; Gün 3-4 Reels 152-214 erişim, kayıt 0-1 (Gün 1-2: ~1.150, 10 kayıt) · Kanca izleyicinin kendi tek karakterlik hatası + şok sonuç (0 satır / tek sütun) olmaktan çıktı; veri tasarımı (TEXT fiyat) ve belirsiz sıralama gibi 'benim başıma gelmez' hatalara kaydı · Seri konusunun içinden HER ZAMAN yeni başlayanın yazacağı yazım hatası + dramatik sonuç seç (Gün 7: IN tırnak → 0 satır) · Metin Yazarı
 
 - 2026-11-29 (sabah nöbeti) · 21-27 Kasım net +7 takipçi; Gün 5 DISTINCT 3 sn %29 (serinin en düşüğü), 144 erişim, 0 paylaşım/kayıt; Gün 1-2 ~1.150 · İlk kare okuma yükü: Gün 3-6 ilk karelerinde ~25-35 kelime (3 satır başlık + 3-4 satır kod + 2 satır sonuç + alt not), Gün 1-2'de ~12-15 · Seri şablonu her gün yeni bilgi satırı ekleyerek şişti, kimse kelime sayısını ölçmedi · İlk kare ≤15 kelime, kod ≤2 satır, sonuç tek satır; KK ilk karenin kelimesini sayar.
+
+- 2026-11-30 (gece) · kontrol modunda inputs[ek] virgülle ayrılınca tüm liste tek URL sayıldı (HTTP 400) · Workflow ek'i kabuk argümanı olarak böler · URL'ler BOŞLUKLA ayrılır · Yayın
