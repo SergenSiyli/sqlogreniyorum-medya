@@ -1,0 +1,19 @@
+2 ARALIK ÇARŞAMBA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bir filin hortumunda yaklaşık 40.000 kas bulunur (Smithsonian Ulusal Hayvanat Bahçesi, ABD)
+soru_hamilelik.png + cevap_hamilelik.png — 4 saatten uzun yolculukta bol su iç, ara ara yürü (pıhtı riski) (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Tanımadıklarından çekinme en geç 9. ay, normal gelişim (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Çiğ yumurta kırdıktan sonra elleri sabunla yıka, tezgâhı sil (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Bal kabağı/patates püresini buz kalıbında dondur, çözüleni yeniden dondurma (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Türkiye'nin en yüksek dağı Ağrı Dağı (~5.137 m) (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Botanikte muz üzümsü meyvedir, çilek değildir (Britannica)
+bilgi_2.png — Develer hörgüçlerinde su değil yağ depolar (San Diego Hayvanat Bahçesi)
+iyi_geceler.png — Yarın için küçük not: 3 Aralık Dünya Engelliler Günü (BM, 1992)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POSTLAR (Çarşamba post günü):
+secenek_A.png — Kayınvalideme küçük bir not: "Bir zamanlar sen de gece gece bir oğul uyuttun. Şimdi ben uyuturken seni çok daha iyi anlıyorum." (ETİKETLETİR)
+secenek_B.png — Ek gıdaya başlayınca öğrendim: bal kabağı püresi duvara da çok yakışıyormuş (mizah; Çarşamba için önerimiz)
+secenek_C.png — Bunu duymaya ihtiyacı olan bir anneye: "Mükemmel bir anne olmak zorunda değilsin. O küçük kalp zaten seni seçti." (ETİKETLETİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

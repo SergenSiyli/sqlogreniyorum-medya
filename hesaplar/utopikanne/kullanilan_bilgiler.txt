@@ -258,3 +258,15 @@ SÖZ: 2026-11-30 POST seçenek "Annelere en çok huzur veren şeyler: Bebeğin k
 SÖZ: 2026-12-01 POST seçenek "Hoş geldin Aralık: Bu ay dileğim büyük değil: bebek uyuyunca ben de uyuyabileyim."
 SÖZ: 2026-12-01 POST seçenek "Anneme küçük bir not: Ninnilerinin sözlerini unuttum sanıyordum anne. Oğlumu uyuturken hepsi kendiliğinden geldi. Meğer hepsini kalbime yazmışsın."
 SÖZ: 2026-12-01 POST seçenek "Bebekle 'hızlıca' dışarı çıkmak: Hazırlık 45 dakika. Bez çantası 1 dolu valiz. Yolda uyuyan bebek 1. Marketteki süre 5 dakika."
+2026-12-02 günaydın: fil hortumunda ~40.000 kas — Smithsonian Ulusal Hayvanat Bahçesi
+2026-12-02 hamilelik soru-cevap: 4 saatten uzun yolculukta su iç, ara ara yürü, pıhtı riski — NHS
+2026-12-02 bebek soru-cevap: tanımadıklarından çekinme/anneye sarılma en geç 9. ay — CDC
+2026-12-02 temizlik soru-cevap: çiğ yumurtaya dokunduktan sonra el yıka, tezgâhı sil (salmonella) — FSA
+2026-12-02 ek gıda soru-cevap: püreyi buz kalıbında dondur, buzdolabında çözdür, yeniden dondurma — NHS Start for Life
+2026-12-02 bilgi soru-cevap: Türkiye'nin en yüksek dağı Ağrı Dağı ~5.137 m — Britannica
+2026-12-02 bilgi kartı: botanikte muz üzümsü meyve, çilek değil — Britannica
+2026-12-02 bilgi kartı: deve hörgücünde yağ depolar, su değil — San Diego Hayvanat Bahçesi
+2026-12-02 iyi geceler (küçük not, özel gün): 3 Aralık Dünya Engelliler Günü, BM 1992 — Birleşmiş Milletler
+SÖZ: 2026-12-02 POST seçenek "Kayınvalideme küçük bir not: Bir zamanlar sen de gece gece bir oğul uyuttun. Şimdi ben uyuturken seni çok daha iyi anlıyorum. Bana en güzel hediyeyi sen verdin."
+SÖZ: 2026-12-02 POST seçenek "Ek gıdaya başlayınca öğrendim: Bal kabağı püresi kaşığa, önlüğe, mama sandalyesine… ve duvara da çok yakışıyormuş."
+SÖZ: 2026-12-02 POST seçenek "Bunu duymaya ihtiyacı olan bir anneye: Mükemmel bir anne olmak zorunda değilsin. O küçük kalp zaten seni seçti."
