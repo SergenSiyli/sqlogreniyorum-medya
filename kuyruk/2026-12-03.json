@@ -1,0 +1,46 @@
+[
+ {
+  "id": "2026-12-03_0900_story_gunaydin_v5",
+  "hedef": "2026-12-03T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-03_1015_story_ozel_gun_dunya_engelliler_gunu",
+  "hedef": "2026-12-03T10:15",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_1015_dunya_engelliler_gunu_v5.png"
+ },
+ {
+  "id": "2026-12-03_1300_story_anket_v5",
+  "hedef": "2026-12-03T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-03_1800_reel_30gun_gun10_between",
+  "hedef": "2026-12-03T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/reel_30gun_sql_gun10_between.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/reel_30gun_sql_gun10_between_kapak.png",
+  "aciklama": "50-100 TL arası ürünleri istedim, 0 satır geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 10/30: BETWEEN. Her gün 18:00'de yeni gün, takip et.\n\nWHERE fiyat BETWEEN 100 AND 50 → 0 satır. Çünkü SQL bunu fiyat >= 100 AND fiyat <= 50 diye okur: hem 100 ve üstü hem 50 ve altı olan sayı yok.\n\nDoğrusu: WHERE fiyat BETWEEN 50 AND 100; → Kulaklık, Mouse, Hoparlör.\nKural: BETWEEN'de küçük sayı önce yazılır; iki sınır da dahildir.\n\nSoru: Aynı tabloda WHERE fiyat NOT BETWEEN 50 AND 100 kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 11/30: COUNT.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #between"
+ },
+ {
+  "id": "2026-12-03_1805_story_duyuru_gun10",
+  "hedef": "2026-12-03T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-03_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-03T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-03_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-03T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/story_2300_iyigeceler_v5.png"
+ }
+]
