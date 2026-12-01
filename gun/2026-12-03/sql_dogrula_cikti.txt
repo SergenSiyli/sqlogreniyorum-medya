@@ -1,0 +1,7 @@
+tablo: [('Kulaklık', 80), ('Mouse', 50), ('Klavye', 120), ('Kablo', 30), ('Hoparlör', 100)]
+EKRAN YANLIS: []
+NEDEN (100<=fiyat AND fiyat<=50): []
+EKRAN DOGRU: [('Kulaklık',), ('Mouse',), ('Hoparlör',)]
+YORUM NOT BETWEEN: [(2,)] [('Klavye',), ('Kablo',)]
+GUNAYDIN 5 BETWEEN 1 AND 5: [(1,)]
+ANKET NULL BETWEEN 1 AND 5: [(None,)]

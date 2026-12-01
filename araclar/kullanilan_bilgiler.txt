@@ -77,3 +77,6 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-01 23:00 iyi geceler: Pac-Man 1980 Namco, Toru Iwatani, 'paku paku' — kaynak: Wikipedia, Britannica
 2026-12-02 09:00 günaydın: SQLite dünyada en çok kullanılan veritabanı motoru, 1 trilyondan fazla veritabanı kullanımda; mini soru NULL'ları da sayan COUNT(*) (A) — kaynak: sqlite.org
 2026-12-02 23:00 iyi geceler: Minecraft ilk sürümü 17 Mayıs 2009, Markus 'Notch' Persson, Java — kaynak: PC Gamer, Red Bull
+2026-12-03 09:00 günaydın: MongoDB adı 'humongous' (devasa) kelimesinden; mini soru 5 BETWEEN 1 AND 5 → 1 (A) — kaynak: mongodb.com
+2026-12-03 10:15 özel gün: Dünya Engelliler Günü (BM, 1992'den beri); erişilebilirlik: alt metin, yalnız renge güvenme, klavye
+2026-12-03 23:00 iyi geceler: Mario'nun ilk adı Jumpman (Donkey Kong 1981, Shigeru Miyamoto) — kaynak: Nintendo, Wikipedia
