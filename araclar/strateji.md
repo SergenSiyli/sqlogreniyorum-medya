@@ -287,3 +287,6 @@ TEK DEĞİŞİKLİK (bu gece üretilen 29 Kasım 18:00 Gün 6/30 AND/OR Reels'in
 
 ### KİLİT 25 Kasım (Sergen onayı: "bu taktiği bozma, her gün aynısını yap"):
 24 Kasım gecesi ~+7 takipçi (Sergen'in gözlemi). Kazanan formül = "30 GÜNDE SQL Gün N/30" serisi, aynen korunur: her gün TEK Reels 18:00, karanlık kod editörü şablonu, "GÜN N/30" kapak, ilk saniyede hata/tuzak (yanlış sonuç kırmızı), sqlite3 ile doğrulanmış örnek, ≤19 sn, 18:05 duyuru story + 21:00 cevap story + 23:00 iyi geceler "Yarın Gün N+1". Format, saat, şablon, ritim DEĞİŞMEZ. İzinli tek ekleme: sabah nöbetinin "arkadaşınla 30 gün" gönderme çağrısı (son sahne + açıklama ilk satırı). Başka deney yok; 1 Aralık ölçümüne kadar sabit.
+
+## 🔒 KARAR 2 Aralık 10:31 (Sergen onayı): POST/KARUSEL YOK
+sqlogreniyorum'da post ve karusel (Kopya Kâğıdı, mizah postu vb.) ÜRETİLMEZ ve kuyruğa KONMAZ. Gerekçe: karuseller/postlar sürekli 72-82 erişim, 0 paylaşım, 0 takipçi. Tüm emek günlük 18:00 Reels'e (30 Günde SQL) + story'lere. 2 Aralık 12:30 Kopya Kâğıdı #4 kuyruktan çıkarıldı.
