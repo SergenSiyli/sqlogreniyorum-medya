@@ -270,3 +270,15 @@ SÖZ: 2026-12-01 POST seçenek "Bebekle 'hızlıca' dışarı çıkmak: Hazırl�
 SÖZ: 2026-12-02 POST seçenek "Kayınvalideme küçük bir not: Bir zamanlar sen de gece gece bir oğul uyuttun. Şimdi ben uyuturken seni çok daha iyi anlıyorum. Bana en güzel hediyeyi sen verdin."
 SÖZ: 2026-12-02 POST seçenek "Ek gıdaya başlayınca öğrendim: Bal kabağı püresi kaşığa, önlüğe, mama sandalyesine… ve duvara da çok yakışıyormuş."
 SÖZ: 2026-12-02 POST seçenek "Bunu duymaya ihtiyacı olan bir anneye: Mükemmel bir anne olmak zorunda değilsin. O küçük kalp zaten seni seçti."
+2026-12-03 günaydın: geriye doğru uçabilen tek kuşlar kolibriler — Smithsonian Göçmen Kuşlar Merkezi
+2026-12-03 hamilelik soru-cevap: mide yanması az ve sık ye, yatarken baş-omuz yüksek, ilaç için danış — NHS
+2026-12-03 bebek soru-cevap: dudaklarla "pırt" sesi/ciyaklama/sırayla ses en geç 6. ay — CDC
+2026-12-03 temizlik soru-cevap: çiğ et buzdolabı en alt raf, kapalı kap — FSA
+2026-12-03 ek gıda soru-cevap: ilk aylarda ana besin anne sütü/mama, püreler tat öğrenmek için — NHS Start for Life
+2026-12-03 bilgi soru-cevap: Türkiye'nin en büyük gölü Van Gölü, tuzlu-sodalı — Britannica
+2026-12-03 bilgi kartı: Satürn sudan daha az yoğun tek gezegen — NASA
+2026-12-03 bilgi kartı: kar leoparları kükreyemez — Snow Leopard Trust
+2026-12-03 iyi geceler (küçük not, tarihli): 4 Aralık 1875 Rilke Prag'da (Çekya) doğdu — Britannica
+SÖZ: 2026-12-03 POST seçenek "Kendime küçük bir not: Bulaşıklar bitmedi, çamaşırlar katlanmadı. Ama bugün bir bebek bana bakıp güldü. Bugün yeterince iyiydin."
+SÖZ: 2026-12-03 POST seçenek "Çantam: Eskiden ruj, parfüm, kulaklık. Bugün bez, ıslak mendil, yedek body… ve nereden çıktığı belli olmayan bir kaşık."
+SÖZ: 2026-12-03 POST seçenek "Bunu bir anne arkadaşına gönder: Evine dağınık hâliyle girebildiğim, 'Kusura bakma' demeden kahve içtiğim arkadaşım… İyi ki varsın."
