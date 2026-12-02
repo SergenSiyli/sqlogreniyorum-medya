@@ -21,8 +21,8 @@
   "id": "2026-12-04_1800_reel_30gun_gun11_count",
   "hedef": "2026-12-04T18:00",
   "tur": "REEL",
-  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@dc8a6d1444cd0d99d5a5041c759aecad89de6f6f/gun/2026-12-04/reel_30gun_sql_gun11_count.mp4",
-  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@dc8a6d1444cd0d99d5a5041c759aecad89de6f6f/gun/2026-12-04/reel_30gun_sql_gun11_count_kapak.png",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@9f94fa69ef7cc95c6e14a0be58dba1f74b408126/gun/2026-12-04/reel_30gun_sql_gun11_count.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@9f94fa69ef7cc95c6e14a0be58dba1f74b408126/gun/2026-12-04/reel_30gun_sql_gun11_count_kapak.png",
   "aciklama": "Kargolanmayan siparişleri saydım, 0 geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 11/30: COUNT. Her gün 18:00'de yeni gün, takip et.\n\nSELECT COUNT(kargo) ... WHERE kargo IS NULL → 0. Çünkü COUNT(sütun) yalnız NULL olmayan değerleri sayar; WHERE'den kalan 2 satırın ikisinde de kargo NULL.\n\nDoğrusu: SELECT COUNT(*) FROM siparis WHERE kargo IS NULL; → 2.\nKural: COUNT(*) satırları sayar, COUNT(sütun) dolu değerleri.\n\nSoru: Aynı tabloda SELECT COUNT(kargo) FROM siparis; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 12/30: SUM.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #count"
  },
  {

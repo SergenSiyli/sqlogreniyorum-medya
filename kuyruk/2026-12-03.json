@@ -21,8 +21,8 @@
   "id": "2026-12-03_1800_reel_30gun_gun10_between",
   "hedef": "2026-12-03T18:00",
   "tur": "REEL",
-  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/reel_30gun_sql_gun10_between.mp4",
-  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f9b904e88dcf06c4293917f4eb915b90dd5241f2/gun/2026-12-03/reel_30gun_sql_gun10_between_kapak.png",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@9f94fa69ef7cc95c6e14a0be58dba1f74b408126/gun/2026-12-03/reel_30gun_sql_gun10_between.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@9f94fa69ef7cc95c6e14a0be58dba1f74b408126/gun/2026-12-03/reel_30gun_sql_gun10_between_kapak.png",
   "aciklama": "50-100 TL arası ürünleri istedim, 0 satır geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 10/30: BETWEEN. Her gün 18:00'de yeni gün, takip et.\n\nWHERE fiyat BETWEEN 100 AND 50 → 0 satır. Çünkü SQL bunu fiyat >= 100 AND fiyat <= 50 diye okur: hem 100 ve üstü hem 50 ve altı olan sayı yok.\n\nDoğrusu: WHERE fiyat BETWEEN 50 AND 100; → Kulaklık, Mouse, Hoparlör.\nKural: BETWEEN'de küçük sayı önce yazılır; iki sınır da dahildir.\n\nSoru: Aynı tabloda WHERE fiyat NOT BETWEEN 50 AND 100 kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 11/30: COUNT.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #between"
  },
  {

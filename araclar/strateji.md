@@ -291,3 +291,6 @@ TEK DEĞİŞİKLİK (bu gece üretilen 29 Kasım 18:00 Gün 6/30 AND/OR Reels'in
 
 ## 🔒 KARAR 2 Aralık 10:31 (Sergen onayı): POST/KARUSEL YOK
 sqlogreniyorum'da post ve karusel (Kopya Kâğıdı, mizah postu vb.) ÜRETİLMEZ ve kuyruğa KONMAZ. Gerekçe: karuseller/postlar sürekli 72-82 erişim, 0 paylaşım, 0 takipçi. Tüm emek günlük 18:00 Reels'e (30 Günde SQL) + story'lere. 2 Aralık 12:30 Kopya Kâğıdı #4 kuyruktan çıkarıldı.
+
+## 🔒 KURAL 2 Aralık 21:50 (izleyici yorumu "çok hızlı geçiyorsun, okuyamıyor" + Sergen/Melike onayı): YAVAŞ OKUNUR TEMPO
+Sahne süreleri: kanca ≥4,6 sn, NEDEN ≥9,8 sn, DOĞRUSU ≥8,8 sn (toplam ~23 sn; eski 3,2/6,8/6,0 = 16 sn YASAK). Kural: her sahnedeki yazı, kelime başına ≥0,35 sn + 1,5 sn tampon kadar ekranda kalır. Gün 10 (3 Aralık) ve Gün 11 (4 Aralık) bu tempoya göre yeniden üretildi. Sabah nöbeti 5-6 Aralık'ta izlenme süresi ve 3 sn oranını eski tempoyla kıyaslar.
