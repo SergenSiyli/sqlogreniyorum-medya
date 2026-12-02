@@ -1,0 +1,7 @@
+tablo: [(101, 'TR123'), (102, None), (103, 'TR456'), (104, None), (105, 'TR789')]
+EKRAN YANLIS: [(0,)]
+NEDEN (WHERE sonrası satırlar): [(102, None), (104, None)]
+EKRAN DOGRU: [(2,)]
+YORUM COUNT(kargo) tum tablo: [(3,)]
+GUNAYDIN COUNT(NULL): [(0,)]
+ANKET COUNT('SQL'): [(1,)]
