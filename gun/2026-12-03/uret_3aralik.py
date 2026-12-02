@@ -47,5 +47,5 @@ def s_dogru(d, t):
         pill(d, (70, yy + 220), "1 kişiye gönder →", fill=YELLOW, size=50)
 
 
-sc = [(3.2, s_hook), (6.8, s_neden), (6.0, s_dogru)]
+sc = [(4.6, s_hook), (9.8, s_neden), (8.8, s_dogru)]  # 2 Aralık: okunabilirlik, yavaşlatıldı (izleyici yorumu)
 print(reel("reel_30gun_sql_gun10_between", sc, D, seed=101))
