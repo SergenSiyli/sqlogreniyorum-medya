@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0, "/home/claude/sqlogreniyorum-medya/araclar")
 from uretim import story_card
 from brand import PINK
-print(story_card("/home/claude/sqlogreniyorum-medya/gun/2026-12-05/story_1015_kadin_haklari_gunu_v5.png",
+print(story_card("/home/claude/sqlogreniyorum-medya/gun/2026-12-05/story_1015_ozelgun_kadin_v5.png",
     "5 ARALIK · DÜNYA KADIN HAKLARI GÜNÜ",
     "Kodun ve verinin [kadınlarına]",
     ["5 Aralık 1934'te Türkiye'de kadınlar milletvekili seçme ve seçilme hakkını kazandı.",
