@@ -282,3 +282,15 @@ SÖZ: 2026-12-02 POST seçenek "Bunu duymaya ihtiyacı olan bir anneye: Mükemme
 SÖZ: 2026-12-03 POST seçenek "Kendime küçük bir not: Bulaşıklar bitmedi, çamaşırlar katlanmadı. Ama bugün bir bebek bana bakıp güldü. Bugün yeterince iyiydin."
 SÖZ: 2026-12-03 POST seçenek "Çantam: Eskiden ruj, parfüm, kulaklık. Bugün bez, ıslak mendil, yedek body… ve nereden çıktığı belli olmayan bir kaşık."
 SÖZ: 2026-12-03 POST seçenek "Bunu bir anne arkadaşına gönder: Evine dağınık hâliyle girebildiğim, 'Kusura bakma' demeden kahve içtiğim arkadaşım… İyi ki varsın."
+2026-12-04 günaydın: koalalar günde 18–22 saat uyuyabilir (okaliptüs az enerji) — San Diego Hayvanat Bahçesi
+2026-12-04 hamilelik soru-cevap: burun tıkanıklığı sık, hormonlar iç zarı şişirir, sprey/ilaç öncesi danış — NHS
+2026-12-04 bebek soru-cevap: başparmak + işaret parmağıyla küçük yiyecek tutma en geç 12. ay — CDC
+2026-12-04 temizlik soru-cevap: açılmış konserve kapaklı kaba aktarılıp buzdolabına — FSA
+2026-12-04 ek gıda soru-cevap: kılıç balığı/köpek balığı bebeğe verilmez (cıva), balık iyi pişmiş, kılçıksız — NHS
+2026-12-04 bilgi soru-cevap: en büyük organ deri, en büyük iç organ karaciğer — Britannica
+2026-12-04 bilgi kartı: patatesin anavatanı And Dağları (Peru-Bolivya) — Uluslararası Patates Merkezi
+2026-12-04 bilgi kartı: Mars'ta gün batımı mavi — NASA
+2026-12-04 iyi geceler (küçük not, tarihli): 5 Aralık 1934 Türkiye'de kadınlara seçme ve seçilme hakkı — TBMM
+SÖZ: 2026-12-04 POST seçenek "Bunu teyzesine ya da halasına gönder: Ben bütün gün şarkı söylüyorum, dans ediyorum… Sen bir kere 'Cee!' diyorsun, kahkahaları sen topluyorsun."
+SÖZ: 2026-12-04 POST seçenek "Hafta sonu gerçekleri: Babası: 'Sen dinlen, ben bakarım.' 3 dakika sonra: 'Anneee, bu neden ağlıyor?'"
+SÖZ: 2026-12-04 POST seçenek "Oğluma küçük bir not: Bir gün kucağıma sığmayacak kadar büyüyeceksin. O yüzden bugün sana biraz daha uzun sarılıyorum."

@@ -1,0 +1,19 @@
+4 ARALIK CUMA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: koalalar günde 18–22 saat uyuyabilir (San Diego Hayvanat Bahçesi, ABD)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte burun tıkanıklığı sık, sebep hormonlar; sprey/ilaç öncesi doktora/eczacıya danış (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Minik lokmayı başparmak + işaret parmağıyla tutma en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Açılan konservenin kalanı kapaklı kaba aktarılıp buzdolabına (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Kılıç balığı ve köpek balığı bebeğe verilmez (cıva); diğer balıklar iyice pişmiş, kılçıksız (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Vücudun en büyük organı deri, en büyük iç organ karaciğer (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Patatesin anavatanı And Dağları, Peru-Bolivya (Uluslararası Patates Merkezi)
+bilgi_2.png — Mars'ta gün batımı mavi görünür (NASA)
+iyi_geceler.png — Yarın için küçük not: 5 Aralık 1934 Türkiye'de kadınlara seçme ve seçilme hakkı (TBMM)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POSTLAR (Cuma post günü):
+secenek_A.png — Bunu teyzesine ya da halasına gönder: "Ben bütün gün şarkı söylüyorum… Sen bir kere 'Cee!' diyorsun, kahkahaları sen topluyorsun." (ETİKETLETİR + tatlı mizah; bugün için önerimiz)
+secenek_B.png — Hafta sonu gerçekleri: "Sen dinlen, ben bakarım." 3 dk sonra: "Anneee, bu neden ağlıyor?" (mizah, eşe etiket)
+secenek_C.png — Oğluma küçük bir not: "Bir gün kucağıma sığmayacak kadar büyüyeceksin…" (duygusal, oğlan annelerine gönderilir)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
