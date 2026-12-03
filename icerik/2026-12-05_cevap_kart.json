@@ -1,0 +1,1 @@
+{"ad": "story_2100_cevap_kart", "seri": "BUGÜNÜN CEVAPLARI 🎯", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Anket: 1, NULL, 2 → SUM(x)", "baslik": "Cevap: *3*", "alt": "SUM NULL'ları atlar: 1 + 2 = 3. Günaydın sorusu: B) NULL, hiç satır yoksa SUM 0 değil NULL döner. Reels sorusu: SUM(tutar) WHERE tutar > 900 → 2150 (Ayşe 1200 + Mert 950)."}]}

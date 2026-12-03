@@ -1,0 +1,7 @@
+tablo: [('Ayşe', 1200), ('Can', 850), ('Ece', 600), ('Mert', 950)]
+EKRAN YANLIS: [(0.0,)]
+NEDEN 'tutar' metni sayıya: [(0,)]
+EKRAN DOGRU: [(3600,)]
+YORUM SUM(tutar) WHERE tutar > 900: [(2150,)]
+GUNAYDIN SUM bos tablo: [(None,)]
+ANKET SUM(x) 1,NULL,2: [(3,)]
