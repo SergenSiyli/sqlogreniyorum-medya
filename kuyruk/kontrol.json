@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-03T21:48:11+03:00",
+ "zaman": "2026-12-03T21:50:42+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
@@ -20,13 +20,9 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_0900_gunaydin_v5.png": "image/png",
   "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_1015_kadin_haklari_gunu_v5.png": "HATA HTTP Error 403: Forbidden",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/reel_30gun_sql_gun12_sum.mp4": "HATA HTTP Error 403: Forbidden",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_2100_cevap_kart_v5.png": "HATA HTTP Error 403: Forbidden",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_2300_iyigeceler_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/reel_30gun_sql_gun12_sum_kapak.png": "HATA HTTP Error 403: Forbidden"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/reel_30gun_sql_gun12_sum.mp4": "video/mp4",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/story_2100_cevap_kart_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@ea979034507c7dc84157b99a184a560256adc4f8/gun/2026-12-05/reel_30gun_sql_gun12_sum_kapak.png": "image/png"
  }
 }
