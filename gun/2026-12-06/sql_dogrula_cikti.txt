@@ -1,0 +1,8 @@
+tablo: [('2026-11-29', 400), ('2026-12-01', 300), ('2026-12-02', 500), ('2026-12-03', 700)]
+EKRAN YANLIS: [(None,)]
+NEDEN eslesen satir: [(0,)]
+EKRAN DOGRU: [(500.0,)]
+YORUM AVG tum tablo: [(475.0,)]
+GUNAYDIN AVG(x) 2,4,NULL: [(3.0,)]
+ANKET AVG(x) 1,2: [(1.5,)]
+ANKET AVG 10,20,NULL,30 -> 20.0 (sqlite)
