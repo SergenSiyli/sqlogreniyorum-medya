@@ -294,3 +294,15 @@ SÖZ: 2026-12-03 POST seçenek "Bunu bir anne arkadaşına gönder: Evine dağı
 SÖZ: 2026-12-04 POST seçenek "Bunu teyzesine ya da halasına gönder: Ben bütün gün şarkı söylüyorum, dans ediyorum… Sen bir kere 'Cee!' diyorsun, kahkahaları sen topluyorsun."
 SÖZ: 2026-12-04 POST seçenek "Hafta sonu gerçekleri: Babası: 'Sen dinlen, ben bakarım.' 3 dakika sonra: 'Anneee, bu neden ağlıyor?'"
 SÖZ: 2026-12-04 POST seçenek "Oğluma küçük bir not: Bir gün kucağıma sığmayacak kadar büyüyeceksin. O yüzden bugün sana biraz daha uzun sarılıyorum."
+2026-12-05 günaydın: yunuslar beyinlerinin yarısıyla uyur, diğer yarısı nefes için uyanık — Britannica
+2026-12-05 hamilelik soru-cevap: yüzde koyu lekeler (melazma) hormonlar, güneş koyulaştırır, şapka/güneş kremi, çoğu doğumdan sonra açılır — NHS
+2026-12-05 bebek soru-cevap: iki oyuncağı birbirine vurma en geç 9. ay — CDC
+2026-12-05 temizlik soru-cevap: çamaşır kapsülleri çocuğun ulaşamayacağı kapalı dolapta (zehirlenme, göz yanığı) — AAP
+2026-12-05 ek gıda soru-cevap: fındık-fıstık 5 yaşa kadar bütün/kırık değil, ince öğütülmüş ya da ezme; ailede alerji varsa doktora — NHS
+2026-12-05 bilgi soru-cevap: en büyük okyanus Büyük Okyanus (Pasifik), yüzeyin ~üçte biri — Britannica
+2026-12-05 bilgi kartı: zürafa boynunda da 7 omur — Smithsonian Ulusal Hayvanat Bahçesi
+2026-12-05 bilgi kartı: Ay her yıl ~3,8 cm uzaklaşıyor (lazer ölçümü) — NASA
+2026-12-05 iyi geceler (küçük not, tarihli): 6 Aralık 1917 Finlandiya bağımsızlığı — Britannica
+SÖZ: 2026-12-05 POST seçenek "Bunu anneanne ya da babaanneye gönder: 'Şımartma' diyorum, dinlemiyorsun. 'Bir şey olmaz' diyorsun, çoğu zaman da haklı çıkıyorsun. Torununun en tatlı suç ortağı."
+SÖZ: 2026-12-05 POST seçenek "Annelikte hafta sonu: Hafta içinden tek farkı: babası da evde ve beş dakikada bir 'Bunun çorabı nerede?' diye soruyor."
+SÖZ: 2026-12-05 POST seçenek "Mükemmel bir hafta sonu sabahı: Eskiden: öğlene kadar uyumak. Şimdi: minik bir elin yüzümü okşayarak beni uyandırması."

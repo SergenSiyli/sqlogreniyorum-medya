@@ -1,0 +1,19 @@
+5 ARALIK CUMARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: yunuslar uyurken beyinlerinin yalnızca yarısını dinlendirir (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte yüzdeki koyu lekeler hormonlardan; güneş koyulaştırır, şapka + güneş kremi, çoğu doğumdan sonra açılır (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — İki oyuncağı birbirine vurma en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Çamaşır kapsülleri çocuğun ulaşamayacağı kapalı dolapta (AAP) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Fındık-fıstık bütün değil, ince öğütülmüş ya da ezme; ailede alerji varsa doktora danış (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En büyük okyanus Büyük Okyanus (Pasifik) (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Zürafanın boynunda da insan gibi 7 omur var (Smithsonian Ulusal Hayvanat Bahçesi)
+bilgi_2.png — Ay her yıl Dünya'dan ~3,8 cm uzaklaşıyor (NASA)
+iyi_geceler.png — Yarın için küçük not: 6 Aralık 1917 Finlandiya'nın bağımsızlığı (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cumartesi Reels günü; beğendiğini sonraki post gününe sakla):
+secenek_A.png — Bunu anneanne ya da babaanneye gönder: "'Şımartma' diyorum, dinlemiyorsun…" (ETİKETLETİR + tatlı mizah)
+secenek_B.png — Annelikte hafta sonu: babası evde, beş dakikada bir "Bunun çorabı nerede?" (mizah, eşe etiket)
+secenek_C.png — Mükemmel bir hafta sonu sabahı: Eskiden/Şimdi, minik elin yüzümü okşaması (duygusal)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
