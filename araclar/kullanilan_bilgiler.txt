@@ -83,3 +83,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-05 09:00 günaydın: Redis = REmote DIctionary Server, Salvatore Sanfilippo 2009; mini soru boş kümede SUM → NULL (B) — kaynak: redis.io
 2026-12-05 10:15 özel gün: Dünya Kadın Hakları Günü (5 Aralık 1934 kadınlara milletvekili seçme-seçilme hakkı); Ada Lovelace, Grace Hopper anıldı
 2026-12-05 23:00 iyi geceler: Space Invaders 1978 Taito, Tomohiro Nishikado tasarım + donanım — kaynak: Wikipedia, Britannica
+2026-12-06 09:00 günaydın: PostgreSQL maskotu fil Slonik (Rusça 'küçük fil'); mini soru en düşük not → MIN (B) — kaynak: postgresql.org, PostgreSQL Wiki
+2026-12-06 23:00 iyi geceler: Yılan (Snake) 1997 Nokia 6110, Taneli Armanto — kaynak: Nokia, Wikipedia

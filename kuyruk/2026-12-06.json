@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-06_0900_story_gunaydin_v5",
+  "hedef": "2026-12-06T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-06_1300_story_anket_v5",
+  "hedef": "2026-12-06T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-06_1800_reel_30gun_gun13_avg",
+  "hedef": "2026-12-06T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/reel_30gun_sql_gun13_avg.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/reel_30gun_sql_gun13_avg_kapak.png",
+  "aciklama": "Aralık ortalamasını aldım, NULL geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 13/30: AVG. Her gün 18:00'de yeni gün, takip et.\n\nSELECT AVG(tutar) FROM satis WHERE tarih = '2026-12'; → NULL. Çünkü = tam eşitlik ister: hiçbir tarih tam olarak '2026-12' değil, 0 satır eşleşir. Hiç satır yoksa AVG 0 değil NULL döner.\n\nDoğrusu: WHERE tarih LIKE '2026-12%' → 500.0 (300, 500, 700'ün ortalaması).\nKural: Ay filtresinde = değil LIKE 'YYYY-AA%' (ya da tarih aralığı) kullan.\n\nSoru: Aynı tabloda SELECT AVG(tutar) FROM satis; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 14/30: MIN / MAX.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #avg"
+ },
+ {
+  "id": "2026-12-06_1805_story_duyuru_gun13",
+  "hedef": "2026-12-06T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-06_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-06T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-06_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-06T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_2300_iyigeceler_v5.png"
+ }
+]
