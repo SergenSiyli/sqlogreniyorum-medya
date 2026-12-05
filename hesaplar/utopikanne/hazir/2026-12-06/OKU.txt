@@ -1,0 +1,19 @@
+6 ARALIK PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: gerçekten uçabilen tek memeli yarasa (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — NST bebeğin kalp atışlarını ve hareketlerini izler, ağrısız (ACOG) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Düşürdüğü oyuncağı gözüyle arama en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Yassı (düğme) piller çocuğun ulaşamayacağı kapalı yerde; yutulursa hemen acile (NHS) → Öne çıkan: Aren
+soru_ekgida.png + cevap_ekgida.png — Yeni bir tada alışmak için 10 kez ya da daha fazla deneme gerekebilir (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En büyük gezegen Jüpiter (NASA) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — En sıcak gezegen Merkür değil Venüs, ~475 °C (NASA)
+bilgi_2.png — Kapadokya peri bacaları volkan küllerinden (tüf); 1985'ten beri UNESCO Dünya Mirası (UNESCO)
+iyi_geceler.png — Yarın için küçük not: 7 Aralık 1972 Apollo 17 "Mavi Bilye" fotoğrafı (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazar boş gün; beğendiğini Pazartesi'ye sakla):
+secenek_A.png — Eşime küçük bir not: ilk ninnin falsoluydu ama en sevdiğim şarkı o (eşe, ETİKETLETİR)
+secenek_B.png — Bebek uyurken evde yürüyüşümüz: ben ninja, babası bando takımı (mizah, eşe etiket)
+secenek_C.png — Kardeşime küçük bir not: oyuncaklarımı paylaşmazdım, şimdi oğlumu emanet ediyorum (ETİKETLETİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

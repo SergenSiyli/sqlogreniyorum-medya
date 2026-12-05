@@ -306,3 +306,15 @@ SÖZ: 2026-12-04 POST seçenek "Oğluma küçük bir not: Bir gün kucağıma s�
 SÖZ: 2026-12-05 POST seçenek "Bunu anneanne ya da babaanneye gönder: 'Şımartma' diyorum, dinlemiyorsun. 'Bir şey olmaz' diyorsun, çoğu zaman da haklı çıkıyorsun. Torununun en tatlı suç ortağı."
 SÖZ: 2026-12-05 POST seçenek "Annelikte hafta sonu: Hafta içinden tek farkı: babası da evde ve beş dakikada bir 'Bunun çorabı nerede?' diye soruyor."
 SÖZ: 2026-12-05 POST seçenek "Mükemmel bir hafta sonu sabahı: Eskiden: öğlene kadar uyumak. Şimdi: minik bir elin yüzümü okşayarak beni uyandırması."
+2026-12-06 günaydın: gerçekten uçabilen tek memeli yarasa (uçan sincap süzülür) — Britannica
+2026-12-06 hamilelik soru-cevap: NST bebeğin kalp atışlarını ve hareketle değişimini izler, ağrısız — ACOG
+2026-12-06 bebek soru-cevap: düşürdüğü oyuncağı/kaşığı gözüyle arama en geç 9. ay — CDC
+2026-12-06 temizlik soru-cevap: yassı (düğme) piller ulaşılamayan kapalı yerde, yutulursa hemen acil — NHS
+2026-12-06 ek gıda soru-cevap: yeni tada alışmak için 10 kez ya da daha fazla deneme — NHS
+2026-12-06 bilgi soru-cevap: en büyük gezegen Jüpiter, diğerlerinin toplamının 2 katından fazla kütle — NASA
+2026-12-06 bilgi kartı: en sıcak gezegen Venüs ~475 °C — NASA
+2026-12-06 bilgi kartı: Kapadokya peri bacaları tüf, 1985 UNESCO Dünya Mirası — UNESCO
+2026-12-06 iyi geceler (küçük not, tarihli): 7 Aralık 1972 Apollo 17 "Mavi Bilye" fotoğrafı, ~29 bin km — NASA
+SÖZ: 2026-12-06 POST seçenek "Eşime küçük bir not: Oğlumuza ilk ninnini kapının arkasından dinledim. Sesin biraz falsoluydu… Ama o geceden beri en sevdiğim şarkı o."
+SÖZ: 2026-12-06 POST seçenek "Bebek uyurken evde yürüyüşümüz: Ben: parmak ucunda, nefesimi tutarak, ninja gibi. Babası: bando takımı gibi."
+SÖZ: 2026-12-06 POST seçenek "Kardeşime küçük bir not: Çocukken oyuncaklarımı seninle hiç paylaşmazdım. Şimdi en değerli şeyimi, oğlumu, gönül rahatlığıyla sana emanet ediyorum."
