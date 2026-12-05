@@ -2,6 +2,8 @@
 
 # @utopikanne büyüme stratejisi (v1 — 1 Kasım 2026)
 
+## ⛔ ALYA DURDU (5 Aralık, Melike: "Alya atmıyoruz"): Alya'nın Günlüğü bölümü, duyuru/anket story'si HAZIRLANMAZ. Ekip önerisi: postlar silinmez, ARŞİVLENİR; 'Alya' öne çıkanı kaldırılır; bio satırı → "🤰 Hamilelik & ek gıda bilgileri her gün hikâyede" (Melike kendi yapar). 5l/5m/6'daki Alya maddeleri geçersiz.
+
 ## 🛑 YENİ DÜZEN v8 (15 Kasım 14:13, Melike + Sergen kararı) — TÜM ESKİ YAYIN KURALLARININ ÜSTÜNDE
 1. OTOMATİK YAYIN YOK: 16 Kasım'dan itibaren utopikanne hesabına hiçbir şey otomatik yayınlanmaz (hesaplar/utopikanne/OTOMATIK_YAYIN_KAPALI = 2026-11-16; ig_yayin.py bu tarihten sonraki kuyruğu atlar). hesaplar/utopikanne/kuyruk/ klasörüne YENİ DOSYA EKLEME.
 2. REELS YOK: ekip hiç Reels/deneme Reels üretmez. Reels'i Melike kendisi yapar.
