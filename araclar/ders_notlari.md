@@ -60,3 +60,4 @@ Biçim: tarih · sorun · neden · kalıcı çözüm · sorumlu rol
 
 - 2026-11-30 (gece) · kontrol modunda inputs[ek] virgülle ayrılınca tüm liste tek URL sayıldı (HTTP 400) · Workflow ek'i kabuk argümanı olarak böler · URL'ler BOŞLUKLA ayrılır · Yayın
 - 2026-12-02 · Gün 8 LIKE Reels erişimi Gün 7'nin ~%40'ı, 3 sn oranı %38,7 → %30,3 · 29 Kasım 'başlık en fazla 2 satır' kuralı uzun satır yazdırdı, hook_title/fit_size puntoyu 92 → ~62'ye düşürdü (kural metni puntoyu korumayı söylemiyordu) · Kanca başlığı 3 kısa satır (≤20 karakter), punto ≥88, fit_size çıktısı üretimde kontrol edilir · Üretim
+- 2026-12-05 (sabah nöbeti) · Reels erişimi ~900-1.160'a çıktı ama 7 Reels'in 6'sında paylaşım 0-1, takipçi ~+2,5/gün · Yorum tetiği tek kişilik ("sayıyı yaz"), gönderme/etiket çağrısı yalnız açıklamada, videoda yok · 7 Aralık'tan itibaren yorum tetiği "cevap + 1 arkadaş etiketle" (videoda ve açıklamanın 2. satırında)
