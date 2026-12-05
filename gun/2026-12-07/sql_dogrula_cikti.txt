@@ -1,0 +1,7 @@
+tablo: [('Ayşe', 85), ('Can', 92), ('Ece', 78), ('Deniz', 64)]
+EKRAN YANLIS: HATA -> OperationalError misuse of aggregate function MAX()
+EKRAN DOGRU: [('Can',)]
+YORUM en dusuk puan: [('Deniz',)]
+GUNAYDIN MAX(fiyat) 30,120,75: [(120,)]
+ANKET MAX metin '9','10': [('9',)]
+ANKET MAX sayi 9,10: [(10,)]

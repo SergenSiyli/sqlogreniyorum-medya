@@ -85,3 +85,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-05 23:00 iyi geceler: Space Invaders 1978 Taito, Tomohiro Nishikado tasarım + donanım — kaynak: Wikipedia, Britannica
 2026-12-06 09:00 günaydın: PostgreSQL maskotu fil Slonik (Rusça 'küçük fil'); mini soru en düşük not → MIN (B) — kaynak: postgresql.org, PostgreSQL Wiki
 2026-12-06 23:00 iyi geceler: Yılan (Snake) 1997 Nokia 6110, Taneli Armanto — kaynak: Nokia, Wikipedia
+2026-12-07 09:00 günaydın: SQL Server ilk sürüm 1989, OS/2, Microsoft + Sybase + Ashton-Tate; mini soru MAX (A) — kaynak: Microsoft, Wikipedia
+2026-12-07 23:00 iyi geceler: Wikipedia 15 Ocak 2001, Jimmy Wales & Larry Sanger, Nupedia yan projesi — kaynak: Wikimedia, Britannica
