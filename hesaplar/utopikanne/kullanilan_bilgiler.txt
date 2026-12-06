@@ -318,3 +318,15 @@ SÖZ: 2026-12-05 POST seçenek "Mükemmel bir hafta sonu sabahı: Eskiden: öğl
 SÖZ: 2026-12-06 POST seçenek "Eşime küçük bir not: Oğlumuza ilk ninnini kapının arkasından dinledim. Sesin biraz falsoluydu… Ama o geceden beri en sevdiğim şarkı o."
 SÖZ: 2026-12-06 POST seçenek "Bebek uyurken evde yürüyüşümüz: Ben: parmak ucunda, nefesimi tutarak, ninja gibi. Babası: bando takımı gibi."
 SÖZ: 2026-12-06 POST seçenek "Kardeşime küçük bir not: Çocukken oyuncaklarımı seninle hiç paylaşmazdım. Şimdi en değerli şeyimi, oğlumu, gönül rahatlığıyla sana emanet ediyorum."
+2026-12-07 günaydın: Güneş ışığı Dünya'ya ~8 dakikada ulaşır — NASA
+2026-12-07 hamilelik soru-cevap: bel ağrısı, bağlar yumuşar/esner, şiddetli/ateş/kanama varsa doktora — NHS
+2026-12-07 bebek soru-cevap: sen tutarken kapaksız bardaktan içme en geç 12. ay — CDC
+2026-12-07 temizlik soru-cevap: sıcak içecek 15 dk sonra bile haşlayabilir, kucakta içme — CAPT
+2026-12-07 ek gıda soru-cevap: hazır olma işareti baş sabit dik oturma; gece uyanma/yumruk emme işaret değil — NHS
+2026-12-07 bilgi soru-cevap: İstanbul Boğazı Karadeniz–Marmara, ~30 km — Britannica
+2026-12-07 bilgi kartı: Göbeklitepe Stonehenge'den binlerce yıl eski, ~11 bin yıl, 2018 UNESCO — UNESCO
+2026-12-07 bilgi kartı: Büyük Giza Piramidi ~3.800 yıl en yüksek yapı — Britannica
+2026-12-07 iyi geceler (küçük not, tarihli): 8 Aralık 1609 Ambrosiana Kütüphanesi (Milano, İtalya) halka açıldı — Britannica
+SÖZ: 2026-12-07 POST seçenek "Anneme küçük bir not: Çocukken hep 'Büyüyünce anlarsın' derdin. Büyüdüm, anlamadım. Anne oldum, hepsini anladım."
+SÖZ: 2026-12-07 POST seçenek "Anne olunca alışveriş: Eskiden: 'Bu elbise bana yakışır mı?' Şimdi: 'Bu tulumun kaç çıtçıtı var?'"
+SÖZ: 2026-12-07 POST seçenek "Eşime küçük bir not: Akşam 'Biraz uzan, ben bakarım' dediğinde aslında bana 'Seni görüyorum' diyorsun."

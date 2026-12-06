@@ -1,0 +1,19 @@
+7 ARALIK PAZARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Güneş ışığı Dünya'ya yaklaşık 8 dakikada ulaşır (NASA)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte bel ağrısı: bağlar yumuşar, eklemlere yük biner; şiddetliyse doktora (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Sen tutarken kapaksız bardaktan içme en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Sıcak çay 15 dakika sonra bile bebeği haşlayabilir (CAPT) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Ek gıdaya hazır olma işareti: başını sabit tutarak dik oturma; gece uyanma/yumruk emme işaret değil (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — İstanbul Boğazı Karadeniz ile Marmara'yı bağlar (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Göbeklitepe (Şanlıurfa) Stonehenge'den binlerce yıl eski, 2018 UNESCO (UNESCO)
+bilgi_2.png — Büyük Giza Piramidi ~3.800 yıl dünyanın en yüksek yapısıydı (Britannica)
+iyi_geceler.png — Yarın için küçük not: 8 Aralık 1609 Milano'da Ambrosiana Kütüphanesi halka açıldı (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazartesi post günü):
+secenek_A.png — Anneme küçük bir not: "Büyüyünce anlarsın"… anne oldum, hepsini anladım (anneye, ETİKETLETİR)
+secenek_B.png — Anne olunca alışveriş: Eskiden "yakışır mı?", şimdi "kaç çıtçıtı var?" (mizah)
+secenek_C.png — Eşime küçük bir not: "Biraz uzan, ben bakarım" = "Seni görüyorum" (eşe, ETİKETLETİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
