@@ -1,0 +1,6 @@
+tablo: [('Ayşe', 'İstanbul'), ('Can', 'Ankara'), ('Ece', 'İstanbul'), ('Mert', 'İzmir'), ('Deniz', 'Ankara'), ('Selin', 'İstanbul')]
+EKRAN YANLIS: [('İstanbul', 6)]
+EKRAN DOGRU: [('Ankara', 2), ('İstanbul', 3), ('İzmir', 1)]
+YORUM GROUP BY ad satir sayisi: 6
+ANKET GROUP BY NULL: [(None, 2), ('Ankara', 2)]
+GUNAYDIN mini: GROUP BY sehir satir: 3
