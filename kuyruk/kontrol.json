@@ -1,16 +1,16 @@
 {
- "zaman": "2026-12-06T07:34:15+03:00",
+ "zaman": "2026-12-06T21:47:46+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
   "id": "17841460768999553",
-  "media_count": 128,
+  "media_count": 129,
   "username": "sqlogreniyorum"
  },
  "kota": {
   "data": [
    {
-    "quota_usage": 7,
+    "quota_usage": 6,
     "config": {
      "quota_total": 100,
      "quota_duration": 86400
@@ -20,12 +20,12 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_0900_gunaydin_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/reel_30gun_sql_gun13_avg.mp4": "video/mp4",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/reel_30gun_sql_gun13_avg_kapak.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_2100_cevap_kart_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@671ef4e0f6addcb9689e47ebdd9fd5dd024f707e/gun/2026-12-06/story_2300_iyigeceler_v5.png": "image/png"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/story_0900_gunaydin_v5.png": "HATA HTTP Error 403: Forbidden",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/story_1300_anket_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/reel_30gun_sql_gun15_groupby.mp4": "video/mp4",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/story_1805_duyuru_v5.png": "HATA HTTP Error 403: Forbidden",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/story_2100_cevap_kart_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/story_2300_iyigeceler_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@fbaf1a455568eacdf2c0e90846abc03ad742d759/gun/2026-12-08/reel_30gun_sql_gun15_groupby_kapak.png": "image/png"
  }
 }
