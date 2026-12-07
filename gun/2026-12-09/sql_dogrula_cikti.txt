@@ -1,0 +1,8 @@
+tablo: [('Ali', 'A', 40), ('Ayşe', 'A', 60), ('Can', 'A', 65), ('Ece', 'B', 90), ('Mert', 'B', None), ('Deniz', 'B', None), ('Selin', 'C', 70), ('Emre', 'C', 60), ('Zeynep', 'C', None)]
+EKRAN YANLIS: []
+AVG(puan) sinif: [('A', 55.0), ('B', 90.0), ('C', 65.0)]
+EKRAN DOGRU: [('B',), ('C',)]
+AVG(COALESCE) sinif: [('A', 55.0), ('B', 30.0), ('C', 43.3)]
+YORUM HAVING AVG(puan) < 60: [('A',)]
+ANKET tum NULL SUM < 10: [] [(None,)]
+GUNAYDIN mini: HAVING ile grup suzme: [('A',), ('B',), ('C',)]
