@@ -1,0 +1,19 @@
+8 ARALIK SALI — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Denizyıldızları kaybettikleri kolu yeniden çıkarabilir (NOAA)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte ayak/bilek şişliği günün sonunda ve sıcakta artar; ani yüz/el şişliği + baş ağrısı/görme bozukluğu → hemen doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Sen odadan çıkınca tepki verme (bakma, uzanma, ağlama) en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Dezenfektandan önce yüzey sabunlu suyla temizlenir (CDC) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Bebek yemeğine bulyon tablet yok, çok tuzlu; 1 yaş öncesi tuz yok (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Dünyanın en küçük ülkesi Vatikan, ~0,44 km², Roma (İtalya) içinde (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Ölü Deniz kıyısı karadaki en alçak nokta, deniz seviyesinin ~430 m altı (Britannica)
+bilgi_2.png — Pamukkale (Denizli) travertenleri sıcak kaynaklardan; Hierapolis ile 1988 UNESCO (UNESCO)
+iyi_geceler.png — Yarın için küçük not: 9 Aralık 1968 bilgisayar faresi ilk kez kalabalık salonda tanıtıldı, San Francisco (ABD) (Computer History Museum)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Salı Reels günü; seçenekler Çarşamba için saklanabilir):
+secenek_A.png — Babama küçük bir not: torunun hapşırsa herkesten önce sen koşuyorsun (babaya/dedeye, ETİKETLETİR)
+secenek_B.png — Annelikte en korkutucu ses: beş dakikalık sessizlik (mizah)
+secenek_C.png — Hamile arkadaşıma küçük bir not: kucağına aldığında uykusuzluk aklına gelmeyecek (hamile arkadaşa, ETİKETLETİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

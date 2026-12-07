@@ -330,3 +330,15 @@ SÖZ: 2026-12-06 POST seçenek "Kardeşime küçük bir not: Çocukken oyuncakla
 SÖZ: 2026-12-07 POST seçenek "Anneme küçük bir not: Çocukken hep 'Büyüyünce anlarsın' derdin. Büyüdüm, anlamadım. Anne oldum, hepsini anladım."
 SÖZ: 2026-12-07 POST seçenek "Anne olunca alışveriş: Eskiden: 'Bu elbise bana yakışır mı?' Şimdi: 'Bu tulumun kaç çıtçıtı var?'"
 SÖZ: 2026-12-07 POST seçenek "Eşime küçük bir not: Akşam 'Biraz uzan, ben bakarım' dediğinde aslında bana 'Seni görüyorum' diyorsun."
+2026-12-08 günaydın: denizyıldızları kaybettikleri kolu yeniden çıkarabilir — NOAA
+2026-12-08 hamilelik soru-cevap: ayak/bilek şişliği günün sonunda ve sıcakta artar; ani yüz/el şişliği + baş ağrısı/görme bozukluğu hemen doktor — NHS
+2026-12-08 bebek soru-cevap: sen odadan çıkınca tepki verme (bakma/uzanma/ağlama) en geç 9. ay — CDC
+2026-12-08 temizlik soru-cevap: dezenfektandan önce sabunlu suyla temizle, etiket talimatı — CDC
+2026-12-08 ek gıda soru-cevap: bulyon tablet/hazır sos yok, çok tuzlu; 1 yaş öncesi tuz yok — NHS
+2026-12-08 bilgi soru-cevap: en küçük ülke Vatikan ~0,44 km², Roma (İtalya) içinde — Britannica
+2026-12-08 bilgi kartı: Ölü Deniz kıyısı karadaki en alçak nokta ~430 m — Britannica
+2026-12-08 bilgi kartı: Pamukkale travertenleri sıcak kaynaklardan, Hierapolis-Pamukkale 1988 UNESCO — UNESCO
+2026-12-08 iyi geceler (küçük not, tarihli): 9 Aralık 1968 Engelbart bilgisayar faresi gösterisi, San Francisco (ABD) — Computer History Museum
+SÖZ: 2026-12-08 POST seçenek "Babama küçük bir not: Küçükken düştüğümde 'Bir şey olmadı, kalk' derdin. Şimdi torunun hapşırsa herkesten önce sen koşuyorsun."
+SÖZ: 2026-12-08 POST seçenek "Annelikte en korkutucu ses: Ağlama değil. Çığlık değil. Beş dakikalık sessizlik."
+SÖZ: 2026-12-08 POST seçenek "Hamile arkadaşıma küçük bir not: Herkes sana 'Şimdiden uyu' diyor. Ben başka bir şey diyeceğim: Onu kucağına aldığında uykusuzluk aklına bile gelmeyecek."
