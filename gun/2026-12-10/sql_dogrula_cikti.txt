@@ -1,0 +1,7 @@
+musteri: [(1, 'Ali'), (2, 'Ayşe'), (3, 'Can'), (4, 'Ece'), (5, 'Mert')]
+siparis: [(1, 250), (2, 400), (4, 150)]
+EKRAN YANLIS: [('Ali', 250), ('Ayşe', 400), ('Ece', 150)]
+EKRAN DOGRU: [('Ali', 250), ('Ayşe', 400), ('Can', None), ('Ece', 150), ('Mert', None)]
+YORUM IS NULL: [('Can', None), ('Mert', None)]
+ANKET LEFT JOIN bos tablo: [(3,)] INNER: [(0,)]
+GUNAYDIN mini eslesmeyeni de getiren: LEFT JOIN satir [(5,)] INNER [(3,)]
