@@ -342,3 +342,15 @@ SÖZ: 2026-12-07 POST seçenek "Eşime küçük bir not: Akşam 'Biraz uzan, ben
 SÖZ: 2026-12-08 POST seçenek "Babama küçük bir not: Küçükken düştüğümde 'Bir şey olmadı, kalk' derdin. Şimdi torunun hapşırsa herkesten önce sen koşuyorsun."
 SÖZ: 2026-12-08 POST seçenek "Annelikte en korkutucu ses: Ağlama değil. Çığlık değil. Beş dakikalık sessizlik."
 SÖZ: 2026-12-08 POST seçenek "Hamile arkadaşıma küçük bir not: Herkes sana 'Şimdiden uyu' diyor. Ben başka bir şey diyeceğim: Onu kucağına aldığında uykusuzluk aklına bile gelmeyecek."
+2026-12-09 günaydın: köpek balıkları dinozorlardan eski, 400 milyon yılı aşkın — Smithsonian Okyanus Portalı
+2026-12-09 hamilelik soru-cevap: kabızlık, lifli besin/bol su/hareket, ilaç öncesi danış — NHS
+2026-12-09 bebek soru-cevap: örtü altına saklanan oyuncağı arama en geç 12. ay — CDC
+2026-12-09 temizlik soru-cevap: yemek artığı en geç 2 saat içinde buzdolabına — FSA
+2026-12-09 ek gıda soru-cevap: çiğ kabuklu deniz ürünü (midye) bebeğe verilmez, besin zehirlenmesi — NHS
+2026-12-09 bilgi soru-cevap: en büyük kıta Asya — Britannica
+2026-12-09 bilgi kartı: Safranbolu (Karabük) 1994 UNESCO Dünya Mirası — UNESCO
+2026-12-09 bilgi kartı: Atacama (Şili) kutuplar dışındaki en kuru çöl — NASA
+2026-12-09 iyi geceler (küçük not, özel gün): 10 Aralık İnsan Hakları Günü, Evrensel Beyanname 1948 Paris — BM
+SÖZ: 2026-12-09 POST seçenek "Anne arkadaşıma küçük bir not: Hiçbir cümlemizi sonuna kadar bitiremiyoruz. Ama yine de birbirimizi tam anlıyoruz."
+SÖZ: 2026-12-09 POST seçenek "Bebek çorabı matematiği: 6 çift aldım. Şu an elimde 5 tek çorap var. Diğerleri nereye gidiyor, kimse bilmiyor."
+SÖZ: 2026-12-09 POST seçenek "Bunu bir anneye gönder: Bugün sabrın tükendiyse, yemek yine yandıysa, saçın üç gündür aynı topuzdaysa… O minik kalp yine de dünyada en çok seni seviyor."

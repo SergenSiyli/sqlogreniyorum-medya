@@ -1,0 +1,19 @@
+9 ARALIK ÇARŞAMBA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Köpek balıkları dinozorlardan eski, 400 milyon yılı aşkın süredir okyanuslarda (Smithsonian)
+soru_hamilelik.png + cevap_hamilelik.png — Kabızlığa lifli besin, bol su, hareket; ilaç öncesi doktora danış (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Örtünün altına saklanan oyuncağı arama en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Yemek artığı en geç 2 saat içinde buzdolabına (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Bebeğe çiğ midye/kabuklu deniz ürünü verilmez, besin zehirlenmesi riski (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En büyük kıta Asya (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Safranbolu (Karabük) eski evleri 1994'ten beri UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Atacama (Şili) kutuplar dışındaki en kuru çöl (NASA)
+iyi_geceler.png — Yarın için küçük not: 10 Aralık İnsan Hakları Günü, Evrensel Beyanname 1948 Paris (BM)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Çarşamba post günü):
+secenek_A.png — Anne arkadaşıma küçük bir not: hiçbir cümlemizi bitiremiyoruz ama birbirimizi tam anlıyoruz (ETİKETLETİR)
+secenek_B.png — Bebek çorabı matematiği: 6 çift aldım, elimde 5 tek çorap (mizah)
+secenek_C.png — Bunu bir anneye gönder: sabrın tükendiyse de o minik kalp seni en çok seviyor (duygusal, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
