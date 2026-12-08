@@ -92,3 +92,6 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-09 09:00 günaydın: Microsoft Access 1992, Windows masaüstü veritabanı; mini soru gruplamadan sonra süzme → HAVING (B) — kaynak: Microsoft, Wikipedia
 2026-12-09 10:15 özel gün: Grace Hopper doğumunun 120. yılı (9 Aralık 1906), FLOW-MATIC → COBOL, İngilizce kelimelerle kod fikri
 2026-12-09 23:00 iyi geceler: Angry Birds Aralık 2009, Rovio (Finlandiya), önce iPhone — kaynak: Rovio, Wikipedia
+2026-12-10 09:00 günaydın: SQLite 2000, D. Richard Hipp, ABD Donanması gemi yazılımı için sunucusuz veritabanı; mini soru eşleşmeyeni de getiren → LEFT JOIN (B) — kaynak: sqlite.org, Wikipedia
+2026-12-10 10:15 özel gün: Ada Lovelace doğum günü (10 Aralık 1815), 1843 Analitik Makine notları, Bernoulli sayıları; 'ilk kodunu kime gösterdin, etiketle'
+2026-12-10 23:00 iyi geceler: Doom 10 Aralık 1993, id Software, ilk bölüm ücretsiz (shareware) — kaynak: id Software, Wikipedia
