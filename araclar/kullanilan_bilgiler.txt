@@ -95,3 +95,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-10 09:00 günaydın: SQLite 2000, D. Richard Hipp, ABD Donanması gemi yazılımı için sunucusuz veritabanı; mini soru eşleşmeyeni de getiren → LEFT JOIN (B) — kaynak: sqlite.org, Wikipedia
 2026-12-10 10:15 özel gün: Ada Lovelace doğum günü (10 Aralık 1815), 1843 Analitik Makine notları, Bernoulli sayıları; 'ilk kodunu kime gösterdin, etiketle'
 2026-12-10 23:00 iyi geceler: Doom 10 Aralık 1993, id Software, ilk bölüm ücretsiz (shareware) — kaynak: id Software, Wikipedia
+2026-12-11 09:00 günaydın: NoSQL terimi 1998 Carlo Strozzi (SQL kullanmayan ilişkisel veritabanı), 2009'da bugünkü anlamı; mini soru LEFT JOIN sonrası WHERE sağ sütun NULL satırları düşürür (B) — kaynak: Wikipedia, strozzi.it
+2026-12-11 23:00 iyi geceler: Nintendo 1889 Kyoto, Fusajiro Yamauchi, hanafuda kartları — kaynak: Nintendo, Britannica

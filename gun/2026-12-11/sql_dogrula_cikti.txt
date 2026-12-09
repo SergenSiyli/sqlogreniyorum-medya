@@ -1,0 +1,8 @@
+personel: [(1, 'Selin'), (2, 'Burak'), (3, 'Deniz'), (4, 'Kaan'), (5, 'Elif')]
+izin: [(1, 2026, 5), (2, 2025, 3), (3, 2026, 2)]
+EKRAN YANLIS: [('Selin', 5), ('Deniz', 2)]
+NEDEN ara tablo (WHERE oncesi): [('Selin', 2026, 5), ('Burak', 2025, 3), ('Deniz', 2026, 2), ('Kaan', None, None), ('Elif', None, None)]
+EKRAN DOGRU: [('Selin', 5), ('Burak', None), ('Deniz', 2), ('Kaan', None), ('Elif', None)]
+YORUM (hic izni olmayan) WHERE i.pid IS NULL: [('Kaan',), ('Elif',)]
+ANKET NULL = 2026: [(None,)]
+GUNAYDIN mini: LEFT JOIN sonrasi WHERE yil = 2026 NULL satirlari atar mi? satir: [(2,)] vs ON'da: [(5,)]
