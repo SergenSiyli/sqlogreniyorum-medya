@@ -354,3 +354,15 @@ SÖZ: 2026-12-08 POST seçenek "Hamile arkadaşıma küçük bir not: Herkes san
 SÖZ: 2026-12-09 POST seçenek "Anne arkadaşıma küçük bir not: Hiçbir cümlemizi sonuna kadar bitiremiyoruz. Ama yine de birbirimizi tam anlıyoruz."
 SÖZ: 2026-12-09 POST seçenek "Bebek çorabı matematiği: 6 çift aldım. Şu an elimde 5 tek çorap var. Diğerleri nereye gidiyor, kimse bilmiyor."
 SÖZ: 2026-12-09 POST seçenek "Bunu bir anneye gönder: Bugün sabrın tükendiyse, yemek yine yandıysa, saçın üç gündür aynı topuzdaysa… O minik kalp yine de dünyada en çok seni seviyor."
+2026-12-10 günaydın: vanilya bir orkide türünün kurutulmuş meyve kabuklarından — Britannica
+2026-12-10 hamilelik soru-cevap: sık idrara çıkma, hormonlar + rahim mesaneye baskı, suyu azaltma, yanma/ağrı/kan → doktor — NHS
+2026-12-10 bebek soru-cevap: "anne/baba" diye özel sözle çağırma en geç 12. ay — CDC
+2026-12-10 temizlik soru-cevap: son tüketim tarihi geçen yiyecek kokusu normal olsa da yenmez; tavsiye edilen tarih kalite — FSA
+2026-12-10 ek gıda soru-cevap: pirinç içeceği 5 yaş altına süt yerine verilmez (arsenik) — NHS
+2026-12-10 bilgi soru-cevap: en yüksek dağ Everest, Nepal–Çin sınırı ~8.849 m — Britannica
+2026-12-10 bilgi kartı: Efes Antik Kenti (Selçuk, İzmir) 2015 UNESCO, Celsus Kütüphanesi — UNESCO
+2026-12-10 bilgi kartı: Kutup Yıldızı (Polaris) neredeyse yer değiştirmez, yön bulma — Britannica
+2026-12-10 iyi geceler (küçük not, tarihli): 11 Aralık 1946 UNICEF kuruldu (BM Genel Kurulu) — UNICEF
+SÖZ: 2026-12-10 POST seçenek "En yakın arkadaşıma küçük bir not: Eskiden cumartesi akşamı dışarıda buluşurduk. Şimdi hafta içi sabahı parktayız, elimizde termos çay. Yer değişti, sohbet hiç değişmedi."
+SÖZ: 2026-12-10 POST seçenek "Annelikte sabah sporu: Eskiden: 'Yarın erkenden kalkıp spora gideceğim.' Şimdi: Sabahın köründe bebeği 40 dakika sallayarak kol günü tamamlandı."
+SÖZ: 2026-12-10 POST seçenek "Bunu bir anneye gönder: Kimse görmese de gece kalkışların, ezberlediğin ninniler, soğuyan çayların… Hepsi bir gün onun içinde 'Ben güvendeyim' duygusuna dönüşecek."

@@ -1,0 +1,19 @@
+10 ARALIK PERŞEMBE — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Vanilya bir orkide türünün kurutulmuş meyve kabuklarından elde edilir (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Sık tuvalete gitme: hormonlar + rahim mesaneye baskı; suyu azaltma, yanma/ağrı/kan varsa doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — "Anne/baba" diye özel sözle çağırma en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Son tüketim tarihi geçen yiyecek kokusu normal olsa da yenmez (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Pirinç içeceği 5 yaşından önce süt yerine verilmez, arsenik (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En yüksek dağ Everest, Nepal–Çin sınırı, ~8.849 m (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Efes Antik Kenti (Selçuk, İzmir) 2015'ten beri UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Kutup Yıldızı gökyüzünde neredeyse yer değiştirmez, yön bulmada kullanılır (Britannica)
+iyi_geceler.png — Yarın için küçük not: 11 Aralık 1946 UNICEF'in kuruluşu (UNICEF)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Perşembe Reels günü; seçenekler bir sonraki post gününe saklanabilir):
+secenek_A.png — En yakın arkadaşıma küçük bir not: buluşma yeri değişti, sohbet değişmedi (ETİKETLETİR)
+secenek_B.png — Annelikte sabah sporu: bebeği 40 dk sallayarak kol günü (mizah)
+secenek_C.png — Bunu bir anneye gönder: görünmeyen emek "Ben güvendeyim" duygusuna dönüşecek (duygusal, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
