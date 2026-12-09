@@ -63,3 +63,5 @@ Biçim: tarih · sorun · neden · kalıcı çözüm · sorumlu rol
 - 2026-12-05 (sabah nöbeti) · Reels erişimi ~900-1.160'a çıktı ama 7 Reels'in 6'sında paylaşım 0-1, takipçi ~+2,5/gün · Yorum tetiği tek kişilik ("sayıyı yaz"), gönderme/etiket çağrısı yalnız açıklamada, videoda yok · 7 Aralık'tan itibaren yorum tetiği "cevap + 1 arkadaş etiketle" (videoda ve açıklamanın 2. satırında)
 
 - 2026-12-07 (sabah nöbeti) · 29 Kasım-5 Aralık net +15 takipçi (~+2,5/gün); Reels ya ~1.100-1.170 ya ~180-310 erişim alıyor · Yabancıya itilenler NULL/eksik veri hatası (Gün 9, 11, 13), tabanda kalanlar sözdizimi hatası (Gün 10 BETWEEN, Gün 12 SUM tırnak) · Gün 16 HAVING ve sonrası NULL/eksik veri açısıyla · İçerik
+
+- 2026-12-09 (sabah nöbeti) · 1-7 Aralık net +7 takipçi; Gün 9-15 Reels'in hepsinde yorum 0, Gün 14 %40,5 izlenme + 8 kayıtla bile · Yorum sorusu açık uçlu (sorguyu kafada çalıştırıp sayı yazmak, yanlış çıkma riski) → kimse yazmıyor; etiket çağrısı da değiştirmedi · 11 Aralık Gün 18'den itibaren A/B iki şıklı soru, "yoruma sadece harfi yaz" · Yorum çağrısı tek dokunuşa yakın olmalı; 13:00 anket story'leri iki şıkla cevap topluyor
