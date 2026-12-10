@@ -366,3 +366,15 @@ SÖZ: 2026-12-09 POST seçenek "Bunu bir anneye gönder: Bugün sabrın tükendi
 SÖZ: 2026-12-10 POST seçenek "En yakın arkadaşıma küçük bir not: Eskiden cumartesi akşamı dışarıda buluşurduk. Şimdi hafta içi sabahı parktayız, elimizde termos çay. Yer değişti, sohbet hiç değişmedi."
 SÖZ: 2026-12-10 POST seçenek "Annelikte sabah sporu: Eskiden: 'Yarın erkenden kalkıp spora gideceğim.' Şimdi: Sabahın köründe bebeği 40 dakika sallayarak kol günü tamamlandı."
 SÖZ: 2026-12-10 POST seçenek "Bunu bir anneye gönder: Kimse görmese de gece kalkışların, ezberlediğin ninniler, soğuyan çayların… Hepsi bir gün onun içinde 'Ben güvendeyim' duygusuna dönüşecek."
+2026-12-11 günaydın: sinekkuşları geriye uçabilen tek kuşlar — Smithsonian Ulusal Hayvanat Bahçesi
+2026-12-11 hamilelik soru-cevap: burun kanaması hormonlar yüzünden daha sık; uzun sürer/sık tekrarlarsa doktora — NHS
+2026-12-11 bebek soru-cevap: "hayır" deyince durma/duraklama en geç 12. ay — CDC
+2026-12-11 temizlik soru-cevap: yıkadıktan sonra elleri kurula, ıslak eller mikrobu kolay taşır — CDC
+2026-12-11 ek gıda soru-cevap: yemeğe dokunmak/ezmek öğrenmenin parçası, dağınıklık normal — NHS
+2026-12-11 bilgi soru-cevap: bal arısının 4 kanadı, uçarken kenetlenir — Britannica
+2026-12-11 bilgi kartı: Nemrut Dağı (Adıyaman) 1987 UNESCO, I. Antiokhos heykelleri — UNESCO
+2026-12-11 bilgi kartı: tatlı suyun ~üçte ikisi buzul/buz örtüsünde — USGS
+2026-12-11 iyi geceler (küçük not, gökyüzü): Geminid meteor yağmuru zirvesi 13–14 Aralık gecesi — NASA
+SÖZ: 2026-12-11 POST seçenek "Doğumda elimi tutana küçük bir not: O gün elini öyle sıktım ki belki hâlâ hatırlıyorsundur. Ama ben en çok şunu hatırlıyorum: Hiç bırakmadın."
+SÖZ: 2026-12-11 POST seçenek "Bebeğimin fotoğrafını çekme serüvenim: 86 fotoğraf çektim. 85'i bulanık, birinde gözleri kapalı. Hiçbirini silemedim."
+SÖZ: 2026-12-11 POST seçenek "Annelik bana şunu öğretti: Her şeyi doğru yapmak zorunda değilim. En yorgun günün akşamında bile sarılıp yeniden başlayabilirim. Sevgi her gün yeniden başlar."

@@ -1,0 +1,19 @@
+11 ARALIK CUMA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Sinekkuşları geriye doğru uçabilen tek kuşlardır (Smithsonian Ulusal Hayvanat Bahçesi)
+soru_hamilelik.png + cevap_hamilelik.png — Burun kanaması hamilelikte hormonlar yüzünden daha sık; uzun sürer/sık tekrarlarsa doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — "Hayır" deyince durma/duraklama en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Yıkadıktan sonra elleri kurula, ıslak eller mikrobu kolay taşır (CDC) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Yemeği elle ezip dağıtmak öğrenmenin parçası, dağınıklık normal (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Bal arısının 4 kanadı var, uçarken kenetlenir (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Nemrut Dağı (Adıyaman) 1987'den beri UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Dünyadaki tatlı suyun yaklaşık üçte ikisi buzullarda/buz örtülerinde donmuş (USGS)
+iyi_geceler.png — Yarın için küçük not: hafta sonu İkizler (Geminid) meteor yağmuru, en yoğun 13–14 Aralık gecesi (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cuma post günü):
+secenek_A.png — Doğumda elimi tutana küçük bir not: "Hiç bırakmadın." (eşe/anneye/kim tuttuysa — ETİKETLETİR)
+secenek_B.png — Bebeğimin fotoğrafını çekme serüvenim: 86 fotoğraf, hiçbirini silemedim (mizah)
+secenek_C.png — Annelik bana şunu öğretti: yorgun günün akşamında bile sarılıp yeniden başlamak (duygusal, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
