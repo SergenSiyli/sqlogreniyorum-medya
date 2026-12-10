@@ -97,3 +97,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-10 23:00 iyi geceler: Doom 10 Aralık 1993, id Software, ilk bölüm ücretsiz (shareware) — kaynak: id Software, Wikipedia
 2026-12-11 09:00 günaydın: NoSQL terimi 1998 Carlo Strozzi (SQL kullanmayan ilişkisel veritabanı), 2009'da bugünkü anlamı; mini soru LEFT JOIN sonrası WHERE sağ sütun NULL satırları düşürür (B) — kaynak: Wikipedia, strozzi.it
 2026-12-11 23:00 iyi geceler: Nintendo 1889 Kyoto, Fusajiro Yamauchi, hanafuda kartları — kaynak: Nintendo, Britannica
+2026-12-12 09:00 günaydın: IBM DB2 1983 ana bilgisayarlar (MVS) için, bugün bankalarda; mini soru SELECT 1 UNION SELECT 1 → 1 satır (A) — kaynak: IBM, Wikipedia
+2026-12-12 23:00 iyi geceler: PlayStation 3 Aralık 1994 Japonya, Sony'nin ilk konsolu, CD — kaynak: Sony, Wikipedia
