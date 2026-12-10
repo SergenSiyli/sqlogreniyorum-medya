@@ -1,0 +1,48 @@
+[
+ {
+  "id": "2026-12-12_0900_story_gunaydin_v5",
+  "hedef": "2026-12-12T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-12_1230_reel_null_4hata_derleme",
+  "hedef": "2026-12-12T12:30",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/reel_null_4hata_derleme.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/reel_null_4hata_derleme_kapak.png",
+  "aciklama": "SQL bu 4 hatayı sana söylemez. Hepsi NULL 😅\n📌 Kaydet: 4 NULL kuralı videonun sonunda.\n🏷️ Hangisini yaşadın: 1, 2, 3 mü 4 mü? Sadece numarayı yaz 👇\n30 Günde SQL'in en çok kaydedilen NULL bölümlerinden. Her biri ayrı bölüm; tamamı profilde, her gün 18:00 yeni gün.\n\n1) WHERE tel = NULL → 0 satır. Doğrusu: WHERE tel IS NULL → 2 satır.\n2) COUNT(takip) ... WHERE takip IS NULL → 0. Doğrusu: COUNT(*) → 3.\n3) AVG(tutar) ... WHERE tarih = '2026-12' → NULL (hiç satır eşleşmedi). Doğrusu: LIKE '2026-12%' → 500.\n4) AVG(puan) → 60 (Can'ın NULL'u yok sayıldı). 0 saymak için: AVG(COALESCE(puan, 0)) → 40.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #null"
+ },
+ {
+  "id": "2026-12-12_1300_story_anket_v5",
+  "hedef": "2026-12-12T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-12_1800_reel_30gun_gun19_union",
+  "hedef": "2026-12-12T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/reel_30gun_sql_gun19_union.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/reel_30gun_sql_gun19_union_kapak.png",
+  "aciklama": "Ocak ve Şubat'ı birleştirdim, 2 sipariş kayboldu 😅\n🏷️ Kaç farklı müşteri döner? SELECT musteri FROM ocak UNION SELECT musteri FROM subat; → A) 4 satır mı B) 6 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: UNION kopya kartı videonun sonunda.\n30 Günde SQL · Gün 19/30: UNION. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT musteri, tutar FROM ocak UNION SELECT musteri, tutar FROM subat; → 4 satır. Ali (100 TL) ve Ece (250 TL) iki ayda da aynı tutarı ödedi; UNION bu satırları tekrar sayıp sildi. Ciro 1.400 TL yerine 1.050 TL.\n\nDoğrusu: UNION ALL → 6 satır, 1.400 TL.\nKural: UNION tekrarı siler. Hepsi lazımsa UNION ALL (üstelik daha hızlı).\n\nYarın Gün 20/30: NOT IN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #union"
+ },
+ {
+  "id": "2026-12-12_1805_story_duyuru_gun19",
+  "hedef": "2026-12-12T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-12_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-12T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-12_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-12T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@0aa615b026623870a729757808164b4f2071e67f/gun/2026-12-12/story_2300_iyigeceler_v5.png"
+ }
+]
