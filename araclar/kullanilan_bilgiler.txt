@@ -99,3 +99,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-11 23:00 iyi geceler: Nintendo 1889 Kyoto, Fusajiro Yamauchi, hanafuda kartları — kaynak: Nintendo, Britannica
 2026-12-12 09:00 günaydın: IBM DB2 1983 ana bilgisayarlar (MVS) için, bugün bankalarda; mini soru SELECT 1 UNION SELECT 1 → 1 satır (A) — kaynak: IBM, Wikipedia
 2026-12-12 23:00 iyi geceler: PlayStation 3 Aralık 1994 Japonya, Sony'nin ilk konsolu, CD — kaynak: Sony, Wikipedia
+2026-12-13 09:00 günaydın: Apache Cassandra, Facebook gelen kutusu araması, 2008 açık kaynak, adı Truva kâhini Kassandra; mini soru NULL'a dayanıklı → NOT EXISTS (B) — kaynak: Facebook Engineering, Wikipedia
+2026-12-13 23:00 iyi geceler: Prince of Persia 1989, Jordan Mechner, kardeşi David'i videoya çekip rotoskopla animasyon — kaynak: Ubisoft, Wikipedia
