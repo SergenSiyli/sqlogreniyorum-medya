@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-13_0900_story_gunaydin_v5",
+  "hedef": "2026-12-13T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-13_1300_story_anket_v5",
+  "hedef": "2026-12-13T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-13_1800_reel_30gun_gun20_notin",
+  "hedef": "2026-12-13T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/reel_30gun_sql_gun20_notin.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/reel_30gun_sql_gun20_notin_kapak.png",
+  "aciklama": "Hiç sipariş vermeyen müşterileri aradım, 0 satır geldi 😅\n🏷️ IN yazsam kaç satır döner? SELECT ad FROM musteri WHERE mid IN (SELECT mid FROM siparis); → A) 2 satır mı B) 0 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: NOT IN kopya kartı videonun içinde.\n30 Günde SQL · Gün 20/30: NOT IN. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad FROM musteri WHERE mid NOT IN (SELECT mid FROM siparis); → 0 satır. siparis tablosunda tek bir mid NULL (misafir sipariş). NOT IN listesinde NULL varsa hiçbir satır gelmez, hata da vermez.\n\nDoğrusu: alt sorguya WHERE mid IS NOT NULL ekle (ya da NOT EXISTS kullan) → Burak, Deniz, Efe.\nKural: NOT IN listesinde NULL varsa sonuç boş.\n\nYarın Gün 21/30: EXISTS.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #notin"
+ },
+ {
+  "id": "2026-12-13_1805_story_duyuru_gun20",
+  "hedef": "2026-12-13T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-13_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-13T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-13_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-13T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@a467eada49a1ceaf745096fa5a07849ea1acccc5/gun/2026-12-13/story_2300_iyigeceler_v5.png"
+ }
+]
