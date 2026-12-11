@@ -378,3 +378,15 @@ SÖZ: 2026-12-10 POST seçenek "Bunu bir anneye gönder: Kimse görmese de gece 
 SÖZ: 2026-12-11 POST seçenek "Doğumda elimi tutana küçük bir not: O gün elini öyle sıktım ki belki hâlâ hatırlıyorsundur. Ama ben en çok şunu hatırlıyorum: Hiç bırakmadın."
 SÖZ: 2026-12-11 POST seçenek "Bebeğimin fotoğrafını çekme serüvenim: 86 fotoğraf çektim. 85'i bulanık, birinde gözleri kapalı. Hiçbirini silemedim."
 SÖZ: 2026-12-11 POST seçenek "Annelik bana şunu öğretti: Her şeyi doğru yapmak zorunda değilim. En yorgun günün akşamında bile sarılıp yeniden başlayabilirim. Sevgi her gün yeniden başlar."
+2026-12-12 günaydın: vücudun en küçük kemiği orta kulaktaki üzengi kemiği — Britannica
+2026-12-12 hamilelik soru-cevap: göğüslerden sarımsı sıvı = ağız sütü (kolostrum), normal; olmaması da normal — NHS
+2026-12-12 bebek soru-cevap: mobilyaya tutunarak yürüme en geç 12. ay — CDC
+2026-12-12 temizlik soru-cevap: diş fırçası yaklaşık 3 ayda bir, kıllar yıpranınca daha erken — NHS
+2026-12-12 ek gıda soru-cevap: başını çevirme/ağzını kapatma/kaşığı itme doyma işareti, zorlama — NHS Start for Life
+2026-12-12 bilgi soru-cevap: gökkuşağı için Güneş arkada, yağmur önde — Met Office
+2026-12-12 bilgi kartı: Truva Antik Kenti (Çanakkale) 1998 UNESCO, ~4.000 yıllık katmanlar — UNESCO
+2026-12-12 bilgi kartı: Ay hep aynı yüzü gösterir, dönme = dolanma ~27 gün — NASA
+2026-12-12 iyi geceler (küçük not, özel gün): 13 Aralık İsveç'te Lucia Günü — Britannica
+SÖZ: 2026-12-12 POST seçenek "Anne arkadaşıma küçük bir not: Gece 3'te yazdığım mesaja 'Ben de uyanığım' diye cevap verdin. O gece bebek yine uyumadı. Ama ben ilk kez yalnız hissetmedim."
+SÖZ: 2026-12-12 POST seçenek "Bebek uyurken evin kuralları: Kapı dört saniyede açılır. Telefon sessizde. Hapşırık yutulur. Ve tam o an: kurye zile basar."
+SÖZ: 2026-12-12 POST seçenek "Benim için sıradan, onun için ilk: Benim için: pencereye düşen birkaç kar tanesi. Onun için: gökyüzünden gelen ilk sihir."

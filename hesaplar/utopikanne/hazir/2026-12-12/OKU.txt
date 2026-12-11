@@ -1,0 +1,19 @@
+12 ARALIK CUMARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Vücudun en küçük kemiği orta kulaktaki üzengi kemiği (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Göğüslerden sarımsı sıvı = ağız sütü (kolostrum), normal; hiç olmaması da normal (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Mobilyaya tutunarak yürüme en geç 12. ay, birçoğu daha erken (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Diş fırçası yaklaşık 3 ayda bir, kıllar yıpranınca daha erken (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Başını çevirip ağzını kapatıyorsa doymuş olabilir, zorlama (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Gökkuşağı için Güneş arkamızda olmalı (Met Office) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Truva Antik Kenti (Çanakkale) 1998'den beri UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Ay bize hep aynı yüzünü gösterir (NASA)
+iyi_geceler.png — Yarın için küçük not: 13 Aralık İsveç'te Lucia Günü (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cumartesi Reels günü; seçenekler Pazartesi'ye saklanabilir):
+secenek_A.png — Anne arkadaşıma küçük bir not: gece 3 mesajı, "ilk kez yalnız hissetmedim" (ETİKETLETİR)
+secenek_B.png — Bebek uyurken evin kuralları… ve kurye zile basar (MİZAH)
+secenek_C.png — Benim için sıradan, onun için ilk: ilk kar (DUYGUSAL, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
