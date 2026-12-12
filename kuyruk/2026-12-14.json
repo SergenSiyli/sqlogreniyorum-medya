@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-14_0900_story_gunaydin_v5",
+  "hedef": "2026-12-14T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-14_1300_story_anket_v5",
+  "hedef": "2026-12-14T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-14_1800_reel_30gun_gun21_exists",
+  "hedef": "2026-12-14T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/reel_30gun_sql_gun21_exists.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/reel_30gun_sql_gun21_exists_kapak.png",
+  "aciklama": "Ödev teslim eden öğrencileri aradım, 6'sı da geldi 😅\n🏷️ teslim tablosu boşken kaç satır döner? SELECT ad FROM ogrenci WHERE EXISTS (SELECT 1 FROM teslim); → A) 0 satır mı B) 6 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: EXISTS kopya kartı videonun içinde.\n30 Günde SQL · Gün 21/30: EXISTS. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad FROM ogrenci o WHERE EXISTS (SELECT 1 FROM teslim); → 6 satır, hepsi. Alt sorgu öğrenciye bağlı değil; teslim tablosunda 1 satır bile varsa EXISTS her öğrenci için doğru olur. Hata da vermez.\n\nDoğrusu: alt sorguyu dış tabloya bağla → WHERE t.oid = o.oid → Ayşe, Kerem.\nKural: Bağsız EXISTS = hep doğru.\n\nYarın Gün 22/30: CASE WHEN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #exists"
+ },
+ {
+  "id": "2026-12-14_1805_story_duyuru_gun21",
+  "hedef": "2026-12-14T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-14_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-14T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-14_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-14T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@84840809dfdc2955e692db312cb3a1bbb84c5a87/gun/2026-12-14/story_2300_iyigeceler_v5.png"
+ }
+]
