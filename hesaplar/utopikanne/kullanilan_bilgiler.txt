@@ -390,3 +390,15 @@ SÖZ: 2026-12-11 POST seçenek "Annelik bana şunu öğretti: Her şeyi doğru y
 SÖZ: 2026-12-12 POST seçenek "Anne arkadaşıma küçük bir not: Gece 3'te yazdığım mesaja 'Ben de uyanığım' diye cevap verdin. O gece bebek yine uyumadı. Ama ben ilk kez yalnız hissetmedim."
 SÖZ: 2026-12-12 POST seçenek "Bebek uyurken evin kuralları: Kapı dört saniyede açılır. Telefon sessizde. Hapşırık yutulur. Ve tam o an: kurye zile basar."
 SÖZ: 2026-12-12 POST seçenek "Benim için sıradan, onun için ilk: Benim için: pencereye düşen birkaç kar tanesi. Onun için: gökyüzünden gelen ilk sihir."
+2026-12-13 günaydın: Ay'ın yer çekimi Dünya'nınkinin ~altıda biri — NASA
+2026-12-13 hamilelik soru-cevap: karındaki koyu çizgi (linea nigra) sık, zararsız, doğumdan sonra solar — NHS
+2026-12-13 bebek soru-cevap: iki şeyi birbirine vurma en geç 9. ay — CDC
+2026-12-13 temizlik soru-cevap: meyve-sebze sabunsuz/deterjansız akan suda ovarak yıka — FDA
+2026-12-13 ek gıda soru-cevap: yeni besini bebek sakin, çok aç/yorgun değilken dene — NHS Start for Life
+2026-12-13 bilgi soru-cevap: karadaki en hızlı hayvan çita, 100 km/sa üstü kısa mesafe — Smithsonian Ulusal Hayvanat Bahçesi
+2026-12-13 bilgi kartı: Çatalhöyük (Konya) 9.000+ yıl, damdan giriş, 2012 UNESCO — UNESCO
+2026-12-13 bilgi kartı: Mars kırmızısı pas (demir oksit) — NASA
+2026-12-13 iyi geceler (küçük not, tarihli): 14 Aralık 1911 Amundsen Güney Kutbu'na ilk ulaştı — Britannica
+SÖZ: 2026-12-13 POST seçenek "Komşuma küçük bir not: Bebek uyuyor diye zile basmadın, kapıya sıcak bir tencere çorba bıraktın. Senin için belki küçük bir şeydi. Ama o gün bana kocaman bir nefes oldu."
+SÖZ: 2026-12-13 POST seçenek "Bebeği uyutma operasyonu: Ninni: dört tane. Sallama: koridorda otuz tur. Beyaz gürültü: açık. Uyuduğu yer: markete giderken, arabada."
+SÖZ: 2026-12-13 POST seçenek "Annelikten sonra ellerim: Eskiden ellerime en çok yüzük, oje yakışır sanırdım. Şimdi en güzel hâlleri: onun minik elini tutarken."

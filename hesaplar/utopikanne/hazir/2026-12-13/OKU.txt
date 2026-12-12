@@ -1,0 +1,19 @@
+13 ARALIK PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Ay'ın yer çekimi Dünya'nınkinin yaklaşık altıda biri, "Ay'da 6 kat daha hafif" (NASA)
+soru_hamilelik.png + cevap_hamilelik.png — Karındaki koyu çizgi (linea nigra) sık görülür, zararsız, genelde doğumdan sonra solar (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — İki şeyi birbirine vurarak ses çıkarma en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Meyve-sebze sabunsuz, akan suda ovarak yıkanır (FDA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Yeni besini bebek sakin, çok aç/yorgun değilken dene (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Karadaki en hızlı hayvan çita, kısa mesafede 100 km/sa üstü (Smithsonian) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Çatalhöyük (Konya) 9.000 yılı aşkın yerleşim, evlere damdan girilirdi, 2012 UNESCO (UNESCO)
+bilgi_2.png — Mars'ı kırmızı gösteren pas (demir oksit) (NASA)
+iyi_geceler.png — Yarın için küçük not: 14 Aralık 1911 Amundsen (Norveç) Güney Kutbu'na ilk ulaştı (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazar boş gün; seçenekler Pazartesi'ye saklanabilir):
+secenek_A.png — Komşuma küçük bir not: kapıya bırakılan çorba (ETİKETLETİR)
+secenek_B.png — Bebeği uyutma operasyonu… uyuduğu yer: arabada (MİZAH)
+secenek_C.png — Annelikten sonra ellerim: en güzel hâli minik elini tutarken (DUYGUSAL, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
