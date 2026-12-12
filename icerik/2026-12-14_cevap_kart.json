@@ -1,0 +1,1 @@
+{"ad": "story_2100_cevap_kart", "seri": "BUGÜNÜN CEVAPLARI 🎯", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Reels sorusu: teslim boşken kaç satır?", "baslik": "Cevap: *A* (0 satır)", "alt": "Alt sorgu hiç satır döndürmezse EXISTS yanlış olur, kimse gelmez. Anket: EXISTS (SELECT NULL) → 1 (NULL da bir satırdır). Günaydın sorusu: A) EXISTS."}]}

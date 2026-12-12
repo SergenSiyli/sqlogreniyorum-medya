@@ -1,0 +1,7 @@
+ogrenci: [(1, 'Ayşe'), (2, 'Berk'), (3, 'Cem'), (4, 'Defne'), (5, 'Emre'), (6, 'Kerem')]
+teslim: [(11, 1), (12, 6), (13, 1)]
+EKRAN YANLIS bagsiz EXISTS: [('Ayşe',), ('Berk',), ('Cem',), ('Defne',), ('Emre',), ('Kerem',)]
+EKRAN DOGRU bagli EXISTS: [('Ayşe',), ('Kerem',)]
+YORUM teslim bosken bagsiz EXISTS (A=0 dogru): []
+ANKET SELECT EXISTS (SELECT NULL): [(1,)]
+GUNAYDIN mini soru: eslesen satir var mi -> EXISTS (bilgi)
