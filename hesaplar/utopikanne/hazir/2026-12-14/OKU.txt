@@ -1,0 +1,19 @@
+14 ARALIK PAZARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: deniz atlarında yavruları baba dünyaya getirir (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Baş dönmesi: yavaşça kalk, dönerse otur/yan yat; bulanık görme, kanama, karın ağrısı varsa hemen doktora (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Yabancılardan çekinme, sana yapışma en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Biri hastayken kapı kolu, ışık düğmesi, kumanda gibi sık dokunulan yüzeyleri daha sık temizle (CDC) → Öne çıkan: Aren
+soru_ekgida.png + cevap_ekgida.png — Bebek izleyip taklit ederek öğrenir: ailecek aynı sofrada birlikte yemek (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Penguenlerin neredeyse tamamı Güney Yarımküre'de, Kuzey Kutbu'nda doğal penguen yok (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Hattuşa (Boğazkale, Çorum) Hititlerin başkenti, 1986 UNESCO (UNESCO)
+bilgi_2.png — Ananas tek meyve değil, çok sayıda çiçeğin meyvelerinin birleşimi (Britannica)
+iyi_geceler.png — Yarın için küçük not: 15 Aralık Zamenhof Günü, Esperanto'nun yaratıcısı (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazartesi post günü):
+secenek_A.png — Eşime küçük bir not: dağınık saç, eski tişört, "Çok güzelsin" (ETİKETLETİR)
+secenek_B.png — Annelikte zaman birimleri: "beş dakika uzanayım" = 40 saniye (MİZAH)
+secenek_C.png — Yeni anneye küçük bir not: ağlaman, yorulman normal (DUYGUSAL, GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

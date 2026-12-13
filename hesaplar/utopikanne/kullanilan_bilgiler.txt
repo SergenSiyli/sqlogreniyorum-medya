@@ -402,3 +402,15 @@ SÖZ: 2026-12-12 POST seçenek "Benim için sıradan, onun için ilk: Benim içi
 SÖZ: 2026-12-13 POST seçenek "Komşuma küçük bir not: Bebek uyuyor diye zile basmadın, kapıya sıcak bir tencere çorba bıraktın. Senin için belki küçük bir şeydi. Ama o gün bana kocaman bir nefes oldu."
 SÖZ: 2026-12-13 POST seçenek "Bebeği uyutma operasyonu: Ninni: dört tane. Sallama: koridorda otuz tur. Beyaz gürültü: açık. Uyuduğu yer: markete giderken, arabada."
 SÖZ: 2026-12-13 POST seçenek "Annelikten sonra ellerim: Eskiden ellerime en çok yüzük, oje yakışır sanırdım. Şimdi en güzel hâlleri: onun minik elini tutarken."
+2026-12-14 günaydın: deniz atlarında yavruları baba dünyaya getirir (karın kesesi) — Britannica
+2026-12-14 hamilelik soru-cevap: baş dönmesi, yavaş kalk, otur/yan yat, sırtüstüyse yan dön; bulanık görme/kanama/karın ağrısı → doktor — NHS
+2026-12-14 bebek soru-cevap: yabancılardan çekinme, sana yapışma en geç 9. ay — CDC
+2026-12-14 temizlik soru-cevap: biri hastayken sık dokunulan yüzeyler (kapı kolu, ışık düğmesi, kumanda) daha sık temizlenir — CDC
+2026-12-14 ek gıda soru-cevap: bebek izleyip taklit ederek öğrenir, ailecek aynı sofrada birlikte yemek — NHS Start for Life
+2026-12-14 bilgi soru-cevap: penguenlerin neredeyse tamamı Güney Yarımküre'de, Kuzey Kutbu'nda doğal penguen yok — Britannica
+2026-12-14 bilgi kartı: Hattuşa (Boğazkale, Çorum) Hitit başkenti, 1986 UNESCO — UNESCO
+2026-12-14 bilgi kartı: ananas çok sayıda çiçeğin meyvelerinin birleşimi (bileşik meyve) — Britannica
+2026-12-14 iyi geceler (küçük not, özel gün): 15 Aralık Zamenhof Günü, 1859 Białystok (Polonya), Esperanto — Britannica
+SÖZ: 2026-12-14 POST seçenek "Eşime küçük bir not: Saçım dağınık, gözlerim uykusuz, üstümde yine o eski tişört. Sen bana bakıp 'Çok güzelsin' dedin. İnanmadım… ama çok iyi geldi."
+SÖZ: 2026-12-14 POST seçenek "Annelikte zaman birimleri: 'Beş dakika uzanayım' = 40 saniye. 'Hızlıca duş alayım' = kapı aralık, kulak bebekte. 'Bu akşam erken yatacağım' = gece yarısı, elde telefon, bebeğin fotoğrafları."
+SÖZ: 2026-12-14 POST seçenek "Yeni anneye küçük bir not: Ağlaman normal. Yorulman normal. Her şeyi bilmemen de normal. O minik bebek seni zaten tanıyor: sesini, kokunu, kalbinin ritmini."
