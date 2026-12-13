@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "SELECT CASE WHEN NULL THEN 'E' ELSE 'H' END;", "baslik": "Ne döner?", "secenekler": ["E", "H"], "cevap_notu": "Cevap 21:00'de."}]}

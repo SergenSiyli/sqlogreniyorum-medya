@@ -1,0 +1,5 @@
+sinav: [('Ayşe', 85), ('Berk', None), ('Cem', 40), ('Defne', None), ('Emre', 70)]
+EKRAN YANLIS CASE puan WHEN NULL: [('Ayşe', 'Girdi'), ('Berk', 'Girdi'), ('Cem', 'Girdi'), ('Defne', 'Girdi'), ('Emre', 'Girdi')]
+EKRAN DOGRU WHEN puan IS NULL: [('Ayşe', 'Girdi'), ('Berk', 'Girmedi'), ('Cem', 'Girdi'), ('Defne', 'Girmedi'), ('Emre', 'Girdi')]
+YORUM ELSE'siz (A=NULL dogru): [(None,)]
+ANKET SELECT CASE WHEN NULL THEN 'E' ELSE 'H' END: [('H',)]

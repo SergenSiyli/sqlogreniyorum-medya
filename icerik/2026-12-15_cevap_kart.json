@@ -1,0 +1,1 @@
+{"ad": "story_2100_cevap_kart", "seri": "BUGÜNÜN CEVAPLARI 🎯", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Reels sorusu: ELSE'yi silsem Berk ne alır?", "baslik": "Cevap: *A* (NULL)", "alt": "Hiçbir WHEN tutmaz, ELSE de yoksa CASE NULL döndürür. Anket: CASE WHEN NULL → H (NULL doğru sayılmaz, ELSE çalışır). Günaydın sorusu: A) CASE WHEN."}]}

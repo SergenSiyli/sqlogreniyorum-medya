@@ -103,3 +103,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-13 23:00 iyi geceler: Prince of Persia 1989, Jordan Mechner, kardeşi David'i videoya çekip rotoskopla animasyon — kaynak: Ubisoft, Wikipedia
 2026-12-14 09:00 günaydın: Hadoop adı Doug Cutting'in oğlunun sarı oyuncak filinden, logo da o fil; mini soru eşleşen satır var mı → EXISTS (A) — kaynak: Apache Hadoop, Wikipedia
 2026-12-14 23:00 iyi geceler: Pokémon (Pocket Monsters) 1996 Game Boy, Satoshi Tajiri'nin böcek toplama hobisi — kaynak: The Pokémon Company, Wikipedia
+2026-12-15 09:00 günaydın: Elasticsearch, Shay Banon'un aşçılık okuluna giden eşi için yazdığı tarif araması (Compass) projesinden doğdu; mini soru koşula göre etiket → CASE WHEN (A) — kaynak: Elastic, Wikipedia
+2026-12-15 23:00 iyi geceler: The Legend of Zelda 1986, Shigeru Miyamoto'nun Kyoto yakınlarında çocukluk keşifleri (tepe, orman, mağara) — kaynak: Nintendo, Wikipedia
