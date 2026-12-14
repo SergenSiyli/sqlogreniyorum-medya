@@ -414,3 +414,15 @@ SÖZ: 2026-12-13 POST seçenek "Annelikten sonra ellerim: Eskiden ellerime en ç
 SÖZ: 2026-12-14 POST seçenek "Eşime küçük bir not: Saçım dağınık, gözlerim uykusuz, üstümde yine o eski tişört. Sen bana bakıp 'Çok güzelsin' dedin. İnanmadım… ama çok iyi geldi."
 SÖZ: 2026-12-14 POST seçenek "Annelikte zaman birimleri: 'Beş dakika uzanayım' = 40 saniye. 'Hızlıca duş alayım' = kapı aralık, kulak bebekte. 'Bu akşam erken yatacağım' = gece yarısı, elde telefon, bebeğin fotoğrafları."
 SÖZ: 2026-12-14 POST seçenek "Yeni anneye küçük bir not: Ağlaman normal. Yorulman normal. Her şeyi bilmemen de normal. O minik bebek seni zaten tanıyor: sesini, kokunu, kalbinin ritmini."
+2026-12-15 günaydın: Dünya Güneş'e en çok ocak başında yaklaşır, mevsimleri eksen eğikliği yapar — NASA
+2026-12-15 hamilelik soru-cevap: el/ayak tabanında yoğun kaşıntı → hemen doktor/ebe, gebelik kolestazı — NHS
+2026-12-15 bebek soru-cevap: eşyayı bir elinden diğerine geçirme en geç 9. ay — CDC
+2026-12-15 temizlik soru-cevap: eller gözle görülür kirli/yağlıysa dezenfektan değil sabun-su — CDC
+2026-12-15 ek gıda soru-cevap: iştah günden güne değişir, zorlama, açlık-tokluk işaretleri — NHS Start for Life
+2026-12-15 bilgi soru-cevap: gökyüzü mavi, mavi ışık daha çok saçılır — NASA
+2026-12-15 bilgi kartı: Selimiye Camii (Edirne) Mimar Sinan, 2011 UNESCO — UNESCO
+2026-12-15 bilgi kartı: kutup ışıkları Güneş'ten gelen yüklü parçacıklar — NASA
+2026-12-15 iyi geceler (küçük not, tarihli): 16 Aralık 1775 Jane Austen doğdu (İngiltere) — Britannica
+SÖZ: 2026-12-15 POST seçenek "Anneme küçük bir not: Bebekken kaç gece uykusuz kaldığını sana hiç sormamıştım. Şimdi soruyorum… ve her cevabında sana biraz daha sarılmak istiyorum."
+SÖZ: 2026-12-15 POST seçenek "Bebeğe kaşıkla yemek yedirmek: Yemeğin %10'u: ağızda. %30'u: önlükte. %60'ı: duvarda, yerde ve nedense benim kaşımda."
+SÖZ: 2026-12-15 POST seçenek "Anne olunca anladım ki: 'Bir dakika' bazen bir saat sürer. 'İyiyim' bazen 'çok yorgunum' demektir. Ve 'seni seviyorum' artık bir kelime değil, bütün bir gün."

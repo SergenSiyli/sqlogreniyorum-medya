@@ -1,0 +1,19 @@
+15 ARALIK SALI — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Dünya Güneş'e en çok ocak başında yaklaşır; kışı eksen eğikliği yaşatır (NASA)
+soru_hamilelik.png + cevap_hamilelik.png — El ve ayak tabanlarında yoğun kaşıntı → hemen doktora/ebeye; gebelik kolestazı işareti olabilir (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Oyuncağı bir elinden diğerine geçirme en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Eller gözle görülür kirli/yağlıysa dezenfektan değil sabun-su (CDC) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Bebeğin iştahı günden güne değişir, normal; zorlama (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Gökyüzü neden mavi: mavi ışık havada daha çok saçılır (NASA) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Selimiye Camii (Edirne) Mimar Sinan'ın eseri, 2011 UNESCO (UNESCO)
+bilgi_2.png — Kutup ışıklarını Güneş'ten gelen yüklü parçacıklar oluşturur (NASA)
+iyi_geceler.png — Yarın için küçük not: 16 Aralık Jane Austen'ın doğum günü, 1775 İngiltere (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Salı Reels günü; seçenekler Çarşamba/Cuma için saklanabilir):
+secenek_A.png — Anneme küçük bir not: kaç gece uykusuz kaldığını şimdi soruyorum (ETİKETLETİR / GÖNDERTİR)
+secenek_B.png — Bebeğe kaşıkla yemek yedirmek: %10 ağızda, %60 duvarda… ve kaşımda (MİZAH)
+secenek_C.png — Anne olunca anladım ki: 'seni seviyorum' artık bütün bir gün (DUYGUSAL)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
