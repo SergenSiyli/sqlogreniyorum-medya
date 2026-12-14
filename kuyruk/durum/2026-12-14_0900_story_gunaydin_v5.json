@@ -1,0 +1,8 @@
+{
+ "id": "2026-12-14_0900_story_gunaydin_v5",
+ "hedef": "2026-12-14T09:00",
+ "tur": "STORY",
+ "durum": "hata",
+ "hata": "API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"ASRJtA5YpunJnUItHUGlI3r\"}}",
+ "zaman": "2026-12-14T08:58:38+03:00"
+}
