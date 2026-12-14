@@ -105,3 +105,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-14 23:00 iyi geceler: Pokémon (Pocket Monsters) 1996 Game Boy, Satoshi Tajiri'nin böcek toplama hobisi — kaynak: The Pokémon Company, Wikipedia
 2026-12-15 09:00 günaydın: Elasticsearch, Shay Banon'un aşçılık okuluna giden eşi için yazdığı tarif araması (Compass) projesinden doğdu; mini soru koşula göre etiket → CASE WHEN (A) — kaynak: Elastic, Wikipedia
 2026-12-15 23:00 iyi geceler: The Legend of Zelda 1986, Shigeru Miyamoto'nun Kyoto yakınlarında çocukluk keşifleri (tepe, orman, mağara) — kaynak: Nintendo, Wikipedia
+2026-12-16 09:00 günaydın: DuckDB adı kurucu Hannes Mühleisen'in evcil ördeği Wilbur'dan; mini soru NULL yerine varsayılan → COALESCE (B) — kaynak: DuckDB, Wikipedia
+2026-12-16 23:00 iyi geceler: Sonic the Hedgehog 1991 Sega Mega Drive, Mario'ya rakip; Naoto Ohshima tasarım, Yuji Naka program — kaynak: Sega, Wikipedia

@@ -1,0 +1,6 @@
+siparis: [('Ali', 100, 30), ('Ece', 250, None), ('Can', 80, 20), ('Deniz', 400, None), ('Mert', 60, 25)]
+EKRAN YANLIS fiyat + kargo: [('Ali', 130), ('Ece', None), ('Can', 100), ('Deniz', None), ('Mert', 85)]
+EKRAN DOGRU COALESCE(kargo, 0): [('Ali', 130), ('Ece', 250), ('Can', 100), ('Deniz', 400), ('Mert', 85)]
+SUM yanlis/dogru: [(315, 965)]
+YORUM COALESCE(0, kargo) Ali (B=100 dogru): [(100,)]
+ANKET SELECT 5 + COALESCE(NULL, 0) + NULL: [(None,)]
