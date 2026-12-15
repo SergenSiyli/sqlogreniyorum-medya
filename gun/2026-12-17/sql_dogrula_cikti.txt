@@ -1,0 +1,7 @@
+urun: [('Telefon X', 'Telefon', 30000), ('Telefon Mini', 'Telefon', 18000), ('Kulaklık Pro', 'Kulaklık', 4500), ('Kulaklık Lite', 'Kulaklık', 1200), ('Laptop Air', 'Laptop', 42000), ('Laptop 15', 'Laptop', 35000)]
+EKRAN YANLIS kategori = kategori: [('Laptop Air',)]
+ic sorgu tek basina MAX: [(42000,)]
+EKRAN DOGRU u.kategori: [('Telefon X',), ('Kulaklık Pro',), ('Laptop Air',)]
+YORUM MIN (A=3 satir dogru): [('Telefon Mini',), ('Kulaklık Lite',), ('Laptop 15',)]
+ANKET SELECT 10 > (SELECT AVG(x) FROM bos): [] [(None,)]
+GUNAYDIN mini: sorgu icinde sorgu -> alt sorgu (bilgi)
