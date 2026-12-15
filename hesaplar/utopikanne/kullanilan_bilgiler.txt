@@ -426,3 +426,15 @@ SÖZ: 2026-12-14 POST seçenek "Yeni anneye küçük bir not: Ağlaman normal. Y
 SÖZ: 2026-12-15 POST seçenek "Anneme küçük bir not: Bebekken kaç gece uykusuz kaldığını sana hiç sormamıştım. Şimdi soruyorum… ve her cevabında sana biraz daha sarılmak istiyorum."
 SÖZ: 2026-12-15 POST seçenek "Bebeğe kaşıkla yemek yedirmek: Yemeğin %10'u: ağızda. %30'u: önlükte. %60'ı: duvarda, yerde ve nedense benim kaşımda."
 SÖZ: 2026-12-15 POST seçenek "Anne olunca anladım ki: 'Bir dakika' bazen bir saat sürer. 'İyiyim' bazen 'çok yorgunum' demektir. Ve 'seni seviyorum' artık bir kelime değil, bütün bir gün."
+2026-12-16 günaydın: siyah, yeşil, beyaz çay aynı bitkiden (Camellia sinensis), fark işlemede — Britannica
+2026-12-16 hamilelik soru-cevap: çatlaklar çok sık, zamanla solar, kremlerin önlediğine güçlü kanıt yok — NHS
+2026-12-16 bebek soru-cevap: kendi başına birkaç adım en geç 15. ay — CDC
+2026-12-16 temizlik soru-cevap: dezenfekte etmeden önce sabun/deterjanla temizle, etiket talimatı — CDC
+2026-12-16 ek gıda soru-cevap: ek gıdaya hazır olma 3 işaret (dik oturma/baş, göz-el-ağız, yutma); gece uyanma/yumruk emme işaret değil — NHS Start for Life
+2026-12-16 bilgi soru-cevap: gökkuşağı Güneş arkandayken görünür — Met Office
+2026-12-16 bilgi kartı: Divriği Ulu Camii ve Darüşşifası (Sivas) 13. yy, 1985 UNESCO — UNESCO
+2026-12-16 bilgi kartı: yer fıstığı baklagil, toprak altında olgunlaşır — Britannica
+2026-12-16 iyi geceler (küçük not, tarihli): 17 Aralık 1903 Wright kardeşler ilk motorlu uçuş, Kitty Hawk (Kuzey Karolina, ABD), 12 sn — Smithsonian NASM
+SÖZ: 2026-12-16 POST seçenek "Eski arkadaşıma küçük bir not: Artık mesajlarına geç dönüyorum, buluşmaları hep erteliyorum. Ama sen hâlâ 'Ne zaman müsaitsen' diyorsun. Bu cümle bana çok iyi geliyor."
+SÖZ: 2026-12-16 POST seçenek "Kışın sabah hazırlığı: Bebek: body, hırka, tulum, bere, patik, battaniye. Ben: pijamanın üstüne mont."
+SÖZ: 2026-12-16 POST seçenek "Sana annelik ederken: Yavaşlamayı, küçük şeylere sevinmeyi, bir gülücükle bütün yorgunluğu unutmayı senden öğrendim."
