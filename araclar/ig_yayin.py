@@ -261,7 +261,9 @@ def yayin_turu(uid):
                     # 16 Kasım: Meta, sağlam bir Reels'i geçici olarak "konteyner ERROR" ile reddetti (aynı dosya
                     # sonra sorunsuz yüklendi) → Reels'te ERROR olursa 3 dk sonra 1 kez daha denenir.
                     reel_err = o["tur"] in ("REEL", "TRIAL_REEL") and "konteyner ERROR" in str(e) and deneme == 0
-                    if deneme == 2 or not (reel_err or any(k in str(e) for k in ("2207052", "alınamadı", "Only photo or video"))):
+                    # 14 Aralık: 09:00 story konteyneri "API 500 ... unknown error (code 1)" ile 4 iç denemede (~30 sn) düştü;
+                    # Meta'nın geçici 500'ü için de 20 sn arayla 2 dış deneme daha yapılır.
+                    if deneme == 2 or not (reel_err or any(k in str(e) for k in ("2207052", "alınamadı", "Only photo or video", "API 500"))):
                         raise
                     print(f"  {'konteyner ERROR' if reel_err else 'medya alınamadı'}, tekrar denenecek ({deneme + 1})", flush=True)
                     time.sleep(180 if reel_err else 20)

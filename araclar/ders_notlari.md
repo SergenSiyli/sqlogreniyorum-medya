@@ -65,3 +65,7 @@ Biçim: tarih · sorun · neden · kalıcı çözüm · sorumlu rol
 - 2026-12-07 (sabah nöbeti) · 29 Kasım-5 Aralık net +15 takipçi (~+2,5/gün); Reels ya ~1.100-1.170 ya ~180-310 erişim alıyor · Yabancıya itilenler NULL/eksik veri hatası (Gün 9, 11, 13), tabanda kalanlar sözdizimi hatası (Gün 10 BETWEEN, Gün 12 SUM tırnak) · Gün 16 HAVING ve sonrası NULL/eksik veri açısıyla · İçerik
 
 - 2026-12-09 (sabah nöbeti) · 1-7 Aralık net +7 takipçi; Gün 9-15 Reels'in hepsinde yorum 0, Gün 14 %40,5 izlenme + 8 kayıtla bile · Yorum sorusu açık uçlu (sorguyu kafada çalıştırıp sayı yazmak, yanlış çıkma riski) → kimse yazmıyor; etiket çağrısı da değiştirmedi · 11 Aralık Gün 18'den itibaren A/B iki şıklı soru, "yoruma sadece harfi yaz" · Yorum çağrısı tek dokunuşa yakın olmalı; 13:00 anket story'leri iki şıkla cevap topluyor
+
+- 2026-12-15 (sabah nöbeti) · 14 Aralık 09:00 günaydın story'si "hata": Meta API 500 OAuthException code 1 "unknown error" (konteyner adımı, 08:58) · istek() 500'ü yalnız 4 kez ~30 sn içinde deniyordu; geçici Meta 500'ü daha uzun sürdü ve dış döngü "API 500"ü tekrar denenecek hatalar arasında saymıyordu · ig_yayin.py dış döngüsüne "API 500" eklendi (20 sn arayla 2 dış deneme daha, toplam ~1,5 dk) · Yayın
+
+- 2026-12-15 (sabah nöbeti) · 7-13 Aralık net +40 takipçi (~+5,7/gün); Gün 21 EXISTS ~13 saatte 186 erişim (Gün 20 NOT IN aynı yaşta 469, sonra 1.364) · Kanca "6'sı da geldi" (fazla sonuç) idi; yabancıya itilenler hep kayıp/boş sonuç kancası · Gün 24'ten itibaren kanca 3. satırı kayıp/boş sonuç zorunlu · İçerik
