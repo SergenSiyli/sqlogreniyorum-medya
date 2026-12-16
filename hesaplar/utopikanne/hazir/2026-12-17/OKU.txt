@@ -1,0 +1,19 @@
+17 ARALIK PERŞEMBE — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: gece gökyüzünün en parlak yıldızı Sirius, ~8,6 ışık yılı (NASA)
+soru_hamilelik.png + cevap_hamilelik.png — Düzensiz, genelde ağrısız sıkışmalar (Braxton Hicks) çoğu zaman normal; düzenli/sıklaşan/ağrılıysa ebe-doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — İki küçük küpü üst üste koyma en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Hasta birinin çamaşırı: silkeleme, uygun en sıcak suyla yıka, tamamen kurut (CDC) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — 1 yaş altı atıştırmalık gerekmez; acıkırsa ek süt öğünü (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Geri geri uçabilen kuş: sinek kuşu (Smithsonian) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Bursa ve Cumalıkızık, Osmanlı'nın ilk başkenti, 2014 UNESCO (UNESCO)
+bilgi_2.png — Genç ayçiçekleri gün boyu Güneş'i takip eder, olgunlaşınca doğuya bakar (UC Davis, ABD)
+iyi_geceler.png — Yarın için küçük not: 18 Aralık 1892 Fındıkkıran balesi ilk kez St. Petersburg'da (Rusya) (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Perşembe Reels günü; seçenekler Cuma'ya saklanabilir):
+secenek_A.png — Anne arkadaşıma küçük bir not: "Dün gece kaç kez uyandı?" (ETİKETLETİR / GÖNDERTİR)
+secenek_B.png — Annelikte "ev toplu" = oyuncakların hepsi aynı odada (MİZAH)
+secenek_C.png — Gece 3'te minik eliyle parmağımı tutuyor (DUYGUSAL)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

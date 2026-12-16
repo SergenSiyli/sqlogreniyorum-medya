@@ -438,3 +438,15 @@ SÖZ: 2026-12-15 POST seçenek "Anne olunca anladım ki: 'Bir dakika' bazen bir 
 SÖZ: 2026-12-16 POST seçenek "Eski arkadaşıma küçük bir not: Artık mesajlarına geç dönüyorum, buluşmaları hep erteliyorum. Ama sen hâlâ 'Ne zaman müsaitsen' diyorsun. Bu cümle bana çok iyi geliyor."
 SÖZ: 2026-12-16 POST seçenek "Kışın sabah hazırlığı: Bebek: body, hırka, tulum, bere, patik, battaniye. Ben: pijamanın üstüne mont."
 SÖZ: 2026-12-16 POST seçenek "Sana annelik ederken: Yavaşlamayı, küçük şeylere sevinmeyi, bir gülücükle bütün yorgunluğu unutmayı senden öğrendim."
+2026-12-17 günaydın: gece gökyüzünün en parlak yıldızı Sirius, Büyük Köpek, ~8,6 ışık yılı — NASA
+2026-12-17 hamilelik soru-cevap: Braxton Hicks düzensiz, genelde ağrısız, çoğu zaman normal; düzenli/sıklaşan/ağrılıysa ebe-doktor — NHS
+2026-12-17 bebek soru-cevap: iki küçük nesneyi (küp) üst üste koyma en geç 15. ay — CDC
+2026-12-17 temizlik soru-cevap: hasta birinin kirli çamaşırını silkeleme, uygun en sıcak su, tamamen kurut, el yıka — CDC
+2026-12-17 ek gıda soru-cevap: 1 yaş altı atıştırmalık gerekmez, öğün arası acıkırsa ek süt öğünü — NHS Start for Life
+2026-12-17 bilgi soru-cevap: sinek kuşu geri geri uçabilir, havada asılı durur — Smithsonian Ulusal Hayvanat Bahçesi
+2026-12-17 bilgi kartı: Bursa ve Cumalıkızık, Osmanlı'nın ilk başkenti, 2014 UNESCO — UNESCO
+2026-12-17 bilgi kartı: genç ayçiçekleri Güneş'i takip eder, olgunlaşınca doğuya bakar — UC Davis
+2026-12-17 iyi geceler (küçük not, tarihli): 18 Aralık 1892 Fındıkkıran balesi ilk kez St. Petersburg (Rusya), Çaykovski — Britannica
+SÖZ: 2026-12-17 POST seçenek "Anne arkadaşıma küçük bir not: Biz artık birbirimize 'Nasılsın?' diye sormuyoruz. 'Dün gece kaç kez uyandı?' diyoruz. Ve cevabı ikimiz de çok iyi anlıyoruz."
+SÖZ: 2026-12-17 POST seçenek "Annelikte 'ev toplu' ne demek? Eskiden: her şey yerli yerinde. Şimdi: oyuncakların hepsi aynı odada."
+SÖZ: 2026-12-17 POST seçenek "Gece 3'te, yarı uykulu: O minik eliyle parmağımı sımsıkı tutuyor. Günün en yorgun anı… ama en güzeli."
