@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-15T21:50:06+03:00",
+ "zaman": "2026-12-16T07:33:53+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
@@ -20,12 +20,12 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/story_0900_gunaydin_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/reel_30gun_sql_gun24_altsorgu.mp4": "video/mp4",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/story_2100_cevap_kart_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/story_2300_iyigeceler_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@f427c9813b42e87eaab61036d8f746437c6780b4/gun/2026-12-17/reel_30gun_sql_gun24_altsorgu_kapak.png": "image/png"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/story_0900_gunaydin_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/story_1300_anket_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/reel_30gun_sql_gun23_coalesce.mp4": "video/mp4",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/reel_30gun_sql_gun23_coalesce_kapak.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/story_1805_duyuru_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/story_2100_cevap_kart_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@afd395ca6deb7f0131f2a041166f308c6fbf7317/gun/2026-12-16/story_2300_iyigeceler_v5.png": "image/png"
  }
 }
