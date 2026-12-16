@@ -1,0 +1,7 @@
+siparis: [('Ali', '2026-12-01', 300), ('Ali', '2026-12-10', 450), ('Ece', '2026-12-05', 200), ('Ece', '2026-12-14', 520), ('Can', '2026-12-08', 150), ('Deniz', '2026-12-02', 380), ('Deniz', '2026-12-15', 600)]
+musteri sayisi: [(4,)]
+EKRAN YANLIS (PARTITION BY yok): [('Deniz', 600)]
+EKRAN DOGRU (PARTITION BY musteri): [('Ali', 450), ('Can', 150), ('Deniz', 600), ('Ece', 520)]
+YORUM rn <= 2 (B=7 satir dogru): 7
+ANKET 200 un ROW_NUMBER (ORDER BY tutar): [(100, 1), (100, 2), (200, 3)]
+GUNAYDIN mini: grup basina numara -> PARTITION BY (B)

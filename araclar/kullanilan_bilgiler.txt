@@ -109,3 +109,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-16 23:00 iyi geceler: Sonic the Hedgehog 1991 Sega Mega Drive, Mario'ya rakip; Naoto Ohshima tasarım, Yuji Naka program — kaynak: Sega, Wikipedia
 2026-12-17 09:00 günaydın: Apache Kafka adı yazar Franz Kafka'dan, Jay Kreps (LinkedIn) 'yazmaya göre tasarlanmış sistem'; mini soru sorgu içindeki sorgu → Alt sorgu (A) — kaynak: Jay Kreps, Wikipedia
 2026-12-17 23:00 iyi geceler: Counter-Strike 1999 Half-Life modu, Minh Le & Jess Cliffe, Valve satın aldı — kaynak: Valve, Wikipedia
+2026-12-18 09:00 günaydın: Tableau Stanford Polaris projesi, 2003 Chris Stolte, Pat Hanrahan, Christian Chabot; mini soru grup başına numara → PARTITION BY (B) — kaynak: Tableau, Wikipedia
+2026-12-18 23:00 iyi geceler: GTA ilk adı Race'n'Chase, 1997 DMA Design (Dundee, İskoçya) — kaynak: Rockstar Games, Wikipedia
