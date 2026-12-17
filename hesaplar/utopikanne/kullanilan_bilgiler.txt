@@ -450,3 +450,15 @@ SÖZ: 2026-12-16 POST seçenek "Sana annelik ederken: Yavaşlamayı, küçük ş
 SÖZ: 2026-12-17 POST seçenek "Anne arkadaşıma küçük bir not: Biz artık birbirimize 'Nasılsın?' diye sormuyoruz. 'Dün gece kaç kez uyandı?' diyoruz. Ve cevabı ikimiz de çok iyi anlıyoruz."
 SÖZ: 2026-12-17 POST seçenek "Annelikte 'ev toplu' ne demek? Eskiden: her şey yerli yerinde. Şimdi: oyuncakların hepsi aynı odada."
 SÖZ: 2026-12-17 POST seçenek "Gece 3'te, yarı uykulu: O minik eliyle parmağımı sımsıkı tutuyor. Günün en yorgun anı… ama en güzeli."
+2026-12-18 günaydın: Mauna Kea (Hawaii, ABD) tabanından ~10.200 m, Everest'ten uzun, yarısından fazlası okyanus altında — NOAA
+2026-12-18 hamilelik soru-cevap: hamilelikte sıcak hissetme/sıcak basması hormonlar ve cilde kan artışı, sık; ateş varsa ebe/doktor — NHS
+2026-12-18 bebek soru-cevap: küpü kap/bardak içine koyma en geç 12. ay — CDC
+2026-12-18 temizlik soru-cevap: buzdolabını aşırı doldurma, hava dolaşsın, soğukluk korunur — FSA
+2026-12-18 ek gıda soru-cevap: ilk haftalarda birkaç kaşık normal, amaç alışmak, enerji çoğu sütten — NHS Start for Life
+2026-12-18 bilgi soru-cevap: çileğin tohumları dışarıda, her nokta tohum taşıyan minik meyve — Britannica
+2026-12-18 bilgi kartı: Arslantepe Höyüğü (Malatya) 2021 UNESCO, ilk devlet düzeni — UNESCO
+2026-12-18 bilgi kartı: deniz suyu tuzu kayalardan nehirlerle + deniz tabanı sıcak kaynaklar — NOAA
+2026-12-18 iyi geceler (küçük not, tarihli): 19 Aralık 1843 Dickens "Bir Noel Şarkısı" Londra (İngiltere) — Britannica
+SÖZ: 2026-12-18 POST seçenek "Eşime küçük bir not: Oğlumuza bakarken gözlerin öyle parlıyor ki… Onu sevişini izledikçe sana yeniden âşık oluyorum."
+SÖZ: 2026-12-18 POST seçenek "Anne olunca yılbaşı: Eskiden: 'Bu yıl nerede kutluyoruz?' Şimdi: 'Havai fişekler bebeği uyandırmasa yeter.'"
+SÖZ: 2026-12-18 POST seçenek "Kendime küçük bir not: Bu yıl çok şey öğrendim. En çok da şunu: Yorgun bir anne de çok iyi bir anne olabilir."

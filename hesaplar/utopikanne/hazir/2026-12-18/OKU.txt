@@ -1,0 +1,19 @@
+18 ARALIK CUMA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: tabanından zirvesine en uzun dağ Mauna Kea (Hawaii, ABD), ~10.200 m (NOAA)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte sık sıcak basması hormonlar ve cilde giden kan artışıyla sık görülür; ateş/iyi hissetmeme → ebe-doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Bir küpü kabın içine koyma en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Buzdolabını ağzına kadar doldurma, hava dolaşmalı (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — İlk haftalarda birkaç kaşık normal, amaç alışmak, enerji hâlâ sütten (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Tohumları dışında olan meyve: çilek (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Arslantepe Höyüğü (Malatya), 2021 UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Deniz suyu tuzunu karadaki kayalardan alır (NOAA)
+iyi_geceler.png — Yarın için küçük not: 19 Aralık 1843 Dickens'ın "Bir Noel Şarkısı" Londra'da (İngiltere) yayımlandı (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cuma post günü; dünkü seçenekler de kullanılabilir):
+secenek_A.png — Eşime küçük bir not: "Onu sevişini izledikçe sana yeniden âşık oluyorum" (ETİKETLETİR)
+secenek_B.png — Anne olunca yılbaşı: Eskiden/Şimdi, havai fişekler bebeği uyandırmasın (MİZAH)
+secenek_C.png — Kendime küçük bir not: Yorgun bir anne de çok iyi bir anne olabilir (DUYGUSAL / GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
