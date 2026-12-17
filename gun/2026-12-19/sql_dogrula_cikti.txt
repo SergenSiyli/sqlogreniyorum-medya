@@ -1,0 +1,9 @@
+satis: [('Ali', 900), ('Ece', 900), ('Can', 750), ('Deniz', 750), ('Mert', 500)]
+RANK sutunu: [('Ali', 900, 1), ('Ece', 900, 1), ('Can', 750, 3), ('Deniz', 750, 3), ('Mert', 500, 5)]
+DENSE_RANK sutunu: [('Ali', 900, 1), ('Ece', 900, 1), ('Can', 750, 2), ('Deniz', 750, 2), ('Mert', 500, 3)]
+EKRAN YANLIS (RANK): [('Ali', 900), ('Ece', 900)]
+EKRAN DOGRU (DENSE_RANK): [('Ali', 900), ('Ece', 900), ('Can', 750), ('Deniz', 750)]
+YORUM sira = 3 DENSE_RANK (A=Mert dogru): [('Mert', 500)]
+YORUM tuzak sira = 3 RANK (B): [('Can',), ('Deniz',)]
+ANKET 700 un RANK (ORDER BY ciro DESC): [(900, 1), (900, 1), (700, 3)]
+GUNAYDIN mini: eşitlikte numara atlamayan -> DENSE_RANK (B)
