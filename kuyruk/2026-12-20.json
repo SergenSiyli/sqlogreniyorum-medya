@@ -1,0 +1,48 @@
+[
+ {
+  "id": "2026-12-20_0900_story_gunaydin_v5",
+  "hedef": "2026-12-20T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-20_1230_reel_veri_silen_4hata_derleme",
+  "hedef": "2026-12-20T12:30",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/reel_veri_silen_4hata_derleme.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/reel_veri_silen_4hata_derleme_kapak.png",
+  "aciklama": "Raporun eksik ve SQL hata vermedi. 4 sebebi var 😅\n✈️ Rapor hazırlayan iş arkadaşına gönder.\n📌 Kaydet: 4 kural videonun sonunda.\nHangisini yaşadın: 1, 2, 3 mü 4 mü? 👇\n\n1) WHERE id NOT IN (SELECT mid FROM siparis) → alt sorguda tek NULL varsa 0 satır. Doğrusu: NOT EXISTS → Can, Mert.\n2) LEFT JOIN siparis ... WHERE s.ay = '2026-12' → siparişi olmayan 2 müşteri kaybolur. Doğrusu: filtreyi ON'a taşı (AND s.ay = '2026-12') → 4 müşteri.\n3) Saatli tarihte WHERE tarih <= '2026-11-30' → 30 Kasım 19:25 siparişi düşer, 2100. Doğrusu: tarih < '2026-12-01' → 3800.\n4) WHERE kesildi = NULL → 0 satır. Doğrusu: IS NULL → 102, 104.\n\n30 Günde SQL'de her gün 18:00 yeni bir hata; tamamı profilde.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama"
+ },
+ {
+  "id": "2026-12-20_1300_story_anket_v5",
+  "hedef": "2026-12-20T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-20_1800_reel_30gun_gun27_lag",
+  "hedef": "2026-12-20T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/reel_30gun_sql_gun27_lag.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/reel_30gun_sql_gun27_lag_kapak.png",
+  "aciklama": "Aralık cirosunun artışını hesapladım, NULL geldi 😅\n✈️ Bunu bugün yapan iş arkadaşına/stajyere gönder, kopya kartı onda dursun.\nDoğrusunda ay = '2026-09' yazsam ne gelir? A) NULL mu B) 4000 mi? Sadece harfi yaz 👇\n📌 Kaydet: LAG kopya kartı videonun içinde.\n30 Günde SQL · Gün 27/30: LAG. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ay, tutar - LAG(tutar) OVER (ORDER BY ay) AS artis FROM ciro WHERE ay = '2026-12'; → artis NULL. WHERE pencere fonksiyonundan önce çalışır: LAG yalnız Aralık satırını görür, önceki ay yok. Hata da vermez.\n\nDoğrusu: önce alt sorguda LAG, sonra filtre: SELECT * FROM (SELECT ay, tutar - LAG(tutar) OVER (ORDER BY ay) AS artis FROM ciro) WHERE ay = '2026-12'; → 1500.\nKural: Önce LAG, sonra filtre. WHERE pencereden önce çalışır.\n\nYarın Gün 28/30: Tarih.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #lag"
+ },
+ {
+  "id": "2026-12-20_1805_story_duyuru_gun27",
+  "hedef": "2026-12-20T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-20_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-20T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-20_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-20T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@7d2e9b85a9009460e0699c0c1354e93b5c654461/gun/2026-12-20/story_2300_iyigeceler_v5.png"
+ }
+]
