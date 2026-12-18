@@ -1,0 +1,1 @@
+{"ad": "story_2100_cevap_kart", "seri": "BUGÜNÜN CEVAPLARI 🎯", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Reels sorusu: Doğrusunda ay = '2026-09' yazsam?", "baslik": "Cevap: *A* (NULL)", "alt": "Eylül tablodaki ilk ay, öncesinde satır yok → LAG NULL. Anket: ilk satırda LAG NULL döner. Günaydın sorusu: A) LAG."}]}

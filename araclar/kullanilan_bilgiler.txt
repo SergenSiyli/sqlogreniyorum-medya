@@ -113,3 +113,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-18 23:00 iyi geceler: GTA ilk adı Race'n'Chase, 1997 DMA Design (Dundee, İskoçya) — kaynak: Rockstar Games, Wikipedia
 2026-12-19 09:00 günaydın: pandas adı 'panel data' (ekonometri) teriminden, Wes McKinney 2008 (AQR); mini soru eşitlikte numara atlamayan → DENSE_RANK (B) — kaynak: pandas, Wikipedia
 2026-12-19 23:00 iyi geceler: The Sims, Will Wright 1991 Oakland yangınında evini kaybetti (ilham), 2000 Maxis — kaynak: Will Wright, Wikipedia
+2026-12-20 09:00 günaydın: Jupyter adı Julia, Python, R'den; 2014 IPython'dan ayrıldı, Galileo'nun Jüpiter uyduları defterlerine gönderme; mini soru önceki satırın değeri → LAG (A) — kaynak: Project Jupyter, Wikipedia
+2026-12-20 23:00 iyi geceler: Among Us 2018 Innersloth, 2020'de yayıncılarla patladı — kaynak: Innersloth, Wikipedia
