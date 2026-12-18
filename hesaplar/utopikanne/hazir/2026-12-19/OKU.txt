@@ -1,0 +1,19 @@
+19 ARALIK CUMARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: kar beyaz görünür ama buz kristalleri neredeyse şeffaf; ışığı her yöne saçar (NSIDC)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte kan miktarı yaklaşık %45 artar (ACOG) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Oyuncağı bir elinden diğerine geçirme en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Norovirüste alkollü jel yetmez, sabun ve su (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Pürüzsüz püreden zamanla pütürlü kıvama geçiş (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Mantarlar ne bitki ne hayvan, ayrı âlem (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Gordion (Polatlı, Ankara), Frig başkenti, 2023 UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — 29 Şubat neden 4 yılda bir gelir; sıradaki 2028 (NASA)
+iyi_geceler.png — Yarın için küçük not: 20 Aralık Uluslararası İnsani Dayanışma Günü, BM 2005 (Birleşmiş Milletler)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cumartesi; akışa göre sonraki post gününe — Pazartesi — saklanabilir):
+secenek_A.png — Her anne grubunda biri vardır: "Bizim grupta o sensin" (ETİKETLETİR, anne arkadaşı)
+secenek_B.png — Annelikte tatil: bebek de babası da aynı anda uyudu (MİZAH)
+secenek_C.png — Oğluma küçük bir not: "En sevdiğim şarkı, senin minik kahkahan" (DUYGUSAL / GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

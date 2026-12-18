@@ -462,3 +462,15 @@ SÖZ: 2026-12-17 POST seçenek "Gece 3'te, yarı uykulu: O minik eliyle parmağ�
 SÖZ: 2026-12-18 POST seçenek "Eşime küçük bir not: Oğlumuza bakarken gözlerin öyle parlıyor ki… Onu sevişini izledikçe sana yeniden âşık oluyorum."
 SÖZ: 2026-12-18 POST seçenek "Anne olunca yılbaşı: Eskiden: 'Bu yıl nerede kutluyoruz?' Şimdi: 'Havai fişekler bebeği uyandırmasa yeter.'"
 SÖZ: 2026-12-18 POST seçenek "Kendime küçük bir not: Bu yıl çok şey öğrendim. En çok da şunu: Yorgun bir anne de çok iyi bir anne olabilir."
+2026-12-19 günaydın: kar beyaz görünür, buz kristalleri neredeyse şeffaf, ışığı her yöne saçar — NSIDC
+2026-12-19 hamilelik soru-cevap: hamilelikte kan miktarı yaklaşık %45 artar, bebeğe/plasentaya oksijen-besin — ACOG
+2026-12-19 bebek soru-cevap: oyuncağı bir elinden diğerine geçirme en geç 9. ay — CDC
+2026-12-19 temizlik soru-cevap: norovirüste alkollü el jeli yetmez, sabun ve su — NHS
+2026-12-19 ek gıda soru-cevap: pürüzsüz püreden zamanla ezilmiş/pütürlü/ince doğranmış kıvama geçiş, çiğneme — NHS Start for Life
+2026-12-19 bilgi soru-cevap: mantarlar ne bitki ne hayvan, ayrı âlem, fotosentez yapmaz — Britannica
+2026-12-19 bilgi kartı: Gordion (Polatlı, Ankara) Frig başkenti, Midas, 2023 UNESCO — UNESCO
+2026-12-19 bilgi kartı: artık yıl, Dünya'nın yörüngesi ~365 gün 6 saat, sıradaki 29 Şubat 2028 — NASA
+2026-12-19 iyi geceler (küçük not, özel gün): 20 Aralık Uluslararası İnsani Dayanışma Günü, BM 2005 — Birleşmiş Milletler
+SÖZ: 2026-12-19 POST seçenek "Her anne grubunda biri vardır: Çantasından ıslak mendil, yedek body, emzik… bir de sakinlik çıkaran. Bizim grupta o sensin."
+SÖZ: 2026-12-19 POST seçenek "Annelikte tatil: Ne deniz, ne kum, ne otel… Bebek de babası da aynı anda uyudu. Evde 10 dakika sessizlik."
+SÖZ: 2026-12-19 POST seçenek "Oğluma küçük bir not: Sen geldin, evimizin sesi değişti. Artık en sevdiğim şarkı, senin minik kahkahan."
