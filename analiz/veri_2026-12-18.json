@@ -1,0 +1,2096 @@
+{
+ "zaman": "2026-12-18T21:55:53+03:00",
+ "hesap": "sqlogreniyorum",
+ "profil": {
+  "id": "17841460768999553",
+  "biography": "👨‍💻 Kıdemli Yazılım Mühendisi\n💡 SQL • Yapay Zeka • Teknoloji\n📚 Teknik konular, anlaşılır anlatımlar\n📩 sqlogreniyorumiletisim@gmail.com",
+  "followers_count": 1622,
+  "follows_count": 1,
+  "media_count": 142,
+  "name": "SQL Öğreniyorum",
+  "username": "sqlogreniyorum"
+ },
+ "medya": [
+  {
+   "id": "17962433925295713",
+   "caption": "Doğrusunda rn <= 2 yazsam kaç satır gelir? A) 8 mi B) 7 mi? Sadece harfi yaz 👇\nHer müşterinin son siparişini aldım, 3 müşteri kayboldu 😅\n✈️ Bunu bugün yapan iş arkadaşına/stajyere gönder, kopya kartı onda dursun.\n📌 Kaydet: ROW_NUMBER kopya kartı videonun içinde.\n30 Günde SQL · Gün 25/30: ROW_NUMBER. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT musteri, tutar FROM (SELECT *, ROW_NUMBER() OVER (ORDER BY tarih DESC) AS rn FROM siparis) WHERE rn = 1; → yalnız Deniz 600. PARTITION BY olmayınca numara tüm tabloya verilir; rn = 1 sadece en son sipariştir. Hata da vermez, 3 müşteri sessizce kaybolur.\n\nDoğrusu: OVER (PARTITION BY musteri ORDER BY tarih DESC) → Ali 450, Can 150, Deniz 600, Ece 520.\nKural: Müşteri başına sıra için PARTITION BY. Yoksa tüm tablo tek grup olur.\n\nYarın Gün 26/30: DENSE_RANK.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #rownumber",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhGA3DOypgE/",
+   "timestamp": "2026-12-18T15:00:03+0000",
+   "icgoru": {
+    "reach": 130,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "views": 161
+   }
+  },
+  {
+   "id": "17928306297451343",
+   "caption": "Doğrusunda MAX yerine MIN yazsam kaç satır gelir? A) 3 mü B) 1 mi? Sadece harfi yaz 👇\nHer kategorinin en pahalısını aradım, 2'si kayboldu 😅\n✈️ Bunu bugün yapan iş arkadaşına/stajyere gönder, kopya kartı onda dursun.\n📌 Kaydet: Alt sorgu kopya kartı videonun içinde.\n30 Günde SQL · Gün 24/30: Alt sorgu. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad FROM urun WHERE fiyat = (SELECT MAX(fiyat) FROM urun WHERE kategori = kategori); → yalnız Laptop Air. İç sorgudaki kategori = kategori satırı kendisiyle kıyaslar, hep doğrudur; MAX tüm tablodan gelir (42000). Hata da vermez, 2 kategori sessizce kaybolur.\n\nDoğrusu: FROM urun u ... WHERE kategori = u.kategori → Telefon X, Kulaklık Pro, Laptop Air.\nKural: Dış tabloya takma ad ver: u.kategori. Adsız sütun iç tabloyu gösterir.\n\nYarın Gün 25/30: ROW_NUMBER.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #altsorgu",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhDcLr5ii6-/",
+   "timestamp": "2026-12-17T15:00:05+0000",
+   "icgoru": {
+    "reach": 231,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 4,
+    "views": 260
+   }
+  },
+  {
+   "id": "18126674801058735",
+   "caption": "COALESCE(0, kargo) yazsam Ali ne öder? A) 130 mu B) 100 mü? Sadece harfi yaz 👇\nKargo dahil toplamı hesapladım, 2 sipariş NULL çıktı 😅\n✈️ Bunu bugün yapan iş arkadaşına/stajyere gönder, kopya kartı onda dursun.\n📌 Kaydet: COALESCE kopya kartı videonun içinde.\n30 Günde SQL · Gün 23/30: COALESCE. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT musteri, fiyat + kargo AS toplam FROM siparis; → Ece ve Deniz'in toplamı NULL. Kargo boş (NULL) olunca 250 + NULL = NULL; hata da vermez, satır sessizce boşalır.\n\nDoğrusu: fiyat + COALESCE(kargo, 0) → Ece 250, Deniz 400.\nKural: Boş olabilecek sütuna COALESCE(x, 0). NULL + sayı = NULL.\n\nYarın Gün 24/30: Alt sorgu.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #coalesce",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhA3NBSS081/",
+   "timestamp": "2026-12-16T15:00:04+0000",
+   "icgoru": {
+    "reach": 344,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "views": 417
+   }
+  },
+  {
+   "id": "17876556192647690",
+   "caption": "ELSE'yi silsem Berk (puanı NULL) ne alır? A) NULL mı B) 'Girmedi' mi? Sadece harfi yaz 👇\nSınava girmeyenleri işaretledim, herkes 'Girdi' çıktı 😅\n📌 Kaydet: CASE WHEN kopya kartı videonun içinde.\n30 Günde SQL · Gün 22/30: CASE WHEN. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad, CASE puan WHEN NULL THEN 'Girmedi' ELSE 'Girdi' END FROM sinav; → 5 kişinin 5'i 'Girdi'. Basit CASE, WHEN NULL'u puan = NULL diye karşılaştırır; NULL = NULL doğru sayılmaz, herkes ELSE'e düşer. Hata da vermez.\n\nDoğrusu: CASE WHEN puan IS NULL THEN 'Girmedi' ELSE 'Girdi' END → Berk, Defne 'Girmedi'.\nKural: NULL'u IS NULL ile sor. WHEN NULL hiç tutmaz.\n\nYarın Gün 23/30: COALESCE.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #casewhen",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg-SaLkPZ1v/",
+   "timestamp": "2026-12-15T15:00:04+0000",
+   "icgoru": {
+    "reach": 310,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 4,
+    "views": 368
+   }
+  },
+  {
+   "id": "18365944972221080",
+   "caption": "Ödev teslim eden öğrencileri aradım, 6'sı da geldi 😅\n🏷️ teslim tablosu boşken kaç satır döner? SELECT ad FROM ogrenci WHERE EXISTS (SELECT 1 FROM teslim); → A) 0 satır mı B) 6 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: EXISTS kopya kartı videonun içinde.\n30 Günde SQL · Gün 21/30: EXISTS. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad FROM ogrenci o WHERE EXISTS (SELECT 1 FROM teslim); → 6 satır, hepsi. Alt sorgu öğrenciye bağlı değil; teslim tablosunda 1 satır bile varsa EXISTS her öğrenci için doğru olur. Hata da vermez.\n\nDoğrusu: alt sorguyu dış tabloya bağla → WHERE t.oid = o.oid → Ayşe, Kerem.\nKural: Bağsız EXISTS = hep doğru.\n\nYarın Gün 22/30: CASE WHEN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #exists",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg7tnpoTtny/",
+   "timestamp": "2026-12-14T15:00:04+0000",
+   "icgoru": {
+    "reach": 438,
+    "saved": 6,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 529
+   }
+  },
+  {
+   "id": "18145006774633494",
+   "caption": "Hiç sipariş vermeyen müşterileri aradım, 0 satır geldi 😅\n🏷️ IN yazsam kaç satır döner? SELECT ad FROM musteri WHERE mid IN (SELECT mid FROM siparis); → A) 2 satır mı B) 0 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: NOT IN kopya kartı videonun içinde.\n30 Günde SQL · Gün 20/30: NOT IN. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad FROM musteri WHERE mid NOT IN (SELECT mid FROM siparis); → 0 satır. siparis tablosunda tek bir mid NULL (misafir sipariş). NOT IN listesinde NULL varsa hiçbir satır gelmez, hata da vermez.\n\nDoğrusu: alt sorguya WHERE mid IS NOT NULL ekle (ya da NOT EXISTS kullan) → Burak, Deniz, Efe.\nKural: NOT IN listesinde NULL varsa sonuç boş.\n\nYarın Gün 21/30: EXISTS.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #notin",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg5I0TtBBxf/",
+   "timestamp": "2026-12-13T15:00:04+0000",
+   "icgoru": {
+    "reach": 1368,
+    "saved": 8,
+    "shares": 1,
+    "total_interactions": 13,
+    "views": 1562
+   }
+  },
+  {
+   "id": "18109409945001881",
+   "caption": "Ocak ve Şubat'ı birleştirdim, 2 sipariş kayboldu 😅\n🏷️ Kaç farklı müşteri döner? SELECT musteri FROM ocak UNION SELECT musteri FROM subat; → A) 4 satır mı B) 6 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: UNION kopya kartı videonun sonunda.\n30 Günde SQL · Gün 19/30: UNION. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT musteri, tutar FROM ocak UNION SELECT musteri, tutar FROM subat; → 4 satır. Ali (100 TL) ve Ece (250 TL) iki ayda da aynı tutarı ödedi; UNION bu satırları tekrar sayıp sildi. Ciro 1.400 TL yerine 1.050 TL.\n\nDoğrusu: UNION ALL → 6 satır, 1.400 TL.\nKural: UNION tekrarı siler. Hepsi lazımsa UNION ALL (üstelik daha hızlı).\n\nYarın Gün 20/30: NOT IN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #union",
+   "comments_count": 0,
+   "like_count": 10,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg2kBZASu9c/",
+   "timestamp": "2026-12-12T15:00:04+0000",
+   "icgoru": {
+    "reach": 1164,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 14,
+    "views": 1335
+   }
+  },
+  {
+   "id": "18132382276857338",
+   "caption": "SQL bu 4 hatayı sana söylemez. Hepsi NULL 😅\n📌 Kaydet: 4 NULL kuralı videonun sonunda.\n🏷️ Hangisini yaşadın: 1, 2, 3 mü 4 mü? Sadece numarayı yaz 👇\n30 Günde SQL'in en çok kaydedilen NULL bölümlerinden. Her biri ayrı bölüm; tamamı profilde, her gün 18:00 yeni gün.\n\n1) WHERE tel = NULL → 0 satır. Doğrusu: WHERE tel IS NULL → 2 satır.\n2) COUNT(takip) ... WHERE takip IS NULL → 0. Doğrusu: COUNT(*) → 3.\n3) AVG(tutar) ... WHERE tarih = '2026-12' → NULL (hiç satır eşleşmedi). Doğrusu: LIKE '2026-12%' → 500.\n4) AVG(puan) → 60 (Can'ın NULL'u yok sayıldı). 0 saymak için: AVG(COALESCE(puan, 0)) → 40.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #null",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg1-Qbjo8Ro/",
+   "timestamp": "2026-12-12T09:30:04+0000",
+   "icgoru": {
+    "reach": 1198,
+    "saved": 9,
+    "shares": 1,
+    "total_interactions": 13,
+    "views": 1416
+   }
+  },
+  {
+   "id": "18127422520921834",
+   "caption": "5 kişiyi izniyle listeledim, 3'ü kayboldu 😅\n🏷️ Kimin izni hiç yok? LEFT JOIN ... WHERE i.pid IS NULL → A) 0 satır mı B) 2 satır mı? Yoruma sadece harfi yaz, emin olmayan 1 arkadaşını etiketle 👇\n📌 Kaydet: LEFT JOIN + WHERE kopya kartı videonun sonunda.\n30 Günde SQL · Gün 18/30: LEFT JOIN + WHERE. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad, gun FROM personel p LEFT JOIN izin i ON i.pid = p.pid WHERE yil = 2026; → 2 satır. LEFT JOIN önce 5 kişiyi getirdi; Kaan ve Elif'in izni yok (yil NULL), Burak'ınki 2025. WHERE yil = 2026 hepsini attı, LEFT JOIN sessizce INNER JOIN'e döndü.\n\nDoğrusu: koşulu ON'a yaz → LEFT JOIN izin i ON i.pid = p.pid AND yil = 2026; → 5 satır (Burak, Kaan, Elif: gun NULL).\nKural: Sağ tablonun koşulu WHERE'e değil ON'a yazılır. Yoksa LEFT JOIN, INNER olur.\n\nYarın Gün 19/30: UNION.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #leftjoin",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgz_OjjKn6S/",
+   "timestamp": "2026-12-11T15:00:03+0000",
+   "icgoru": {
+    "reach": 1292,
+    "saved": 8,
+    "shares": 4,
+    "total_interactions": 19,
+    "views": 1523
+   }
+  },
+  {
+   "id": "17920163379558104",
+   "caption": "5 müşteriyi tutarıyla listeledim, 2'si kayboldu 😅\n🏷️ LEFT JOIN ... WHERE tutar IS NULL yazsak kaç satır gelir? Cevabı yaz + bu hatayı yapacak 1 arkadaşını etiketle 👇\n📌 Kaydet: JOIN kopya kartı videonun sonunda.\n30 Günde SQL · Gün 17/30: JOIN. Her bölüm tek başına izlenir; baştan izlemek için profile bak, her gün 18:00 yeni gün.\n\nSELECT ad, tutar FROM musteri JOIN siparis USING (mid); → 3 satır. Çünkü JOIN (INNER JOIN) yalnız iki tabloda da eşleşen satırları getirir: Can ve Mert'in siparişi yok, rapordan sessizce düştüler. Ne hata verdi ne uyarı.\n\nDoğrusu: LEFT JOIN siparis USING (mid) → 5 satır (Can ve Mert'in tutarı NULL).\nKural: JOIN eşleşmeyeni sessizce atar. Hepsi lazımsa LEFT JOIN.\n\nYarın Gün 18/30: LEFT JOIN + WHERE.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #join",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgxagV6Txgq/",
+   "timestamp": "2026-12-10T15:00:03+0000",
+   "icgoru": {
+    "reach": 1134,
+    "saved": 4,
+    "shares": 2,
+    "total_interactions": 15,
+    "views": 1273
+   }
+  },
+  {
+   "id": "18113975509912996",
+   "caption": "Ortalaması 50 altı sınıfları aradım, 0 satır geldi 😅\n🏷️ HAVING AVG(puan) < 60 yazsak kaç sınıf gelir? Cevabı yaz + bu hatayı yapacak 1 arkadaşını etiketle 👇\n📌 Kaydet: HAVING + NULL kopya kartı videonun sonunda.\n30 Günde SQL · Gün 16/30: HAVING. Her gün 18:00'de yeni gün, takip et.\n\n... GROUP BY sinif HAVING AVG(puan) < 50; → 0 satır. Çünkü AVG NULL'ları yok sayar: B sınıfında 3 öğrenciden 2'si sınava girmedi (NULL), ortalama yalnız Ece'nin 90'ı üzerinden hesaplandı.\n\nDoğrusu (girmeyen = 0 puan): HAVING AVG(COALESCE(puan, 0)) < 50 → B (30), C (43,3).\nKural: AVG ve HAVING NULL'u görmez. 0 saymak için COALESCE.\n\nYarın Gün 17/30: JOIN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #having",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgu1o7VIsBo/",
+   "timestamp": "2026-12-09T15:00:04+0000",
+   "icgoru": {
+    "reach": 1114,
+    "saved": 15,
+    "shares": 2,
+    "total_interactions": 25,
+    "views": 1295
+   }
+  },
+  {
+   "id": "17998770441113979",
+   "caption": "Şehir başına müşteri saydım, tek satır geldi 😅\n🏷️ GROUP BY ad yazsak kaç satır gelir? Cevabı yaz + bu hatayı yapacak 1 arkadaşını etiketle 👇\n📌 Kaydet: GROUP BY kopya kartı videonun sonunda.\n30 Günde SQL · Gün 15/30: GROUP BY. Her gün 18:00'de yeni gün, takip et.\n\nSELECT sehir, COUNT(*) FROM musteri; → tek satır: İstanbul | 6. Çünkü GROUP BY yoksa tüm tablo tek grup sayılır; COUNT 6 satırın hepsini sayar, şehir de rastgele bir satırdan gelir. (PostgreSQL ve MySQL'de bu sorgu hata verir.)\n\nDoğrusu: GROUP BY sehir → Ankara 2, İstanbul 3, İzmir 1.\nKural: SELECT'teki sütunu GROUP BY'a da yaz.\n\nYarın Gün 16/30: HAVING.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #groupby",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgsQ2AJz5je/",
+   "timestamp": "2026-12-08T15:00:03+0000",
+   "icgoru": {
+    "reach": 1088,
+    "saved": 3,
+    "shares": 2,
+    "total_interactions": 13,
+    "views": 1271
+   }
+  },
+  {
+   "id": "18118746449587388",
+   "caption": "En yüksek puanı alanı aradım, hata geldi 😅\n🏷️ En düşük puan kimin? Cevabı yaz + bu hatayı yapacak 1 arkadaşını etiketle 👇\n30 Günde SQL · Gün 14/30: MIN / MAX. Her gün 18:00'de yeni gün, takip et.\n\nSELECT ad FROM sinav WHERE puan = MAX(puan); → HATA (misuse of aggregate function MAX()). Çünkü WHERE her satıra tek tek bakar; MAX ise tüm satırları birlikte ister. WHERE içinde MIN/MAX kullanılamaz.\n\nDoğrusu: WHERE puan = (SELECT MAX(puan) FROM sinav) → Can (92).\nKural: Önce en büyüğü alt sorguda bul, sonra WHERE'de karşılaştır.\n\nYarın Gün 15/30: GROUP BY.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #max",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgpsDEThKtN/",
+   "timestamp": "2026-12-07T15:00:03+0000",
+   "icgoru": {
+    "reach": 656,
+    "saved": 8,
+    "shares": 1,
+    "total_interactions": 15,
+    "views": 797
+   }
+  },
+  {
+   "id": "17895376284454315",
+   "caption": "Aralık ortalamasını aldım, NULL geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 13/30: AVG. Her gün 18:00'de yeni gün, takip et.\n\nSELECT AVG(tutar) FROM satis WHERE tarih = '2026-12'; → NULL. Çünkü = tam eşitlik ister: hiçbir tarih tam olarak '2026-12' değil, 0 satır eşleşir. Hiç satır yoksa AVG 0 değil NULL döner.\n\nDoğrusu: WHERE tarih LIKE '2026-12%' → 500.0 (300, 500, 700'ün ortalaması).\nKural: Ay filtresinde = değil LIKE 'YYYY-AA%' (ya da tarih aralığı) kullan.\n\nSoru: Aynı tabloda SELECT AVG(tutar) FROM satis; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 14/30: MIN / MAX.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #avg",
+   "comments_count": 0,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgnHQHLB9kq/",
+   "timestamp": "2026-12-06T15:00:03+0000",
+   "icgoru": {
+    "reach": 1262,
+    "saved": 8,
+    "shares": 3,
+    "total_interactions": 23,
+    "views": 1466
+   }
+  },
+  {
+   "id": "17906485122379207",
+   "caption": "Günün cirosunu topladım, 0 geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 12/30: SUM. Her gün 18:00'de yeni gün, takip et.\n\nSELECT SUM('tutar') FROM satis; → 0.0. Çünkü 'tutar' tek tırnak içinde: SQL bunu sütun değil METİN olarak okur, metin sayıya çevrilince 0 olur, 4 satırın toplamı da 0.\n\nDoğrusu: SELECT SUM(tutar) FROM satis; → 3600.\nKural: Sütun adı tırnaksız yazılır; tek tırnak yalnız metin değerler içindir.\n\nSoru: Aynı tabloda SELECT SUM(tutar) FROM satis WHERE tutar > 900; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 13/30: AVG.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #sum",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgkidXxBHW9/",
+   "timestamp": "2026-12-05T15:00:03+0000",
+   "icgoru": {
+    "reach": 384,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 8,
+    "views": 468
+   }
+  },
+  {
+   "id": "18144031525527991",
+   "caption": "Kargolanmayan siparişleri saydım, 0 geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 11/30: COUNT. Her gün 18:00'de yeni gün, takip et.\n\nSELECT COUNT(kargo) ... WHERE kargo IS NULL → 0. Çünkü COUNT(sütun) yalnız NULL olmayan değerleri sayar; WHERE'den kalan 2 satırın ikisinde de kargo NULL.\n\nDoğrusu: SELECT COUNT(*) FROM siparis WHERE kargo IS NULL; → 2.\nKural: COUNT(*) satırları sayar, COUNT(sütun) dolu değerleri.\n\nSoru: Aynı tabloda SELECT COUNT(kargo) FROM siparis; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 12/30: SUM.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #count",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgh9qQtNhXx/",
+   "timestamp": "2026-12-04T15:00:02+0000",
+   "icgoru": {
+    "reach": 1208,
+    "saved": 6,
+    "shares": 0,
+    "total_interactions": 14,
+    "views": 1397
+   }
+  },
+  {
+   "id": "18143975008711885",
+   "caption": "50-100 TL arası ürünleri istedim, 0 satır geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 10/30: BETWEEN. Her gün 18:00'de yeni gün, takip et.\n\nWHERE fiyat BETWEEN 100 AND 50 → 0 satır. Çünkü SQL bunu fiyat >= 100 AND fiyat <= 50 diye okur: hem 100 ve üstü hem 50 ve altı olan sayı yok.\n\nDoğrusu: WHERE fiyat BETWEEN 50 AND 100; → Kulaklık, Mouse, Hoparlör.\nKural: BETWEEN'de küçük sayı önce yazılır; iki sınır da dahildir.\n\nSoru: Aynı tabloda WHERE fiyat NOT BETWEEN 50 AND 100 kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 11/30: COUNT.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #between",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgfY3bShyEx/",
+   "timestamp": "2026-12-03T15:00:03+0000",
+   "icgoru": {
+    "reach": 217,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "views": 302
+   }
+  },
+  {
+   "id": "17971593135077503",
+   "caption": "Telefonu boş olanları istedim, 0 satır geldi 😅\n📩 SQL'e başlamak isteyen 1 kişiye gönder, birlikte öğrenin.\n30 Günde SQL · Gün 9/30: IS NULL. Her gün 18:00'de yeni gün, takip et.\n\nWHERE telefon = NULL → 0 satır. Çünkü NULL bir değer değil, \"bilinmiyor\" demek: NULL = NULL bile doğru değil, NULL döner. WHERE yalnız doğru olan satırları alır.\n\nDoğrusu: WHERE telefon IS NULL; → Can, Mert.\nKural: NULL'a = değil, IS NULL yazılır.\n\nSoru: Aynı tabloda WHERE telefon IS NOT NULL kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 10/30: BETWEEN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #null",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgc0E2LOMJs/",
+   "timestamp": "2026-12-02T15:00:07+0000",
+   "icgoru": {
+    "reach": 1193,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 11,
+    "views": 1424
+   }
+  },
+  {
+   "id": "17948333373087502",
+   "caption": "Ah ile başlayanları istedim, 0 satır geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\n30 Günde SQL · Gün 8/30: LIKE. Her gün 18:00'de yeni gün, takip et.\n\nWHERE ad LIKE 'Ah' → 0 satır. Çünkü joker yok: LIKE 'Ah' tam olarak 'Ah' adını arar, yani ad = 'Ah' gibi çalışır. Adı tam 'Ah' olan kimse yok.\n\nDoğrusu: WHERE ad LIKE 'Ah%'; → Ahmet, Ahu.\nKural: % = 'arkası ne olursa'. _ ise tam bir karakter.\n\nSoru: Aynı tabloda WHERE ad LIKE '%met' kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 9/30: IS NULL.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #like",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgaPR0BRgib/",
+   "timestamp": "2026-12-01T15:00:04+0000",
+   "icgoru": {
+    "reach": 931,
+    "saved": 6,
+    "shares": 1,
+    "total_interactions": 16,
+    "views": 1107
+   }
+  },
+  {
+   "id": "18121160212796572",
+   "caption": "30 Günde SQL · Gün 7/30: IN. İstanbul ve Ankara'yı istedim, 0 satır geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\nHer gün 18:00'de yeni gün, takip et.\n\nWHERE sehir IN ('İstanbul, Ankara') → 0 satır. Çünkü iki şehri tek tırnağın içine yazdım: SQL bunu tek bir metin, yani sehir = 'İstanbul, Ankara' diye okur. Böyle bir şehir yok.\n\nDoğrusu: WHERE sehir IN ('İstanbul', 'Ankara'); → Ayşe, Can, Mert.\nKural: IN listesinde her değere ayrı tırnak, aralarına virgül.\n\nSoru: Aynı tabloda WHERE sehir IN ('İzmir', 'Bursa') kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 8/30: LIKE.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #where",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgXqfCEq5dP/",
+   "timestamp": "2026-11-30T15:00:03+0000",
+   "icgoru": {
+    "reach": 1184,
+    "saved": 9,
+    "shares": 1,
+    "total_interactions": 18,
+    "views": 1376
+   }
+  },
+  {
+   "id": "17918679684470993",
+   "caption": "Müdür: \"Müşteri tablosu neden boş?\" 😅\n📩 Cuma akşamı sorgu yazan arkadaşına gönder.\n\nLog: Cuma 17:59, ben: DELETE FROM musteri; WHERE yazmayı unutmuşum.\nÖnlem: DELETE'ten önce aynı WHERE ile SELECT çalıştır, kaç satır sileceğini gör.\n\nBunu yaşayan iş arkadaşını etiketle 👇\n\n#sql #verianalisti #yazılımcı #yazılımmizahı #veritabanı",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgXE9d2GoF7/",
+   "timestamp": "2026-11-30T09:30:00+0000",
+   "icgoru": {
+    "reach": 119,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4
+   }
+  },
+  {
+   "id": "18054905807816938",
+   "caption": "30 Günde SQL · Gün 6/30: AND / OR. Stoktaki telefon ve tabletleri istedim, stoğu 0 olan telefonlar da geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\nHer gün 18:00'de yeni gün, takip et.\n\nWHERE kategori = 'Telefon' OR kategori = 'Tablet' AND stok > 0 → 4 ürün, 2'sinin stoğu 0. Çünkü AND, OR'dan önce çalışır: SQL bunu Telefon OR (Tablet AND stok > 0) diye okur, telefonların stoğuna hiç bakmaz.\n\nDoğrusu: WHERE (kategori = 'Telefon' OR kategori = 'Tablet') AND stok > 0; → Telefon Pro, Tablet 11.\nKural: AND ile OR'u birlikte yazıyorsan OR'u parantezle grupla.\n\nSoru: WHERE kategori = 'Tablet' OR kategori = 'Telefon' AND stok > 0 aynı tabloda kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 7/30: IN.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #kodlama #where",
+   "comments_count": 1,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgVFr9cJHsU/",
+   "timestamp": "2026-11-29T15:00:03+0000",
+   "icgoru": {
+    "reach": 200,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 276
+   }
+  },
+  {
+   "id": "18292582795290529",
+   "caption": "30 Günde SQL · Gün 5/30: DISTINCT. Şehir listesi istedim, DISTINCT yazdım, İstanbul 3 kez geldi 😅\n📩 30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin.\nHer gün 18:00'de yeni gün, takip et.\n\nSELECT DISTINCT sehir, musteri → 5 satır. Çünkü DISTINCT tek sütuna değil, SELECT'teki tüm sütunlara birlikte bakar: İstanbul+Ayşe ile İstanbul+Can farklı satır.\n\nDoğrusu: SELECT DISTINCT sehir FROM siparis; → İstanbul, Ankara, İzmir.\nKural: listede ne istiyorsan sadece o sütunu yaz.\n\nSoru: SELECT COUNT(DISTINCT musteri) FROM siparis; kaç döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 6/30: AND / OR.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #distinct #kodlama",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgSg5KFTbBK/",
+   "timestamp": "2026-11-28T15:00:03+0000",
+   "icgoru": {
+    "reach": 218,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 307
+   }
+  },
+  {
+   "id": "18020283686746958",
+   "caption": "30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin 📩\nHer gün 18:00'de yeni gün, takip et.\n\n30 Günde SQL · Gün 4/30: LIMIT. En çok satan 3 ürünü istedim, 510 satan Çanta listede yok 😅\n\nLIMIT 3 → Defter, Kalem, Silgi. Çünkü LIMIT sıralamaz; gelen ilk 3 satırı keser, sırası garanti değildir.\n\nDoğrusu: ORDER BY satis DESC LIMIT 3 → Çanta 510, Kalem 340, Defter 120.\nKural: LIMIT her zaman ORDER BY ile gelir.\n\nSoru: SELECT ad FROM kirtasiye ORDER BY satis LIMIT 1; hangi ürün gelir? Yoruma sadece adını yaz 👇\n\nYarın Gün 5/30: DISTINCT.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #limit #kodlama",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgP8GLptzo7/",
+   "timestamp": "2026-11-27T15:00:02+0000",
+   "icgoru": {
+    "reach": 243,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 8,
+    "views": 331
+   }
+  },
+  {
+   "id": "18084424445546803",
+   "caption": "SQL sorgunu yazdığın sırayla çalıştırmaz 📌 4 hatayı açıklayan tek sıra.\n📩 SQL öğrenen arkadaşına gönder.\n\nFROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT\n\n1) WHERE'de COUNT olmaz, grup koşulu HAVING'e.\n2) WHERE gruplamadan önce süzer.\n3) ORDER BY, SELECT'teki takma adı tanır.\n4) LIMIT en son keser; ORDER BY'sız LIMIT \"ilk 3\" demek değil.\n\nKaçını biliyordun? Yorumlara yaz 👇\n🔖 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat #sqlmülakat #veritabanı",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgPWpYio6vs/",
+   "timestamp": "2026-11-27T09:30:00+0000",
+   "icgoru": {
+    "reach": 121,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 11
+   }
+  },
+  {
+   "id": "18017604597003822",
+   "caption": "30 günü tek başına yapma → SQL'e başlamak isteyen 1 kişiye gönder, Gün 1'den birlikte gidin 📩\nHer gün 18:00'de yeni gün, takip et.\n\n30 Günde SQL · Gün 3/30: ORDER BY. En pahalıdan ucuza sıraladım, en pahalısı en altta çıktı 😅\n\nORDER BY fiyat DESC → 900, 450, 250, 1250. Çünkü fiyat sütunu metin (TEXT): metin harf harf sıralanır, '9' > '1' olduğu için '900' > '1250'.\n\nDoğrusu: ORDER BY CAST(fiyat AS INTEGER) DESC → Monitör 1250 en üstte. En iyisi sayıyı baştan sayı sütununda saklamak.\nORDER BY varsayılanı ASC (küçükten büyüğe); büyükten küçüğe için DESC.\n\nSoru: SELECT ad FROM urun ORDER BY CAST(fiyat AS INTEGER); ilk satırda hangi ürün var? Yoruma sadece adını yaz 👇\n\nYarın Gün 4/30: LIMIT.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #orderby #kodlama",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgNXTebpacf/",
+   "timestamp": "2026-11-26T15:00:03+0000",
+   "icgoru": {
+    "reach": 281,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 368
+   }
+  },
+  {
+   "id": "17869355784680021",
+   "caption": "30 Günde SQL · Gün 2/30: WHERE. İzmirli müşterileri istedim, 0 satır geldi 😅\n📩 SQL'e yeni başlayan arkadaşına gönder, seriye birlikte devam edin.\n\nWHERE sehir = 'izmir' → tabloda 'İzmir' yazıyor; = metni harfi harfine karşılaştırır (PostgreSQL, SQLite). Sonuç: 0 satır.\n\nDoğrusu: WHERE sehir = 'İzmir' → Ayşe, Zeynep. MySQL ve SQL Server çoğu ayarda harfe duyarsızdır; yine de metni tablodaki gibi yaz.\n\nSoru: SELECT ad FROM musteri WHERE sehir <> 'İzmir'; kaç satır döner? Yoruma sadece sayıyı yaz 👇\n\nYarın Gün 3/30: ORDER BY. Kaçırmamak için takip et.\n\n#sql #sqlöğren #veritabanı #verianalisti #yazılım #30gündesql #where #kodlama",
+   "comments_count": 0,
+   "like_count": 13,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgKygnOhrds/",
+   "timestamp": "2026-11-25T15:00:06+0000",
+   "icgoru": {
+    "reach": 1185,
+    "saved": 10,
+    "shares": 3,
+    "total_interactions": 26,
+    "views": 1476
+   }
+  },
+  {
+   "id": "18228304585338432",
+   "caption": "NULL'un 5 kuralı, tek postta 📌 Raporlarını sessizce bozan 5 tuzak.\n📩 SQL öğrenen arkadaşına gönder.\n\n1) = NULL hiç satır getirmez, IS NULL kullan.\n2) COUNT(prim) NULL'ları saymaz.\n3) AVG yalnız dolu satırlara böler.\n4) NULL + 50 = NULL, çözüm COALESCE.\n5) NOT IN listesinde NULL varsa 0 satır.\n\nKaçını biliyordun? Yorumlara yaz 👇\n🔖 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat #sqlmülakat #veritabanı",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgKNCQ0FzEa/",
+   "timestamp": "2026-11-25T09:30:00+0000",
+   "icgoru": {
+    "reach": 101,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6
+   }
+  },
+  {
+   "id": "18101540126417347",
+   "caption": "30 GÜNDE SQL · GÜN 1/30: SELECT 🎯\n\nAd ve soyadı istedim, tek sütun geldi, adı da 'soyad'. Sebep: araya virgül koymadım. SQL ikinci kelimeyi takma ad sandı; SELECT ad soyad, aslında SELECT ad AS soyad demek. Hata vermez, sessizce yanlış sonuç verir. Doğrusu: SELECT ad, soyad.\n\nSen hiç virgül unuttun mu? Evet ya da hayır yaz 👇\nYarın Gün 2: WHERE. Kaçırmamak için takip et.\n\n#sql #sqlöğren #30gündesql #veribilimi #yazılım",
+   "comments_count": 0,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgINt-LE5dp/",
+   "timestamp": "2026-11-24T15:00:03+0000",
+   "icgoru": {
+    "reach": 1184,
+    "saved": 10,
+    "shares": 1,
+    "total_interactions": 23,
+    "views": 1395
+   }
+  },
+  {
+   "id": "17958863337331294",
+   "caption": "SQL Mülakat Sorusu #12: Şubelerin günlük farkını çıkardım, Kadıköy ilk gününde +300 büyümüş 😱\n📩 Şube raporu hazırlayan iş arkadaşına gönder.\n\nLAG() OVER (ORDER BY sube, gun) PARTITION BY olmadan bütün tabloyu tek sıra sayar. Kadıköy'ün ilk günü, Beşiktaş'ın son gününü \"dün\" sandı: 900 − 600 = 300.\nÇözüm: LAG(ciro) OVER (PARTITION BY sube ORDER BY gun) → Kadıköy'ün ilk günü NULL.\n\nSQL öğrenen bir arkadaşına gönder. Kaydet, mülakatta sorulur.\n\n#sql #sqlöğren #verianalisti #mülakat #veri #yazılım #lag #windowfunctions",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgFo654FYeE/",
+   "timestamp": "2026-11-23T15:00:03+0000",
+   "icgoru": {
+    "reach": 307,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 368
+   }
+  },
+  {
+   "id": "18179266582455557",
+   "caption": "Müdür: \"Basit bir rapor, 5 dakikalık iş.\" 😅\n📩 Raporu bekleyen müdürüne gönder.\n\nBen: 4 tablo JOIN, 2 alt sorgu, 3 kahve. Öğle arası yok.\n\nBunu yaşayan iş arkadaşını etiketle 👇\n\n#sql #verianalisti #yazılımcı #yazılımmizahı #excel",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgFDZTuloSo/",
+   "timestamp": "2026-11-23T09:30:00+0000",
+   "icgoru": {
+    "reach": 92,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4
+   }
+  },
+  {
+   "id": "18194760949407775",
+   "caption": "SQL Mülakat Sorusu #11: İade oranı %25 olmalıydı, SQL %0 dedi 😱\n📩 Bu raporu hazırlayan iş arkadaşına gönder.\n\n8 sipariş, 2 iade. SUM(iade) / COUNT(*) iki tam sayıyı böler: 2 / 8 = 0, küsurat atılır. 0 * 100 de 0. Müdür \"hiç iade yok\" sanar.\nÇözüm: önce 100.0 ile çarp: SUM(iade) * 100.0 / COUNT(*) → 25.0\n\n(PostgreSQL, SQL Server ve SQLite'ta böyle; MySQL'de / ondalıklı böler.)\n\nSQL öğrenen bir arkadaşına gönder. Kaydet, mülakatta sorulur.\n\n#sql #sqlöğren #verianalisti #mülakat #veri #yazılım",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgDEH3dD5k0/",
+   "timestamp": "2026-11-22T15:00:02+0000",
+   "icgoru": {
+    "reach": 199,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 6,
+    "views": 280
+   }
+  },
+  {
+   "id": "17876973387639835",
+   "caption": "SQL TEST #11: Ciro 1.000 TL olmalıydı. SQL 700 dedi 😱\n\nFiyatlar 400, 300, 200; kargo 50, NULL, 50. B satırında 300 + NULL = NULL olur, SUM o satırı atlar ve 300 TL sessizce kaybolur. Doğru cevap A. Çözüm: SUM(fiyat + COALESCE(kargo, 0)) → 1.000 TL.\n\nSen hangisini dedin: A, B, C? Yorumlara yaz 👇\n📩 Rapor hazırlayan iş arkadaşına gönder.\n📌 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat #veri",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgAfU-4DcpE/",
+   "timestamp": "2026-11-21T15:00:03+0000",
+   "icgoru": {
+    "reach": 224,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 9,
+    "views": 321
+   }
+  },
+  {
+   "id": "17951085186369604",
+   "caption": "Veri Analisti Mülakatında Eleyen Soru #1: NOT IN neden 0 satır döndürdü? 😱\n\nCan ve Deniz hiç sipariş vermedi ama sorgu boş geldi. Sebep: siparis tablosunda musteri_id'si NULL olan bir satır var. Listede NULL varsa NOT IN hiçbir satır için \"doğru\" diyemez. Doğru cevap A. Çözüm: NOT EXISTS; sonuç Can, Deniz.\n\nBunu bilen mülakatı geçer. Bilmeyen... 👀\n📩 Mülakata hazırlanan arkadaşını etiketle.\n📌 Kaydet, mülakattan önce bak.\n\n#sql #verianalisti #mülakat #sqlmülakat #sqlöğren",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df96idPCikD/",
+   "timestamp": "2026-11-20T15:00:04+0000",
+   "icgoru": {
+    "reach": 168,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "views": 218
+   }
+  },
+  {
+   "id": "18130308629299199",
+   "caption": "Mülakatta sorulan 5 SQL sorusu #1 📌 Cevaplar son slaytta.\n\nHAVING mi WHERE mi, COUNT(DISTINCT) NULL'u sayar mı, UNION kaç satır getirir, hangisi önce çalışır, OFFSET hangi maaşı getirir? Önce kendin cevapla, sonra son slayta kaydır.\n\nKaç tane bildin? 5/5 ise yorumlara yaz 👇\n📩 Mülakata hazırlanan arkadaşına gönder.\n📌 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat #sqlmülakat",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Df9VEPzEVPs/",
+   "timestamp": "2026-11-20T09:30:01+0000",
+   "icgoru": {
+    "reach": 152,
+    "saved": 7,
+    "shares": 0,
+    "total_interactions": 15
+   }
+  },
+  {
+   "id": "18099887441446310",
+   "caption": "SQL TEST #10: 100, 80, NULL, NULL. AVG(puan) kaç döner? Çoğu kişi 45 der 😱\n\nAVG, NULL satırları hiç saymaz: (100 + 80) / 2 = 90. Doğru cevap B) 90. Boş puanların 0 sayılmasını istiyorsan AVG(COALESCE(puan, 0)) yaz, sonuç 45 olur.\n\nSen hangisini dedin: A, B, C? Yorumlara yaz 👇\n📩 Mülakata hazırlanan arkadaşını etiketle.\n📌 Kaydet, mülakattan önce bak.\n\n#sql #sqlöğren #verianalisti #mülakat",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df7Vvtik6-I/",
+   "timestamp": "2026-11-19T15:00:03+0000",
+   "icgoru": {
+    "reach": 215,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 291
+   }
+  },
+  {
+   "id": "18041327663893048",
+   "caption": "SQL Mülakat Sorusu #10: LEFT JOIN + COUNT(*) siparişi olmayan müşteriye 1 yazar 😱\n\nCan hiç sipariş vermedi ama sorgu 1 dedi. LEFT JOIN, eşleşmeyen müşteri için sipariş sütunları NULL olan bir satır üretir; yıldızlı COUNT bu satırı da sayar. Doğrusu COUNT(s.id): NULL'ı saymaz, Can için 0 döner.\n\nSen ilk seferde fark eder miydin? Yorumlara yaz 👇\nTeknoloji alanında iş arayan bir arkadaşına gönder, kaydet 📌\n\n#sql #teknikmülakat #sqlöğren #leftjoin",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df6v-UtgEys/",
+   "timestamp": "2026-11-19T09:30:04+0000",
+   "icgoru": {
+    "reach": 173,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 7,
+    "views": 223
+   }
+  },
+  {
+   "id": "17961865491015022",
+   "caption": "SQL Kopya Kâğıdı #1: 4 JOIN türü tek postta 📌\n\nAynı iki tablo, dört JOIN: INNER 2 satır, LEFT 4, RIGHT 3, FULL 5 getirir. Son sayfada mülakatların favorisi var: hiç sipariş vermeyen müşterileri bulmak.\n\nMülakattan önce kaydet, mülakata hazırlanan arkadaşını etiketle 👇\nHangi JOIN seni en çok yanılttı? Yorumlara yaz.\n\n#sql #sqlöğren #veribilimi #teknikmülakat #sqljoin",
+   "comments_count": 1,
+   "like_count": 7,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Df5CYZMl53I/",
+   "timestamp": "2026-11-18T17:30:00+0000",
+   "icgoru": {
+    "reach": 90,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 9
+   }
+  },
+  {
+   "id": "17916317967286840",
+   "caption": "Yapay zekâ ile kopya yüzünden Güney Kore'de üniversite sınavında gözlükler kontrol edilecek 👀\n\nBir meslek sınavının birincisi; soruları gizli kamerayla çekip yapay zekâya gönderdiğini, cevapları akıllı telefondan okuduğunu itiraf etti (160 sorudan 159 doğru). 19 Kasım'daki üniversite sınavına 500 binden fazla öğrenci girecek; tüm gözlükler kontrol edilecek ve her sınav merkezinde en az bir eğitimli gözetmen olacak.\n\nSence yapay zekâ sınavları nasıl değiştirecek? Yorumlara yaz 👇\n📩 Sınava hazırlanan bir arkadaşına gönder, 📌 kaydet.\n\nKaynak: The Next Web, The Telegraph, The Korea Herald\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #sınav",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df4w8bsgXLe/",
+   "timestamp": "2026-11-18T15:00:02+0000",
+   "icgoru": {
+    "reach": 173,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 8,
+    "views": 230
+   }
+  },
+  {
+   "id": "18486355876112304",
+   "caption": "SQL TEST #9: JOIN kaç satır getirir? 3 müşteri var ama sonuç 3 değil 🎯\n\nAli'nin 3 siparişi, Ayşe'nin 1 siparişi var; Can'ın hiç yok. JOIN her eşleşme için ayrı satır üretir: Ali 3 kez gelir, Ayşe 1 kez, Can hiç gelmez. Doğru cevap B) 4.\n\nSen A mı dedin, B mi, C mi? Harfini yorumlara yaz, doğru bildiysen 🔥 bırak!\n📌 Kaydet, lazım olunca bul.\n📩 SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #veribilimi #sqljoin",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df4LLaRkh9B/",
+   "timestamp": "2026-11-18T09:30:02+0000",
+   "icgoru": {
+    "reach": 160,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "views": 199
+   }
+  },
+  {
+   "id": "18104079725168946",
+   "caption": "Uzaydan dönen Starship havada yakalandı 🚀\n\nSpaceX'in Starship 15. test uçuşunda üst kademe (gemi) Dünya çevresinde yaklaşık 14 tur attıktan sonra 15 Kasım gecesi (TSİ) Teksas'taki fırlatma kulesinin dev kollarıyla havada yakalandı. Bir üst kademenin kulede yakalanması ilk kez oldu. Super Heavy alt kademesi ise yakalanamadı, Meksika Körfezi'ne yönlendirildi. Şirketin hedefi tamamen yeniden kullanılabilir bir roket.\n\nSence ilk insanlı Starship uçuşu ne zaman olur? Yorumlara yaz 👇\nUzay meraklısı bir arkadaşına gönder, kaydet 📌\n\nKaynak: ShiftDelete, EarthSky, Daily Wire\n\n#teknoloji #teknolojihaberleri #uzay #starship",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df2MJiiD9Jf/",
+   "timestamp": "2026-11-17T15:00:03+0000",
+   "icgoru": {
+    "reach": 146,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 178
+   }
+  },
+  {
+   "id": "17875894143601667",
+   "caption": "SQL TEST #8: WHERE telefon = NULL kaç satır getirir? 🎯\n\n2 müşterinin telefonu boş ama sorgu 0 satır döndürdü. NULL bir değer değil, \"bilinmiyor\" demektir; = NULL karşılaştırması doğru ya da yanlış değil, bilinmeyen döner ve WHERE hiçbir satırı almaz. Doğrusu: WHERE telefon IS NULL (dolu olanlar için IS NOT NULL).\n\nSen A mı dedin, B mi, C mi? Harfini yorumlara yaz 👇 Doğru bildiysen 🔥 bırak!\nSQL öğrenen bir arkadaşına gönder, kaydet 📌\n\n#sql #sqlöğren #veribilimi #sqlnull",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Df1mYcdDV40/",
+   "timestamp": "2026-11-17T09:30:03+0000",
+   "icgoru": {
+    "reach": 185,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 235
+   }
+  },
+  {
+   "id": "18146953141599713",
+   "caption": "SQL TEST #7: WHERE'de AND ve OR birlikteyse hangisi önce çalışır? 🎯\n\nAnkara ve İzmir'den 100 TL üstü siparişleri istedik ama parantez yazmadık. AND, OR'dan önce gelir; sorgu Ankara'nın tüm siparişlerini de getirdi. Çözüm: OR kısmını paranteze al ya da sehir IN ('Ankara', 'İzmir') yaz.\n\nSen A mı dedin, B mi, C mi? Harfini yorumlara yaz 👇 Doğru bildiysen 🔥 bırak!\nSQL öğrenen bir arkadaşına gönder, kaydet 📌\n\n#sql #sqlöğren #veribilimi #sqltest",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfzBltziQTq/",
+   "timestamp": "2026-11-16T09:30:01+0000",
+   "icgoru": {
+    "reach": 281,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "views": 342
+   }
+  },
+  {
+   "id": "18118618052327391",
+   "caption": "Teknoloji Tarihinden #6: Bir lisans öğrencisi ve bir programcı, Mosaic tarayıcısını başlattı 🌍\n\n1992'de Marc Andreessen, Illinois Üniversitesi'ndeki NCSA'da hem öğrenciydi hem yarı zamanlı asistandı. Programcı Eric Bina ile bir tarayıcı geliştirmeye başladılar. 1993'te çıkan Mosaic resimleri metinle aynı sayfada gösterdi, ücretsiz dağıtıldı ve hızla yayıldı. Ekipte başka katkıcılar da vardı; 1994'te Netscape kuruldu.\n\nKampüsteki küçük bir proje, çok daha büyük bir şeyin başlangıcı olabilir.\nSen şu an hangi proje üzerinde çalışıyorsun? Yorumlara yaz 👇\nYazılım öğrenen bir arkadaşına gönder, kaydet 📌\n\nKaynak: Lemelson-MIT, Illinois Grainger, NCSA\n\n#teknoloji #yazılımcı #teknolojitarihi #yazılımöğren",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfxCj1hErPR/",
+   "timestamp": "2026-11-15T15:00:03+0000",
+   "icgoru": {
+    "reach": 156,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "views": 195
+   }
+  },
+  {
+   "id": "18119350657821275",
+   "caption": "Gemini kullananlara yeni yapay zekâ modeli dağıtılıyor: Gemini 4 Hydrogen ⚡\n\nGoogle'ın 12 Kasım açıklamasına göre yeni model dünya genelinde dağıtılmaya başladı. Şirkete göre Gemini 3.8 Flash'tan 2,5 kat hızlı. Ücretsiz kullanıcılar da soruya uygun olduğunda otomatik model seçimiyle bu modele erişiyor; model Google Arama'da da kullanıma sunuldu.\n\nSen Gemini mi kullanıyorsun, ChatGPT mi? Yorumlara yaz 👇\nGemini kullanan bir arkadaşına gönder, kaydet 📌\n\nKaynak: Google Blog, SiliconANGLE, Thurrott\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #gemini",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfwgOYdDPSA/",
+   "timestamp": "2026-11-15T10:00:03+0000",
+   "icgoru": {
+    "reach": 151,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "views": 183
+   }
+  },
+  {
+   "id": "18040219799656726",
+   "caption": "Teknik Mülakat Taktiği #5: Veri analisti mülakatında \"en yüksek maaşı kim alıyor?\" sorusu. 2 kişi vardı, sorgu 1'ini getirdi 👀\n\nORDER BY maas DESC LIMIT 1 yalnızca 1 satır döndürür; Elif ve Deniz aynı maaşı (8000) alıyorsa biri kaybolur, hangisinin geleceği de garanti değil. Eşitlikleri de getiren sorgu: WHERE maas = (SELECT MAX(maas) FROM calisan) → 2 satır.\n\nTaktik: sorguyu yazmadan önce sor: \"Eşit değer olursa hepsi gelsin mi?\" Bu soru, kenar durumları düşündüğünü gösterir.\n\nSen hangisini yazardın: LIMIT mi, alt sorgu mu? Yorumlara yaz 👇 Kaydet; teknoloji alanında iş arayan bir arkadaşına gönder.\n\n#sql #teknikmülakat #veribilimi #sqlöğren #verianalisti",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dfudw64ne-w/",
+   "timestamp": "2026-11-14T15:00:03+0000",
+   "icgoru": {
+    "reach": 174,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 10,
+    "views": 229
+   }
+  },
+  {
+   "id": "17918065692491790",
+   "caption": "GTA VI çıkış günü YouTube'da 24 saat canlı yayın var 🎮\n\nYouTube'un 12 Kasım duyurusuna göre GTA VI 19 Kasım'da çıkıyor. Ön gösteri 19 Kasım 07:00'de (TSİ), 24 saatlik yayın 08:00'de youtube.com/youtube kanalında başlıyor. Shorts'a \"GTAVI: Visit Vice City\" efekti geliyor; seçili canlı yayınlarda sınırlı sayıda GTA temalı hediye olacak. Şirketin açıklamasına göre GTA serisinin videoları YouTube'da 900 milyardan fazla izlendi.\n\nSen çıkış günü yayını izleyecek misin? Evet mi hayır mı, yorumlara yaz 👇 GTA VI bekleyen bir arkadaşına gönder, saatler için kaydet.\n\nKaynak: YouTube Blog, GTABoom (12 Kasım 2026)\n\n#teknoloji #teknolojihaberleri #oyun #gta6",
+   "comments_count": 0,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dft7brygF-W/",
+   "timestamp": "2026-11-14T10:00:09+0000",
+   "icgoru": {
+    "reach": 963,
+    "saved": 3,
+    "shares": 1,
+    "total_interactions": 16,
+    "views": 1083
+   }
+  },
+  {
+   "id": "17916942504500385",
+   "caption": "ChatGPT'yle sesli konuşuyorsan bu seni ilgilendiriyor: eski sesli modlar 11 Aralık'ta kalkıyor 👀\n\nOpenAI'ın 10 Kasım duyurusuna göre:\n• Gelişmiş ve Standart ses 11 Aralık'ta model seçiciden kaldırılıyor\n• Kullanıcılar otomatik olarak GPT-Live'a geçecek\n• GPT-Live aynı anda dinleyip konuşabiliyor\n• Şirketin açıklamasına göre Temmuz'dan beri sesli kullanım neredeyse ikiye katlandı (kesin rakam verilmedi)\n\nDikkat: Canlı video ve ekran paylaşımı, GPT-Live bunları destekleyene kadar Gelişmiş seste kalacak; OpenAI bunun için tarih vermedi.\n\nDoğru mu yanlış mı: Eski sesli sohbetlerin silinecek? Cevap: Yanlış, geçmişinde kalmaya devam ediyor.\n\nSen ChatGPT'yle hiç sesli konuştun mu? Yorumlara yaz 👇 ChatGPT kullanan bir arkadaşına gönder, kaydet.\n\nKaynak: Interesting Engineering, The Tribune (10-11 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #chatgpt",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfsKIqpDupe/",
+   "timestamp": "2026-11-13T17:30:03+0000",
+   "icgoru": {
+    "reach": 194,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 9,
+    "views": 250
+   }
+  },
+  {
+   "id": "17978800524148197",
+   "caption": "SQL Mülakat Sorusu #9: COUNT(DISTINCT sehir) kaç döndürür? 6 mı, 4 mü, 3 mü? 👀\n\nTabloda 6 müşteri var; Ankara ve İzmir ikişer kez geçiyor, 1 müşterinin şehri NULL.\n\nCevap: 3. DISTINCT tekrarları atar (Ankara, İzmir, Bursa), COUNT(sütun) da NULL'ı saymaz.\nTuzak: SELECT DISTINCT sehir ise 4 satır döndürür, çünkü listede NULL da bir satırdır. Saymak başka, listelemek başka.\n\nSen A mı dedin, B mi, C mi? Harfini yorumlara yaz; doğru bildiysen 🔥 bırak! SQL öğrenen bir arkadaşına gönder, mülakattan önce bakmak için kaydet.\n\n#sql #sqlöğren #teknikmülakat #veribilimi #countdistinct",
+   "comments_count": 0,
+   "like_count": 11,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfrTNFkjKqI/",
+   "timestamp": "2026-11-13T09:30:03+0000",
+   "icgoru": {
+    "reach": 750,
+    "saved": 4,
+    "shares": 1,
+    "total_interactions": 16,
+    "views": 940
+   }
+  },
+  {
+   "id": "18087354107517991",
+   "caption": "SQL TEST #5: LEFT JOIN yazdım, müşteriler kayboldu. 3 müşteri var; WHERE s.yil = 2026 ekleyince kaç satır gelir? 👀\n\nCevap: 1. WHERE, JOIN'den sonra çalışır; yılı 2025 olan ve hiç siparişi olmayan (NULL) müşteriler elenir. LEFT JOIN, INNER JOIN gibi davranır.\n\nDoğrusu: koşulu ON'a taşı: ON s.musteri_id = m.id AND s.yil = 2026 → 3 satır, siparişi olmayanlarda yil NULL.\n\nDoğru bildiysen yorumlara 🔥 bırak, SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #veranalizi",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfplV3DAWQm/",
+   "timestamp": "2026-11-12T17:30:04+0000",
+   "icgoru": {
+    "reach": 176,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 9,
+    "views": 241
+   }
+  },
+  {
+   "id": "18508538026097384",
+   "caption": "Yapay zekâ ile yaş tahmini: Instagram, doğum tarihini büyük yazan gençleri de bulmaya çalışıyor 👀\n\nMeta'nın 9 Kasım açıklamasına göre:\n• Yaş tahmin eden yapay zekâ dünya geneline açılıyor\n• Yetişkin doğum tarihi yazsa da genç olduğu düşünülen hesaplar Genç Hesap'a geçiyor\n• Genç Hesap; sana kimin ulaşabileceğini, gördüğün içeriği ve uygulamada geçirdiğin süreyi sınırlıyor\n• Facebook'ta da dağıtılıyor; benzer teknoloji bu yıl Threads'e gelecek\n\nNot: Meta ülke listesi ve kesin sayı vermedi, \"milyonlarca genç\" diyor.\n\nDoğru mu yanlış mı: 18+ yazmak her zaman kurtarır? Cevabını yorumlara yaz 👇 Bunu bilmesi gereken birine gönder, kaydet.\n\nKaynak: Meta Newsroom, MediaNama, Phandroid (9-10 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #instagram",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfouaG-JZS_/",
+   "timestamp": "2026-11-12T09:30:04+0000",
+   "icgoru": {
+    "reach": 147,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 194
+   }
+  },
+  {
+   "id": "18183533614441659",
+   "caption": "SQL TEST #4: İkinci en yüksek maaşı bulmak için ORDER BY maas DESC LIMIT 1 OFFSET 1 yazdım. Maaşlar 9000, 7000, 9000, 5000. Sonuç kaç? 👀\n\nCevap: 9000. Sıralama 9000, 9000, 7000, 5000; OFFSET 1 ilk satırı atlar ama ikinci satır da 9000.\n\nDoğrusu: SELECT DISTINCT maas ... LIMIT 1 OFFSET 1 → 7000. Önce tekrarları sil, sonra atla.\n\nDoğru bildiysen yorumlara 🔥 bırak, SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #veranalizi",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfnAjBMDl7N/",
+   "timestamp": "2026-11-11T17:30:03+0000",
+   "icgoru": {
+    "reach": 104,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 114
+   }
+  },
+  {
+   "id": "18090487163294622",
+   "caption": "SQL BETWEEN tarih tuzağı: Kasım satışlarını çektim, 4 sipariş vardı ama sorgu 3 satır döndürdü 👀\n\nSQL TEST #6: WHERE tarih BETWEEN '2026-11-01' AND '2026-11-30' yazınca 30 Kasım 14:20'deki sipariş gelmiyor. Çünkü '2026-11-30' o günün 00:00'ı demek. Doğrusu: tarih >= '2026-11-01' AND tarih < '2026-12-01'.\n\nSen A mı dedin, B mi, C mi? Harfini yorumlara yaz 👇 Doğru bildiysen 🔥 ekle! Kaydet, rapor yazarken lazım olacak; SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #veribilimi #teknikmülakat #between",
+   "comments_count": 0,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfmJnYmkbLy/",
+   "timestamp": "2026-11-11T09:30:04+0000",
+   "icgoru": {
+    "reach": 1155,
+    "saved": 4,
+    "shares": 1,
+    "total_interactions": 17,
+    "views": 1346
+   }
+  },
+  {
+   "id": "18648452857062665",
+   "caption": "SQL TEST #3: Toplamı 1000 TL'yi geçen müşterileri hangisiyle süzersin? WHERE mi, HAVING mi, ORDER BY mı? 👀\n\nCevap: HAVING. WHERE satırları gruplamadan önce süzer, o anda SUM henüz yok; bu yüzden WHERE SUM(tutar) > 1000 hata verir. HAVING, GROUP BY'dan sonra çalışır ve grupları süzer.\n\nKural: satır koşulu WHERE, grup koşulu HAVING.\n\nDoğru bildiysen yorumlara 🔥 bırak, SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #veranalizi",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfkbwmQAPQa/",
+   "timestamp": "2026-11-10T17:30:03+0000",
+   "icgoru": {
+    "reach": 134,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 141
+   }
+  },
+  {
+   "id": "18021189530739471",
+   "caption": "COUNT(kupon) kaç döndürür? SQL mülakatlarında en çok takılınan sorulardan biri 👀\n\nTabloda 4 sipariş var, 2'sinin kuponu NULL. COUNT(sütun) NULL olan satırları saymaz, cevap 2. Tüm satırları saymak istiyorsan COUNT(*) kullan, o 4 döndürür.\n\nDoğru bildiysen yorumlara 🔥 bırak! Her gün 1 SQL testi için takip et, SQL öğrenen bir arkadaşına gönder.\n\n#sql #sqlöğren #veribilimi #teknikmülakat #count",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dfjk0d2CV7Y/",
+   "timestamp": "2026-11-10T09:30:03+0000",
+   "icgoru": {
+    "reach": 208,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 8,
+    "views": 286
+   }
+  },
+  {
+   "id": "18202002883381245",
+   "caption": "Meta AI yenilendi, ne değişti? 👀\n\nWhatsApp'taki Meta AI yenileniyor: Meta, 6 Kasım'da Meta AI ve Muse için yeni modelleri dağıtmaya başladığını açıkladı.\n\nMeta'nın açıklamasına göre yeni modeller sorunları adımlara bölüyor ve daha isabetli takip soruları soruyor. Ülke listesi verilmedi; performans iddiaları Meta'nın kendi testlerine dayanıyor, bağımsız doğrulama yok.\n\nBunu bilmesi gereken birine gönder, kaydet. Yapay zekânın seni hatırlaması: rahatlatıcı mı, ürkütücü mü? Yorumlara yaz.\n\nKaynak: Meta AI Research, RuntimeWire, ShiftDelete (6-7 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #metaai",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dfh29UKj16G/",
+   "timestamp": "2026-11-09T17:30:03+0000",
+   "icgoru": {
+    "reach": 98,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 115
+   }
+  },
+  {
+   "id": "18147267670579621",
+   "caption": "SQL TEST #2: 5000 TL'lik sipariş için CASE WHEN ne yazar? büyük mü, orta mı, küçük mü? Cevabı videoda 👀\n\nCASE koşulları yukarıdan aşağı dener ve ilk doğru koşulda durur. 5000 > 1000 doğru olduğu için 'orta' yazıldı; > 4000 koşulu hiç denenmedi.\n\nDoğrusu: en dar koşulu en üste yaz. Önce tutar > 4000 THEN 'büyük', sonra tutar > 1000 THEN 'orta'.\nKural: aralıklarla etiketlerken büyükten küçüğe sırala.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Sen CASE WHEN ile en çok neyi etiketliyorsun? Yorumlara yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #casewhen",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfhABbyAEAE/",
+   "timestamp": "2026-11-09T09:30:03+0000",
+   "icgoru": {
+    "reach": 182,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 10,
+    "views": 235
+   }
+  },
+  {
+   "id": "18136204834780508",
+   "caption": "Sence varsayılan ne olacak: Herkes mi, Kişilerim mi, Hiç kimse mi? 👀\n\nWhatsApp numara gizliliği: numaranı kimin göreceğini seçebileceğin yeni bir ayar geliştiriliyor.\n\nWABetaInfo'ya dayanan haberlere göre seçenekler Herkes, Kişilerim, Kişilerim şunlar hariç ve Hiç kimse olacak. Kullanıcı adı olanlarda varsayılan Hiç kimse; numaranı rehberinde kayıtlı tutanlar onu görmeye devam edecek. Özellik henüz beta testine açık değil ve WhatsApp resmî bir çıkış tarihi açıklamadı.\n\nBunu bilmesi gereken birine gönder, kaydet. Numaranı gizleyip sadece kullanıcı adıyla yazışır mıydın? Evet mi hayır mı, yorumlara yaz.\n\nKaynak: PhoneWorld, ETV Bharat (7 Kasım 2026)\n\n#teknoloji #teknolojihaberleri #whatsapp #gizlilik",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DffVmPhikNH/",
+   "timestamp": "2026-11-08T18:00:04+0000",
+   "icgoru": {
+    "reach": 172,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 11,
+    "views": 238
+   }
+  },
+  {
+   "id": "18441704059183765",
+   "caption": "SQL mülakat sorusu #7: UNION ile iki ayın satışını birleştirdim, ciro 1000 TL yerine 750 TL çıktı. 250 TL nereye gitti?\n\nUNION tekrar eden satırları siler. Ali (100 TL) ve Can (150 TL) iki ay da aynı tutarı ödediği için (Ali, 100) ve (Can, 150) satırları bire indi: 6 satır yerine 4 satır kaldı.\n\nDoğrusu: UNION ALL. Tüm satırları olduğu gibi tutar, toplam 1000 TL olur.\nKural: tekrarlar gerçek kayıtsa (satış, ciro) UNION ALL; tekil liste istiyorsan UNION. UNION ALL tekrar aramadığı için genelde daha hızlıdır.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Sen bugüne kadar hangisini daha çok kullandın: UNION mı, UNION ALL mı? Yorumlara yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #union",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dfeeqf2CnJb/",
+   "timestamp": "2026-11-08T10:00:03+0000",
+   "icgoru": {
+    "reach": 244,
+    "saved": 5,
+    "shares": 0,
+    "total_interactions": 14,
+    "views": 337
+   }
+  },
+  {
+   "id": "18098977814394016",
+   "caption": "SQL mülakat sorusu #6: Bu NOT IN sorgusu neden HİÇ satır döndürmüyor?\n\n4 müşterinin 2'si (Ayşe ve Deniz) hiç sipariş vermemiş. \"WHERE id NOT IN (SELECT musteri_id FROM siparis)\" yazınca 2 satır beklersin ama 0 satır gelir. Çünkü siparis tablosunda musteri_id'si NULL olan bir satır var. 2 NOT IN (1, 3, NULL) sonucu FALSE değil NULL olur ve WHERE o satırı eler. Tek bir NULL bütün sonucu boşaltır. Çözüm: NOT EXISTS kullan ya da alt sorguya WHERE musteri_id IS NOT NULL ekle. İkisi de Ayşe ve Deniz'i getirir.\n\nSQL öğrenen bir arkadaşına gönder, mülakattan önce bakmak için kaydet. Soru: Aynı sorguda NOT IN yerine IN yazsaydık kaç satır gelirdi? Yorumlara yaz.\n\n#sql #sqlöğren #teknikmülakat #veribilimi",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfcwzIOgL_V/",
+   "timestamp": "2026-11-07T18:00:04+0000",
+   "icgoru": {
+    "reach": 1204,
+    "saved": 9,
+    "shares": 2,
+    "total_interactions": 20,
+    "views": 1385
+   }
+  },
+  {
+   "id": "18398387359163264",
+   "caption": "ChatGPT artık GIF üretmeyi öğreniyor: yazdığın bir cümle ya da bir fotoğraf animasyonlu GIF'e dönüşebilir.\n\nThe Decoder ve Thurrott'un 4-5 Kasım 2026 haberlerine ve OpenAI'ın duyurusuna göre yeni görsel modeli ChatGPT Images 2.6, metinden ya da fotoğraftan animasyonlu GIF üretebiliyor. Hız ayarlanabiliyor, kareler tek tek düzenlenebiliyor; kendinin ve evcil hayvanının referans görselleri tekrar kullanmak için saklanabiliyor. Özellik kullanıcılara kademeli açılıyor; hangi planlarda ve ülkelerde olacağı açıklanmadı.\n\nBunu bilmesi gereken birine gönder, kaydet. İlk GIF'ini ne yapardın? Yorumlara yaz.\n\nKaynak: The Decoder, Thurrott, OpenAI (4-5 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #chatgpt",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dfb53idExXV/",
+   "timestamp": "2026-11-07T10:00:03+0000"
+  },
+  {
+   "id": "18100839446423610",
+   "caption": "SQL mülakat sorusu #5: Her gün bir önceki güne göre satış ne kadar değişti?\n\n5 günlük satış tablosunda fark sorgusunu \"bir gün önceki tarihle\" JOIN ederek yazarsan sonuç 3 satır gelir. Çünkü 4 Kasım'da kayıt yok: 5 Kasım eşleşecek satırı bulamaz ve düşer. 1 Kasım'ın da öncesi yok. Çözüm: LAG(adet) OVER (ORDER BY gun). LAG takvimdeki dünü değil, sıradaki önceki satırı getirir; 5 satırın hepsi gelir, ilk satırın farkı NULL olur. LEAD ise sonraki satırı getirir.\n\nSQL öğrenen bir arkadaşına gönder, mülakattan önce bakmak için kaydet. Soru: LEAD(adet) OVER (ORDER BY gun) ilk satırda kaç döndürür? Yorumlara yaz.\n\n#sql #sqlöğren #teknikmülakat #veribilimi",
+   "comments_count": 0,
+   "like_count": 15,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfZ3Z6PCc-S/",
+   "timestamp": "2026-11-06T15:00:03+0000"
+  },
+  {
+   "id": "18118381424016066",
+   "caption": "SQL mülakat sorusu: ROW_NUMBER, RANK ve DENSE_RANK arasındaki fark ne?\n\nEşit değerlerde üçü farklı numara verir. 7 slaytta örnekli anlatım + gerçek hayattan \"her kategoride en çok satan 2 ürün\" sorgusu.\n\nMülakatta karşılaştığın SQL sorusunu yorumlara yaz, çözümünü videoyla anlatalım.\n\n#sql #sqlmülakat #windowfunctions #veribilimi #sqlöğren",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DfZR8COGOYH/",
+   "timestamp": "2026-11-06T09:30:01+0000"
+  },
+  {
+   "id": "17944949130370450",
+   "caption": "Okulun yapay zekâyı kapatırsa Google Arama da kapanabilir: Google, ABD'deki okul öğrenci hesaplarında (K-12) yapay zekâ araçları ve Arama için yeni kurallar getiriyor.\n\n9to5Google, Forbes, CBS News ve TechCrunch'ın 3-4 Kasım 2026 haberlerine göre okul hesaplarında Gemini ve Google Arama varsayılan olarak kapalı geliyor; açmak için okul yöneticisinin onay vermesi gerekiyor. Google'ın eğitimden sorumlu başkan yardımcısı Chris Phillips'in New York Times'a sözlerine göre yapay zekâyı açmayan okullardaki öğrenciler Arama'ya erişemeyecek. TechCrunch'ın aktardığı açıklamada ise Google, Gemini ve Arama'nın ayrı ayrı açılabileceğini ve amacın \"daha az değil, daha fazla seçenek\" olduğunu söylüyor. Değişiklik 2027'de devreye girecek. Türkiye için bir açıklama yok.\n\nBunu bilmesi gereken birine gönder, kaydet. Sence okulda yapay zekâ ile Arama'nın aynı ayara bağlanması mantıklı mı? Yorumlara yaz.\n\nKaynak: 9to5Google, Forbes, CBS News, TechCrunch (3-4 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #google",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfZHVzrATM3/",
+   "timestamp": "2026-11-06T08:00:04+0000"
+  },
+  {
+   "id": "18139964785728054",
+   "caption": "Ne izleyeceğini artık yapay zekâ seçiyor: Netflix, TV uygulamasında AI Discover sekmesini test etmeye başladı.\n\nWhat's on Netflix ve TheWrap'in 3 Kasım 2026 haberlerine göre sekme \"Scare Me\", \"Quick Watches\" gibi temalarla öneri listeleri sunuyor; her temada kısa bir klip önizlemesi var. \"Something Different\" ile yepyeni bir liste isteyebiliyor, beğenmediğin öneriyi işaretleyebiliyorsun. Şimdilik yalnızca ABD'de, Netflix'i İngilizce kullanan küçük bir grupta ve desteklenen TV'lerde. Şirket bunu bir test olarak tanımlıyor; özellikler geri bildirime göre korunabilir ya da geliştirilebilir. Türkiye için tarih açıklanmadı.\n\nBunu bilmesi gereken birine gönder, kaydet. Ne izleyeceğini yapay zekâya bırakır mısın? Evet mi hayır mı, yorumlara tek kelimeyle yaz.\n\nKaynak: What's on Netflix, TheWrap (3 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #netflix",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfXSnFvj9nK/",
+   "timestamp": "2026-11-05T15:00:04+0000"
+  },
+  {
+   "id": "18115319786040569",
+   "caption": "SQL'de WHERE mi HAVING mi? Farkı 25 saniyede öğren.\n\nWHERE gruplamadan önce tek tek satırları filtreler. HAVING gruplamadan sonra grupları filtreler.\nKural: COUNT, SUM, AVG gibi bir toplama sonucuna göre filtreliyorsan HAVING.\n\nKaydet, bir arkadaşına gönder. Sen hangisini daha çok karıştırıyordun? Yorumlara yaz.\n\n#sql #sqlöğren #veritabanı #verianalizi #yazılım",
+   "comments_count": 0,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfWijDbDMzj/",
+   "timestamp": "2026-11-05T08:00:03+0000"
+  },
+  {
+   "id": "17882241606548150",
+   "caption": "SQL mülakat sorusu #4: Tekrar eden kayıtları nasıl silersin? DISTINCT yazdım, 6 satır yine 6 satır geldi.\n\nNeden? DISTINCT satırın tüm sütunlarına bakar. Aynı kişinin kayıtlarında id farklı olduğu için (1, 3, 6) satırlar \"farklı\" sayılır. Tekrarı belirleyen sütunu sen seçmelisin.\n\nDoğrusu: ROW_NUMBER() OVER (PARTITION BY email ORDER BY id) ile her kişinin kayıtlarını numarala. rn = 1 kalır, rn > 1 kopyadır ve silinir. Sonuç: 6 kayıttan 3 tekil kayıt.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Sen kopyaları hangi sütuna göre ayırırdın: email mi, telefon mu? Yorumlara tek kelimeyle yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #rownumber",
+   "comments_count": 0,
+   "like_count": 18,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfUt0PkEUpf/",
+   "timestamp": "2026-11-04T15:00:04+0000"
+  },
+  {
+   "id": "18374723461213385",
+   "caption": "Sohbet ettiğin yapay zekâ yakında işi de bitirecek: ChatGPT masaüstü uygulamasında Chat ve Work sekmeleri birleşiyor.\n\nOpenAI'ın kullanıcılara gönderdiği e-postaya göre dosyalarını ve eklentilerini sohbete getirip ChatGPT'ye web sitesi, sunum hazırlatabilecek ya da web'de iş yaptırabileceksin. Codex ayrı bölüm olarak kalıyor. Şirketin açıklamasına göre ChatGPT ve Codex aynı kullanım hakkını paylaşacak; OpenAI'a göre çoğu kullanıcı bunu fark etmeyecek, ama bazıları limitin sıfırlanmasını daha sık bekleyebilir. Özellik önce seçili kullanıcılara açılıyor; tarih verilmedi, web ve mobile gelip gelmeyeceği de belli değil.\n\nBunu bilmesi gereken birine gönder, kaydet. ChatGPT'yi en çok ne için kullanıyorsun: sohbet mi, ödev mi, kod mu? Yorumlara tek kelimeyle yaz.\n\nKaynak: TechCrunch, tbreak (2 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #chatgpt",
+   "comments_count": 0,
+   "like_count": 10,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfT90UYiMHg/",
+   "timestamp": "2026-11-04T08:00:03+0000"
+  },
+  {
+   "id": "18118031504043530",
+   "caption": "SQL mülakat sorusu #3: LEFT JOIN yazdım, müşterilerin yarısı kayboldu. Neden?\n\nLEFT JOIN önce sol tablodaki tüm müşterileri getirir; eşleşmeyenlerin sağ tablo sütunları NULL olur. Sonra WHERE s.durum = 'teslim' çalışır: 'iptal' ve NULL satırlar elenir. LEFT JOIN sessizce INNER JOIN'e döner.\n\nDoğrusu: koşulu ON içine taşı → LEFT JOIN siparisler s ON s.musteri_id = m.id AND s.durum = 'teslim'. 4 müşterinin 4'ü de gelir.\nKural: sağ tablonun filtresi ON'a, sol tablonun filtresi WHERE'e.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Bu tuzağa sen de düştün mü? Evet mi hayır mı, yorumlara yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #leftjoin",
+   "comments_count": 0,
+   "like_count": 22,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfSJCO1CMiy/",
+   "timestamp": "2026-11-03T15:00:05+0000"
+  },
+  {
+   "id": "18136140820673983",
+   "caption": "SQL JOIN türlerini tek örnek tabloyla öğren: INNER, LEFT, RIGHT ve FULL OUTER JOIN.\n\nSonda bonus: hiç eşleşmesi olmayan kayıtları bulan \"anti join\" kalıbı. Mülakatlarda çok çıkar.\n\nKaydet, sorgu yazarken açıp bak. Sen en çok hangisini kullanıyorsun? Yorumlara yaz.\n\n#sql #sqljoin #sqlöğren #verianalizi #yazılımöğren",
+   "comments_count": 0,
+   "like_count": 18,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DfRjiwjl6EC/",
+   "timestamp": "2026-11-03T09:30:00+0000"
+  },
+  {
+   "id": "17996460665843308",
+   "caption": "Sen sormadan kod sorununa çözüm öneren yapay zekâ ajanı geldi. Çinli yapay zekâ şirketi DeepSeek'in Harness ekibi, 31 Ekim'de WeChat'te Super-Agent adlı açık kaynak bir prototip duyurdu.\n\nHaberlere göre ajan, geliştiricilerin grup sohbetlerini takip ediyor, kodlama sorunlarını yakalıyor ve komut beklemeden çözüm öneriyor. Şirketin açıklamasına göre sistemde yönlendiriciler sohbet ve e-postadan bilgi topluyor, çalışan ajanlar kod incelemesi gibi işleri paralel yürütüyor. Amaç: insanın ayırması gereken dikkati azaltmak.\n\nBunu bilmesi gereken birine gönder, kaydet. Kodunu yapay zekâya izletir miydin? Evet mi hayır mı, yorumlara yaz.\n\nKaynak: Investing.com, Seoul Economic Daily (1 Kasım 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #deepseek",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfRY9b0Gw7N/",
+   "timestamp": "2026-11-03T08:00:04+0000"
+  },
+  {
+   "id": "17990349810084674",
+   "caption": "SQL mülakat sorusu #2: İkinci en yüksek maaşı bul. Çoğu kişi LIMIT 1 OFFSET 1 yazıyor ve yanlış cevap alıyor.\n\nNeden? En yüksek maaş iki kişide varsa OFFSET 1 ikinci SATIRI verir, ikinci DEĞERİ değil. Sonuç yine 90000 çıkar.\n\nDoğrusu: SELECT MAX(maas) FROM calisanlar WHERE maas < (SELECT MAX(maas) FROM calisanlar); → 75000\nN. en yüksek için DENSE_RANK() kullan: eşit değerlere aynı sırayı verir.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Mülakatta sana bu soru soruldu mu? Evet mi hayır mı, yorumlara yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #denserank",
+   "comments_count": 0,
+   "like_count": 10,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfPkXEBCVNn/",
+   "timestamp": "2026-11-02T14:55:17+0000"
+  },
+  {
+   "id": "18121512686069683",
+   "caption": "WhatsApp profiline yakında kapak fotoğrafı koyabileceksin. WABetaInfo'nun 31 Ekim 2026 haberine göre kişisel profiller için kapak fotoğrafı artık iPhone beta sürümünde de test ediliyor; Android beta kullanıcılarında zaten görünüyor.\n\nFotoğraf çekebiliyor, galeriden seçebiliyor ya da Meta AI ile üretebiliyorsun. Kimin göreceğini profil fotoğrafı gibi seçiyorsun: Herkes, Kişilerim, Kişilerim hariç, Hiç kimse. Varsayılan ayar Herkes. Şimdilik yalnızca bazı beta kullanıcılarında.\n\nBunu bilmesi gereken birine gönder, kaydet. Kapak fotoğrafını kimlere açarsın: herkese mi, kişilerine mi? Yorumlara tek kelimeyle yaz.\n\nKaynak: WABetaInfo, dijitaliyidir (31 Ekim 2026)\n\n#teknoloji #teknolojihaberleri #whatsapp #yapayzekahaberleri",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfO0T3WiLzJ/",
+   "timestamp": "2026-11-02T07:54:57+0000"
+  },
+  {
+   "id": "17927407191201362",
+   "caption": "SQL mülakat sorusu #1: LIKE ile tek kişiyi aradım, 3 kişi geldi. Neden?\n\nLIKE içinde _ alt çizgi değil, herhangi TEK bir karakter demek. Bu yüzden LIKE 'ali_veli' hem ali_veli'yi hem de alixveli ve ali.veli'yi getirir. Gerçek alt çizgiyi aramak için kaçış karakteri kullan: LIKE 'ali!_veli' ESCAPE '!'.\n\nAkılda kalsın: _ tam 1 karakter, % ise 0 ya da daha fazla karakter. '%veli' gibi başta % olan aramalar index'i kullanamaz.\n\nSQL öğrenen bir arkadaşına gönder, kaydet. Sence LIKE 'a%' tek harflik 'a' değerini bulur mu? Evet mi hayır mı, yorumlara yaz.\n\n#sql #sqlöğren #sqlmülakat #veribilimi #like",
+   "comments_count": 0,
+   "like_count": 20,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfNC6RdiXvd/",
+   "timestamp": "2026-11-01T15:23:56+0000"
+  },
+  {
+   "id": "18110585882223199",
+   "caption": "Artık dosyanı Gemini sohbetinden çıkmadan düzenleyebilirsin. Google'ın 29 Ekim 2026 duyurusuna göre Gemini uygulamasında PDF, Docs, Sheets ve sunum dosyaları sohbetin içinde oluşturulup düzenlenebiliyor.\n\nDosyayı tam ekrana açıp kendin yazabiliyor, bir bölümü seçip Gemini'ye sorabiliyor ya da düzelttirebiliyorsun. PDF düzenleme web ve mobilde, diğer dosyalar şimdilik yalnızca webde.\n\nBunu bilmesi gereken birine gönder, kaydet. En çok hangi dosyayı düzenletirdin: PDF mi, sunum mu? Yorumlara tek kelimeyle yaz.\n\nKaynak: Google Workspace Blog, Digital Trends (29 Ekim 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #gemini",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfMPgYLEQhN/",
+   "timestamp": "2026-11-01T07:55:13+0000"
+  },
+  {
+   "id": "17914916079283541",
+   "caption": "SQL'de bu sorgu neden HİÇ satır döndürmüyor? WHERE telefon = NULL yazdıysan sonucun 0 satır olması normal. Çünkü NULL bir değer değil, \"bilinmiyor\" demek. Bilinmeyen bir şeyle yapılan karşılaştırma TRUE olmaz, sonuç UNKNOWN döner ve satır filtreden geçemez. Doğrusu: WHERE telefon IS NULL.\n\nNULL yerine varsayılan bir değer göstermek istersen COALESCE(telefon, 'yok') kullan. Böylece telefonu boş olan kayıtlar 'yok' olarak görünür.\n\nSQL öğrenen bir arkadaşına gönder, kaydet; mülakatta sorulur. Peki NULL = NULL sence ne döner? Yorumlara tek kelimeyle yaz.\n\n#sql #sqlöğren #veribilimi #null",
+   "comments_count": 0,
+   "like_count": 14,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfKeHy7E037/",
+   "timestamp": "2026-10-31T15:24:16+0000"
+  },
+  {
+   "id": "18099718340390840",
+   "caption": "Yapay zekâ artık yazılımlardaki güvenlik açıklarını avlıyor. Google, Gemini 4 Carbon'u 28 Ekim 2026'da tanıttı; model Gemini 4 Argon'dan yalnızca iki hafta sonra geldi.\n\nGoogle'ın açıklamasına göre model Artificial Analysis endeksinde 59 puanla birinci sırada, yazılım açığı bulma testi SEC-bench Pro'da ise %88,2 aldı. Şimdilik modele yalnızca seçilmiş siber savunucular erişebiliyor; erişim Fairwind Programı ile genişleyecek.\n\nBunu bilmesi gereken birine gönder, kaydet. Bu kadar güçlü bir model herkese açılmalı mı? Evet mi hayır mı, yorumlara yaz.\n\nKaynak: Google Blog, 9to5Google (28 Ekim 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #gemini",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfJqmqUlFIG/",
+   "timestamp": "2026-10-31T07:54:07+0000"
+  },
+  {
+   "id": "17937826254406384",
+   "caption": "SQL'de DISTINCT ile GROUP BY aynı şey mi? Tekrarsız liste için ikisi de aynı sonucu verir ama fark hesapta.\n\nDISTINCT sadece tekrarları atar. GROUP BY ise her grup için COUNT, SUM, AVG gibi hesaplar yapmanı sağlar.\n\nKaydet, mülakatta sorulur. Sen hangisini daha çok kullanıyorsun? Yorumlara yaz.\n\n#sql #sqlöğren #veribilimi #groupby",
+   "comments_count": 0,
+   "like_count": 11,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfIANImDGkX/",
+   "timestamp": "2026-10-30T16:24:05+0000"
+  },
+  {
+   "id": "18108878795205257",
+   "caption": "Apple, Numbers, Pages ve Keynote'a yapay zekâ asistanı ekliyor: Numbers artık veriyi hesaplıyor ve hangi grafiği çizeceğini kendi öneriyor.\n\nÜç uygulama MCP desteği de alıyor; dış yapay zekâ ajanları içerik okuyup düzenleyebilecek. Güncelleme Kasım'da geliyor, yeni abonelere aylık 12,99 dolar. Şimdilik beta ve yalnızca ABD İngilizcesi.\n\nTablonu yapay zekâya analiz ettirir miydin? Yorumlara yaz.\n\nKaynak: MacRumors, 9to5Mac (27 Ekim 2026)\n\n#yapayzeka #teknolojihaberleri #verianalizi #apple",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfHQ-6qgUby/",
+   "timestamp": "2026-10-30T09:31:29+0000"
+  },
+  {
+   "id": "18092322068214205",
+   "caption": "Yapay zekâ artık yazarak yönetebildiğin sanal dünyalar üretiyor: Google DeepMind Genie 4'ü tanıttı.\n\nGenie 4 görüntüyle birlikte ses ve diyalog da üretiyor. Simülasyon sürerken yazılı komutla havayı, kamerayı değiştirebiliyor, sahneye nesne ekleyebiliyorsun. Sahne 2 dakikaya kadar tutarlı kalıyor. Şimdilik yalnızca seçili test kullanıcıları erişebiliyor.\n\nSen bu dünyada ilk neyi kurardın? Yorumlara yaz.\n\nKaynak: Google DeepMind, TechCrunch (27 Ekim 2026)\n\n#yapayzeka #yapayzekahaberleri #teknolojihaberleri #googledeepmind",
+   "comments_count": 0,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfFjPYSguwR/",
+   "timestamp": "2026-10-29T17:32:32+0000"
+  },
+  {
+   "id": "18102704264649849",
+   "caption": "SQL sorgun yazdığın sırayla çalışmaz. İlk SELECT değil, FROM çalışır.\n\nGerçek sıra: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY\n\nBu yüzden SELECT'te verdiğin takma adı çoğu veritabanında WHERE içinde kullanamazsın ama ORDER BY'da kullanabilirsin.\n\nKaydet, bir dahaki hata mesajında lazım olacak. Her gün yeni SQL ve teknoloji içerikleri için takip et.\n\n#sql #sqlöğren #veribilimi #yazılım #veritabanı",
+   "comments_count": 0,
+   "like_count": 19,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfE94uIDNA_/",
+   "timestamp": "2026-10-29T12:06:08+0000"
+  },
+  {
+   "id": "18031441451146633",
+   "caption": "Tabloda Sütunun İsmi Nasıl Değiştirilir ?",
+   "comments_count": 21,
+   "like_count": 31,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C92xXuuO9ph/",
+   "timestamp": "2024-07-25T18:31:40+0000"
+  },
+  {
+   "id": "18068077747552750",
+   "caption": "Veritabanı İçerisindeki Tablolar Nasıl Görüntülenir ?",
+   "comments_count": 29,
+   "like_count": 51,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C82Oy0LMtB2/",
+   "timestamp": "2024-06-30T16:58:03+0000"
+  },
+  {
+   "id": "17957472857783695",
+   "caption": "Tabloda Belirli Bir Harfe Göre Arama Nasıl Yapılır ? (LIKE)",
+   "comments_count": 35,
+   "like_count": 46,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C7b7A61I1SR/",
+   "timestamp": "2024-05-26T15:13:37+0000"
+  },
+  {
+   "id": "18001581941544060",
+   "caption": "Tabloda Bir Sütündaki Belirli Bir Veri Nasıl Aratılır ? (LIKE)",
+   "comments_count": 29,
+   "like_count": 52,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C6jpyi7MDj9/",
+   "timestamp": "2024-05-04T18:46:38+0000"
+  },
+  {
+   "id": "18054163786608587",
+   "caption": "Tablodan Veri Sorgularken Birden Fazla Koşul Nasıl Verilir ? (AND)",
+   "comments_count": 19,
+   "like_count": 42,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C56U2JrMFbn/",
+   "timestamp": "2024-04-18T17:34:12+0000"
+  },
+  {
+   "id": "18025168510880269",
+   "caption": "Tablodaki Veriler Nasıl Filtrelenir ? (WHERE)",
+   "comments_count": 16,
+   "like_count": 45,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C5l3b9xM6lv/",
+   "timestamp": "2024-04-10T18:51:41+0000"
+  },
+  {
+   "id": "18180752245295090",
+   "caption": "Tablodaki Belirli Bir Sütunda Birden Fazla Değer Nasıl Aranır? (IN)\n\n#viralvideos #viralreels #gündem #sondakika #magazin #para #teknoloji #kodlama #keşfetteyiz #eğitim",
+   "comments_count": 13,
+   "like_count": 58,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C48mg2ns1Jm/",
+   "timestamp": "2024-03-25T18:14:41+0000"
+  },
+  {
+   "id": "18121302769350855",
+   "caption": "Tablodaki Herhangi Bir Kolon Takma Ad İle Nasıl Gösterilir ? (AS) @sqlogreniyorum \n\n#viralreels #viralvideos #gündem #sondakika #magazin  #bilgisayar #yazılım #sql #keşfetteyiz",
+   "comments_count": 15,
+   "like_count": 44,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C4n3iu_Mhzg/",
+   "timestamp": "2024-03-17T17:17:12+0000"
+  },
+  {
+   "id": "18092788909372766",
+   "caption": "Tablodaki Sütunda Veri Nasıl Aratılır ? (LIKE)",
+   "comments_count": 11,
+   "like_count": 45,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C4JFHZLsdla/",
+   "timestamp": "2024-03-05T18:03:22+0000"
+  },
+  {
+   "id": "18019092298934675",
+   "caption": "Tabloda Sorgulama Yaparken Tekrar Eden Veriler Nasıl Filtrelenir ? (DISTINCT)",
+   "comments_count": 11,
+   "like_count": 44,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C38HnaBMxKz/",
+   "timestamp": "2024-02-29T17:14:36+0000"
+  },
+  {
+   "id": "18040559581673306",
+   "caption": "Tablodaki Toplam Kayıt Sayısı Nasıl Bulunur ? (COUNT)",
+   "comments_count": 12,
+   "like_count": 40,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C30SYqeMcKB/",
+   "timestamp": "2024-02-26T16:13:51+0000"
+  },
+  {
+   "id": "18027137323901473",
+   "caption": "Tablodaki Kayıtları Nasıl Sıralarız ? (ORDER BY)",
+   "comments_count": 18,
+   "like_count": 50,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C3S250gswNh/",
+   "timestamp": "2024-02-13T16:38:57+0000"
+  },
+  {
+   "id": "18020349382985980",
+   "caption": "Tablodaki Değerlerin Benzersiz Olması Nasıl Sağlanır ? (UNIQUE)",
+   "comments_count": 13,
+   "like_count": 43,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C2iOKAysNVV/",
+   "timestamp": "2024-01-25T19:19:15+0000"
+  },
+  {
+   "id": "18393894529067978",
+   "caption": "Tablodaki Tüm Veriler Nasıl Silinir ? (TRUNCATE)",
+   "comments_count": 22,
+   "like_count": 42,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C2aU1Fjs7cj/",
+   "timestamp": "2024-01-22T17:43:41+0000"
+  },
+  {
+   "id": "18040271896625807",
+   "caption": "Tabloda Seçili Kolondaki En Küçük Değer Nasıl Bulunur ? (MIN)",
+   "comments_count": 6,
+   "like_count": 40,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C1xGzy5MG6w/",
+   "timestamp": "2024-01-06T17:33:56+0000"
+  },
+  {
+   "id": "18011801189122573",
+   "caption": "Tabloda Değer Atanmamış Kayıtlar Nasıl Sorgulanır ?\n\n#viralreels #is #gündem #sondakika #para #magazin #code #viralvideos #kesfetteyiz",
+   "comments_count": 5,
+   "like_count": 44,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C1kNR8NsF-y/",
+   "timestamp": "2024-01-01T17:19:27+0000"
+  },
+  {
+   "id": "17852647656082792",
+   "caption": "Tablodaki Kayıtlar Nasıl Silinir ?\n\n#viralreels #is #gündem #sondakika #para #magazin #indirim #viralvideos #keşfetedüş #kesfetteyiz",
+   "comments_count": 6,
+   "like_count": 38,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C1M8InyMJ4T/",
+   "timestamp": "2023-12-23T16:25:53+0000"
+  },
+  {
+   "id": "17933981063690985",
+   "caption": "Tablodaki Kayıtlar Nasıl Güncellenir ?\n\n#viralreels #is #gündem #sondakika #para #magazin #code #viralvideos #kesfetteyiz",
+   "comments_count": 11,
+   "like_count": 37,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C091V6VM-kr/",
+   "timestamp": "2023-12-17T19:39:42+0000"
+  },
+  {
+   "id": "17991019595277189",
+   "caption": "Tablodaki Kolonların Detayı Nasıl Sorgulanır ? \n\n#viralreels #is #gündem #sondakika #para #magazin #indirim #viralvideos #keşfetedüş #kesfetteyiz",
+   "comments_count": 7,
+   "like_count": 39,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C0zMe79sZfW/",
+   "timestamp": "2023-12-13T16:29:22+0000"
+  },
+  {
+   "id": "18369304483074230",
+   "caption": "Tablodan Sorgulama Yaparken Satır Sayısı Nasıl Sınırlandırılır ? \n\n#viralvideos #sondakika #gündem #teknoloji #para #indirim #kesfet #viralreels #keşfetteyiz #code",
+   "comments_count": 12,
+   "like_count": 45,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C0eqn6MMD_v/",
+   "timestamp": "2023-12-05T17:09:24+0000"
+  },
+  {
+   "id": "18013159249996911",
+   "caption": "Oyun Sektörü 🫶\n\n#viralreels #is #gündem #sondakika #para #magazin #indirim #viralvideos #keşfetedüş #keşfetteyiz #oyun",
+   "comments_count": 11,
+   "like_count": 32,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C0R2e66Mqsu/",
+   "timestamp": "2023-11-30T17:43:19+0000"
+  },
+  {
+   "id": "18242698450212453",
+   "caption": "Tablodaki Değerlerin Ortalaması Nasıl Bulunur ? \n\n#viralreels #is #gündem #sondakika #teknoloji #para #yazılım #magazin #viralvideos #keşfetedüş",
+   "comments_count": 11,
+   "like_count": 44,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/C0PJGkKMb6o/",
+   "timestamp": "2023-11-29T16:29:49+0000"
+  },
+  {
+   "id": "18017830192903903",
+   "caption": "Merak ettikleriniz için yorumlara gelebilirsiniz 😎\n\n#viralreels #is #gündem #sondakika #magazin #para #tbt #keşfetedüş #viralvideos #kesfet",
+   "comments_count": 18,
+   "like_count": 53,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cz9PAI1MJ7j/",
+   "timestamp": "2023-11-22T17:31:57+0000"
+  },
+  {
+   "id": "17996059427464533",
+   "caption": "İki Tablodan Sorgulama Yaparken Ortak Olan Veriler Nasıl Bulunur ? (INTERSECT)\n#viralreels #keşfetedüş #gündem #code #teknoloji #keşfet #keşfetteyiz #fypシ #beniöneçıkart",
+   "comments_count": 11,
+   "like_count": 54,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Czy3pRys_f2/",
+   "timestamp": "2023-11-18T17:00:31+0000"
+  },
+  {
+   "id": "17961723218668745",
+   "caption": "İki Tablodan Sorgulama Yaparken Fark Nasıl Bulunur ? (EXCEPT)\n#viralreels #viralvideos #gündem #sondakika #code #coding #reels #engineering #beniöneçıkart",
+   "comments_count": 12,
+   "like_count": 55,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Czl-SGws-9e/",
+   "timestamp": "2023-11-13T16:44:51+0000"
+  },
+  {
+   "id": "18012239308975918",
+   "caption": "İki Tablodan UNION ALL Kullanılarak Nasıl Sorgulama Yapılır ?  #viralreels #gündem #sondakika #magazin #keşfetedüş #code #yazılım #teknoloji #keşfetteyiz",
+   "comments_count": 11,
+   "like_count": 45,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Czg00wksj9H/",
+   "timestamp": "2023-11-11T16:45:52+0000"
+  },
+  {
+   "id": "17883212009900911",
+   "caption": "İki Tablodan UNION Kullanılarak Nasıl Sorgulama Yapılır ?  #viralreels #viralvideos #gündem #sondakika #code #coding #reels #engineering #beniöneçıkart",
+   "comments_count": 11,
+   "like_count": 55,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzT--hes05r/",
+   "timestamp": "2023-11-06T17:03:15+0000"
+  },
+  {
+   "id": "18010124116988854",
+   "caption": "Tablo Birleştirme İşlemi Nasıl Yapılır ? (CROSS JOIN)  #fyp #mood #keşfet #reels #goodnight #coding #code #engineering #beniöneçıkart",
+   "comments_count": 6,
+   "like_count": 45,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzOudntsCiv/",
+   "timestamp": "2023-11-04T16:04:30+0000"
+  },
+  {
+   "id": "18054298657492261",
+   "caption": "Tablo Birleştirme İşlemi Nasıl Yapılır ? (RIGHT JOIN)\n#fyp #mood #keşfet #reels #goodnight #code #coding #engineering #beniöneçıkart",
+   "comments_count": 10,
+   "like_count": 48,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzMSc3TsLeX/",
+   "timestamp": "2023-11-03T17:22:10+0000"
+  },
+  {
+   "id": "18023542360784110",
+   "caption": "Tablo Birleştirme İşlemi Nasıl Yapılır ? (LEFT JOIN)  #fyp #mood #keşfet #reels #goodnight #coding #code #engineering #beniöneçıkart",
+   "comments_count": 9,
+   "like_count": 48,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzJnxC8s6lX/",
+   "timestamp": "2023-11-02T16:30:08+0000"
+  },
+  {
+   "id": "18003000740144717",
+   "caption": "İki Farklı Tablo Nasıl Birleştirilir ? (INNER JOIN)\n#fyp #mood #keşfet #reels #coding #code #engineering #software #beniöneçıkart",
+   "comments_count": 8,
+   "like_count": 59,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzHBosfsiWZ/",
+   "timestamp": "2023-11-01T16:18:09+0000"
+  },
+  {
+   "id": "17984380673306771",
+   "caption": "Sorgu Sonucu Gruplanan Veriler Nasıl Filtrelenir ? (HAVING) \n#fyp #mood #kesfet #reels #code #education #ders #coding #beniöneçıkart",
+   "comments_count": 8,
+   "like_count": 47,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CzB9iXesmNq/",
+   "timestamp": "2023-10-30T17:09:13+0000"
+  },
+  {
+   "id": "18016744882896662",
+   "caption": "Tabloda Veriler Nasıl Gruplanır ?  #fyp #mood #keşfet #reels #code #engineering #coding #workhard #beniöneçıkart",
+   "comments_count": 10,
+   "like_count": 48,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cy8zkefs6Ei/",
+   "timestamp": "2023-10-28T17:00:28+0000"
+  },
+  {
+   "id": "18024055435692768",
+   "caption": "Tablonun Adı Nasıl Değiştirilir ? (ALTER) #code #coding #instagram #instagood #reels #keşfet #fypシ #work",
+   "comments_count": 13,
+   "like_count": 56,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cyv7KzlMku6/",
+   "timestamp": "2023-10-23T16:59:48+0000"
+  },
+  {
+   "id": "18068595895430817",
+   "caption": "Tabloda Belirlenen İki Değer Arasındaki Kayıtlar Nasıl Sorgulanır ? #reels #benionecikar #reelsinstagram #sqlserver #code #coding #learn #fypシ",
+   "comments_count": 11,
+   "like_count": 91,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CybbGiVskyI/",
+   "timestamp": "2023-10-15T17:53:21+0000"
+  },
+  {
+   "id": "17974282928401037",
+   "caption": "Pazartesi Sendromu🥲 #pazartesi #sendromsuzpazartesi #komikpaylasimlar #keşfet #keşfetteyim #beniöneçıkart #fy #fypシ #reels",
+   "comments_count": 10,
+   "like_count": 121,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CyGjtCzs5gb/",
+   "timestamp": "2023-10-07T15:25:38+0000"
+  },
+  {
+   "id": "17973422870391727",
+   "caption": "Heyy gençler siz hangi bölümü okuyorsunuz?\n#example #algoritma #explore #tutorial #coding #javascript #kotlin #html #htmlcss #softwareengineer #software #softwaredeveloper #öğretici #kodyazmak #instareels #kesfet #kesfetteyiz #kesfetteyim #keşfetedüş #capcut",
+   "comments_count": 10,
+   "like_count": 103,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cx8ezAYsKdG/",
+   "timestamp": "2023-10-03T17:31:51+0000"
+  },
+  {
+   "id": "18002735750312707",
+   "caption": "İş bulamayan arkadaşlar siz nasılsınız?\n#yenimezun #işsiz #is #work #keşfet #instareels #keşfetteyiz #keşfetedüş",
+   "comments_count": 4,
+   "like_count": 541,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cx3GlriMoBY/",
+   "timestamp": "2023-10-01T15:26:07+0000"
+  },
+  {
+   "id": "18251007031207259",
+   "caption": "Siz ne düşünüyorsunuz bu konu hakkında????\n#kurtlarvadisi #kurtlarvadisipusu #polat #polatalemdar #memati #is #patron #stress #ofis #mood #keşfet #keşfetteyiz #kesfetteyiz #keşfetteyim #keşfetedüş #capcut #capcutedit",
+   "comments_count": 14,
+   "like_count": 317,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxyGbu4MYf4/",
+   "timestamp": "2023-09-29T16:48:46+0000"
+  },
+  {
+   "id": "17880675050948834",
+   "caption": "Tabloda Belirli Bir Kolondaki Veri Nasıl Aratılır ? (LIKE -4) #sql #code #coding #sqlserver #keşfet #fyp #keşfetteyiz #reels",
+   "comments_count": 5,
+   "like_count": 75,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxqaVfgMAHB/",
+   "timestamp": "2023-09-26T17:02:43+0000"
+  },
+  {
+   "id": "17983751615384463",
+   "caption": "Ekip arkadaşlarım tek tek istifa edince müdürümle aramızdaki diyalog😎 #komik #is #plaza #keşfetteyiz #fypシ #keşfet #reels #instagram #funnyvideos #beniöneçıkart #türkiye #kurtlarvadisi",
+   "comments_count": 79,
+   "like_count": 158,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxlQvYCMfLI/",
+   "timestamp": "2023-09-24T17:02:59+0000"
+  },
+  {
+   "id": "18001479730922220",
+   "caption": "Tabloda Belirli Bir Kolondaki Veri Nasıl Aratılır ? (LIKE - 3) #sqlserver #mysql #like #code #fypシ #keşfet #beniöneçıkart",
+   "comments_count": 26,
+   "like_count": 84,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxiU3vZsbGw/",
+   "timestamp": "2023-09-23T13:43:22+0000"
+  },
+  {
+   "id": "18285386746177025",
+   "caption": "😤😤\n#is #angry #ofis #office #fypシ #benionecikar #foryoupage #reelsvideo",
+   "comments_count": 45,
+   "like_count": 103,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxJCePuNA6v/",
+   "timestamp": "2023-09-13T18:02:43+0000"
+  },
+  {
+   "id": "18369090565069039",
+   "caption": "Tabloda Belirli Kolondaki Verilerin Toplamı Nasıl Bulunur ? (SUM) #sql #keşfet #yazılım #fypシ #coding #reels #kesfet",
+   "comments_count": 8,
+   "like_count": 56,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CxA7E60tM6c/",
+   "timestamp": "2023-09-10T14:21:03+0000"
+  },
+  {
+   "id": "18262358617093918",
+   "caption": "Tablodaki En Büyük Değere Sahip Kayıt Nasıl Bulunur ? (MAX) #sqlserver #mysql #code #yazılım #fyp #keşfet #coding",
+   "comments_count": 8,
+   "like_count": 63,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cw0g3n5NCGq/",
+   "timestamp": "2023-09-05T18:43:09+0000"
+  },
+  {
+   "id": "17978407985426112",
+   "caption": "Tablodaki Kayıtları Filtrelerken Kriterleri Sağlamayanları Nasıl Sorgularız ? (NOT) #mysql #coding #yazılım #code #fypシ #beniöneçıkart #keşfet",
+   "comments_count": 6,
+   "like_count": 59,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwiIYU2tXA2/",
+   "timestamp": "2023-08-29T15:22:52+0000"
+  },
+  {
+   "id": "17929495223742890",
+   "caption": "Tablodaki Veriler Filtrelenirken Birden Fazla Koşul Nasıl Verilir ? (OR) #mysql #code #yazılım #fypシ #keşfet #beniöneçıkart #fypage",
+   "comments_count": 6,
+   "like_count": 59,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwdAbtVseDI/",
+   "timestamp": "2023-08-27T15:35:22+0000"
+  },
+  {
+   "id": "17925833420759279",
+   "caption": "Tablodaki Veriler Nasıl Görüntülenir ? #coder #sql #mysql #reelsvideo #beniöneçıkart #fypシ #keşfet",
+   "comments_count": 9,
+   "like_count": 57,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwVbdybN0Rm/",
+   "timestamp": "2023-08-24T16:59:51+0000"
+  },
+  {
+   "id": "18270272704156203",
+   "caption": "Tabloya Yeni Kayıt Nasıl Eklenir ? (İnsert İnto Komutu)  #beniöneçıkart #foryoupage #veri #coding #mysql #veritabanı #reels",
+   "comments_count": 9,
+   "like_count": 60,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwQPZspN0ZG/",
+   "timestamp": "2023-08-22T16:37:05+0000"
+  },
+  {
+   "id": "18088713466366703",
+   "caption": "Tablo Nasıl Oluşturur ? #coding #mysql #coder #yazılım #engineer #kesfet #fypシ #keşfetteyiz #programming #programlife",
+   "comments_count": 3,
+   "like_count": 50,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwInU4zN9zV/",
+   "timestamp": "2023-08-19T17:32:36+0000"
+  },
+  {
+   "id": "18222791347221880",
+   "caption": "Veritabanı Listesi Nasıl Görüntülenir ? #coding #mysql #coder #yazılım #engineer #kesfet #fypシ #kesfetteyiz #programming #programminglife",
+   "comments_count": 22,
+   "like_count": 69,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwGDgPksVCq/",
+   "timestamp": "2023-08-18T17:38:51+0000"
+  },
+  {
+   "id": "17934594617710417",
+   "caption": "Veritabanı Nasıl Oluşturulur ? #coding #programming  #mysql #coder #kesfet #fypシ #fy  #engineer \nDbeaver kurulum linki -> https://dbeaver.io/download/",
+   "comments_count": 6,
+   "like_count": 48,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwDX0lvNoRK/",
+   "timestamp": "2023-08-17T16:42:30+0000"
+  },
+  {
+   "id": "17982097217375804",
+   "caption": "Veri Tipleri Nedir? #code #data #fypシ #keşfet #programming #yazılım",
+   "comments_count": 8,
+   "like_count": 52,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CwA8_hpMPF4/",
+   "timestamp": "2023-08-16T18:08:32+0000"
+  },
+  {
+   "id": "18294055648188171",
+   "caption": "MYSQL Nedir?\n#yazılım #yazılımcı #soft #fyp #foryou #teknoloji #medya",
+   "comments_count": 11,
+   "like_count": 58,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CvzzMq4tiZV/",
+   "timestamp": "2023-08-11T15:32:04+0000"
+  },
+  {
+   "id": "18012484444680849",
+   "caption": "DBMS Nedir?\n#javascript #coderlife #viralreels #keşfet #fyp",
+   "comments_count": 19,
+   "like_count": 49,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CvxOQwPNWzc/",
+   "timestamp": "2023-08-10T15:30:24+0000"
+  },
+  {
+   "id": "18017091574672907",
+   "caption": "SQL Nedir?\n#coding #coderlife #sql #reels #kesfet",
+   "comments_count": 14,
+   "like_count": 53,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CvurQvMtZbc/",
+   "timestamp": "2023-08-09T15:47:03+0000"
+  },
+  {
+   "id": "17884451099841464",
+   "caption": "Veritabanı Nedir? #keşfet #reels #java #javascript #python",
+   "comments_count": 20,
+   "like_count": 49,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Cvr5EfngAhQ/",
+   "timestamp": "2023-08-08T13:49:05+0000"
+  },
+  {
+   "id": "18018276733726710",
+   "caption": "Veri Nedir?\nHep beraber MySQL derslerini öğrenmeye ne dersiniz arkadaşlar?\n#mysql #data #mühendis #kesfet #sql #fyp",
+   "comments_count": 21,
+   "like_count": 49,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/CvpcdzONv_4/",
+   "timestamp": "2023-08-07T15:00:27+0000"
+  }
+ ],
+ "hikayeler": [
+  {
+   "id": "18126282206284244",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-18T18:00:01+0000",
+   "icgoru_hata": "API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApoOCEU1meBZ-9tLd94UjhG\"}"
+  },
+  {
+   "id": "18113600000569467",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-18T15:05:01+0000",
+   "icgoru": {
+    "reach": 7,
+    "views": 7,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   "gezinme": {
+    "tap_exit": 1,
+    "tap_forward": 4,
+    "swipe_forward": 1
+   }
+  },
+  {
+   "id": "17950358100364960",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-18T10:00:00+0000",
+   "icgoru": {
+    "reach": 14,
+    "views": 16,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   "gezinme": {
+    "tap_forward": 13,
+    "tap_exit": 1,
+    "swipe_forward": 1
+   }
+  },
+  {
+   "id": "17997118107116550",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-18T06:00:01+0000",
+   "icgoru": {
+    "reach": 19,
+    "views": 20,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   "gezinme": {
+    "tap_exit": 4,
+    "tap_forward": 14,
+    "swipe_forward": 1
+   }
+  },
+  {
+   "id": "18023142707740005",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-17T20:00:01+0000",
+   "icgoru": {
+    "reach": 20,
+    "views": 22,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 1
+   },
+   "gezinme": {
+    "swipe_forward": 1,
+    "tap_exit": 2,
+    "tap_forward": 17
+   }
+  }
+ ],
+ "hesap_icgoru": {
+  "data": [
+   {
+    "id": "17841460768999553/insights/reach/day",
+    "name": "reach",
+    "period": "day",
+    "values": [
+     {
+      "value": 283,
+      "end_time": "2026-12-17T08:00:00+0000"
+     },
+     {
+      "value": 171,
+      "end_time": "2026-12-18T08:00:00+0000"
+     }
+    ],
+    "title": "Erişim",
+    "description": "İşletme Hesabının medya objelerinin tekil olarak toplam kaç kez görüntülendiği"
+   },
+   {
+    "id": "17841460768999553/insights/follower_count/day",
+    "name": "follower_count",
+    "period": "day",
+    "values": [
+     {
+      "value": 1,
+      "end_time": "2026-12-17T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-18T08:00:00+0000"
+     }
+    ],
+    "title": "Takipçi Sayısı",
+    "description": "Her gün seni takip eden Instagram hesaplarının sayısı."
+   }
+  ]
+ },
+ "kitle": {
+  "data": [
+   {
+    "id": "17841460768999553/insights/follower_demographics/lifetime",
+    "name": "follower_demographics",
+    "period": "lifetime",
+    "title": "Takipçilerin demografik özellikleri",
+    "description": "Ülke, şehir ve cinsiyet dağılımı dahil olmak üzere takipçilerin demografik özellikleri.",
+    "total_value": {
+     "breakdowns": [
+      {
+       "dimension_keys": [
+        "age",
+        "gender"
+       ],
+       "results": [
+        {
+         "dimension_values": [
+          "13-17",
+          "F"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "18-24",
+          "F"
+         ],
+         "value": 42
+        },
+        {
+         "dimension_values": [
+          "25-34",
+          "F"
+         ],
+         "value": 170
+        },
+        {
+         "dimension_values": [
+          "35-44",
+          "F"
+         ],
+         "value": 126
+        },
+        {
+         "dimension_values": [
+          "45-54",
+          "F"
+         ],
+         "value": 39
+        },
+        {
+         "dimension_values": [
+          "55-64",
+          "F"
+         ],
+         "value": 10
+        },
+        {
+         "dimension_values": [
+          "65+",
+          "F"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "18-24",
+          "M"
+         ],
+         "value": 68
+        },
+        {
+         "dimension_values": [
+          "25-34",
+          "M"
+         ],
+         "value": 289
+        },
+        {
+         "dimension_values": [
+          "35-44",
+          "M"
+         ],
+         "value": 242
+        },
+        {
+         "dimension_values": [
+          "45-54",
+          "M"
+         ],
+         "value": 70
+        },
+        {
+         "dimension_values": [
+          "55-64",
+          "M"
+         ],
+         "value": 5
+        },
+        {
+         "dimension_values": [
+          "65+",
+          "M"
+         ],
+         "value": 7
+        },
+        {
+         "dimension_values": [
+          "13-17",
+          "U"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "18-24",
+          "U"
+         ],
+         "value": 75
+        },
+        {
+         "dimension_values": [
+          "25-34",
+          "U"
+         ],
+         "value": 281
+        },
+        {
+         "dimension_values": [
+          "35-44",
+          "U"
+         ],
+         "value": 138
+        },
+        {
+         "dimension_values": [
+          "45-54",
+          "U"
+         ],
+         "value": 45
+        },
+        {
+         "dimension_values": [
+          "55-64",
+          "U"
+         ],
+         "value": 11
+        },
+        {
+         "dimension_values": [
+          "65+",
+          "U"
+         ],
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
