@@ -396,3 +396,13 @@ sqlogreniyorum'da post ve karusel (Kopya Kâğıdı, mizah postu vb.) ÜRETİLME
 
 ## 🔒 KURAL 2 Aralık 21:50 (izleyici yorumu "çok hızlı geçiyorsun, okuyamıyor" + Sergen/Melike onayı): YAVAŞ OKUNUR TEMPO
 Sahne süreleri: kanca ≥4,6 sn, NEDEN ≥9,8 sn, DOĞRUSU ≥8,8 sn (toplam ~23 sn; eski 3,2/6,8/6,0 = 16 sn YASAK). Kural: her sahnedeki yazı, kelime başına ≥0,35 sn + 1,5 sn tampon kadar ekranda kalır. Gün 10 (3 Aralık) ve Gün 11 (4 Aralık) bu tempoya göre yeniden üretildi. Sabah nöbeti 5-6 Aralık'ta izlenme süresi ve 3 sn oranını eski tempoyla kıyaslar.
+
+## 🔒 KARAR 18 Aralık 22:10 (Sergen: "izlenme düştü, takipçi artmıyor") — GERİ DÖNÜŞ, 7 GÜN DEĞİŞİKLİK YOK
+VERİ (analiz/veri_2026-12-18.json, API): takipçi 1.622 (30 Kasım 1.571 → +51 / 18 gün ≈ +2,8/gün). 18:00 SQL Reels erişimi: 2-13 Aralık çoğunlukla 1.100-1.370 (Gün 20 NOT IN 1.368); 14 Aralık'tan beri 438 → 310 → 344 → 231 → 130 (Gün 21-25). 12 Aralık'taki 2. Reels (derleme) 1.198 → ikinci Reels zarar vermedi.
+NEDEN (en olası): 14-18 Aralık'ta her gece bir "TEK DEĞİŞİKLİK" yapıldı (A/B şeridi, açıklamanın 1. satırı A/B quiz, ≤16 sn kısaltma — 2 Aralık YAVAŞ TEMPO kuralına aykırı —, ileri konular EXISTS/CASE/alt sorgu/pencere fonksiyonları). Kazanan kalıp bozuldu.
+KARAR (21 Aralık Gün 28'den itibaren, Gün 26-27 hazır olduğu için dokunulmaz):
+1) 2 Aralık YAVAŞ OKUNUR TEMPO kuralı geri gelir (kanca ≥4,6 · NEDEN ≥9,8 · DOĞRUSU ≥8,8 sn, ~23 sn). ≤16 sn kalıbı İPTAL.
+2) Videoda A/B şeridi YOK. Açıklama 1. satır = kayıp-sonuç kancası ("…aradım, 0 satır geldi 😅"), 2. satır gönderme çağrısı, 3. satır "Her gün 18:00'de yeni gün, takip et." A/B sorusu açıklamada olmaz.
+3) Gün 28-30 ve sonrası: konu başlangıç seviyesi + iş/para senaryosu (WHERE, NULL, GROUP BY, JOIN, tarih, LIKE, COUNT…). Pencere fonksiyonu/alt sorgu gibi ileri konular yalnızca başlangıç kalıbında anlatılabiliyorsa.
+4) 7 gün (25 Aralık'a kadar) yeni "TEK DEĞİŞİKLİK" YOK. Sabah nöbeti yalnız ölçer ve yazar. Değişiklik ancak Sergen onayıyla.
+5) 30 gün serisi 23 Aralık'ta biter; 24 Aralık'tan itibaren yeni seri önerisi Sergen'e sunulacak (aynı kalıp, başlangıç konuları, "Mülakatta en çok düşülen 30 SQL hatası").
