@@ -1,0 +1,19 @@
+20 ARALIK PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bebeklerin göz rengi ilk yıl içinde değişebilir, melanin zamanla artar (AAO)
+soru_hamilelik.png + cevap_hamilelik.png — Hamileliğin başında ağızda metalik tat, erken belirti (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Mutlu/üzgün/şaşkın gibi farklı yüz ifadeleri en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Derin dondurucu −18 °C ya da daha soğuk (FSA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Günde 3 öğüne 7–9. aylar arasında yavaş yavaş geçiş, süt devam (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Yeni yılda 12 üzüm İspanya geleneği (Spain.info) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Afrodisias (Karacasu, Aydın), mermer ve heykeltıraşlık okulu, 2017 UNESCO Dünya Mirası (UNESCO)
+bilgi_2.png — Deniz kaplumbağası yavrularının cinsiyetini kumun sıcaklığı belirler (NOAA Fisheries)
+iyi_geceler.png — Yarın için küçük not: 21 Aralık kış gündönümü, yılın en uzun gecesi (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazar boş gün; Pazartesi postu için saklanabilir):
+secenek_A.png — Bunu eşine gönder: "Hâlâ aynı koltukta, yan yanayız" (ETİKETLETİR, eşe)
+secenek_B.png — Uyku saatlerimiz: bebeğinki ritüel, benimki "koltukta, cümlenin tam ortasında" (MİZAH)
+secenek_C.png — Ailemize küçük bir not: "Bu yıl üç kişi olduk… İyi ki biz." (DUYGUSAL / GÖNDERTİR, yıl sonu)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

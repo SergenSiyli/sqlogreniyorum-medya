@@ -474,3 +474,15 @@ SÖZ: 2026-12-18 POST seçenek "Kendime küçük bir not: Bu yıl çok şey öğ
 SÖZ: 2026-12-19 POST seçenek "Her anne grubunda biri vardır: Çantasından ıslak mendil, yedek body, emzik… bir de sakinlik çıkaran. Bizim grupta o sensin."
 SÖZ: 2026-12-19 POST seçenek "Annelikte tatil: Ne deniz, ne kum, ne otel… Bebek de babası da aynı anda uyudu. Evde 10 dakika sessizlik."
 SÖZ: 2026-12-19 POST seçenek "Oğluma küçük bir not: Sen geldin, evimizin sesi değişti. Artık en sevdiğim şarkı, senin minik kahkahan."
+2026-12-20 günaydın: bebeklerin göz rengi ilk yıl içinde değişebilir, melanin artar, açık renk koyulaşabilir — AAO
+2026-12-20 hamilelik soru-cevap: hamileliğin başında ağızda metalik tat, erken belirti, hormonlar — NHS
+2026-12-20 bebek soru-cevap: mutlu/üzgün/kızgın/şaşkın farklı yüz ifadeleri en geç 9. ay — CDC
+2026-12-20 temizlik soru-cevap: derin dondurucu −18 °C ya da daha soğuk, kapağı açık bırakma, aşırı doldurma — FSA
+2026-12-20 ek gıda soru-cevap: başta günde 1 öğün, 7–9. aylar arasında yavaş yavaş 3 öğün, süt devam — NHS Start for Life
+2026-12-20 bilgi soru-cevap: yeni yılda 12 üzüm İspanya geleneği — Spain.info
+2026-12-20 bilgi kartı: Afrodisias (Karacasu, Aydın) mermer, heykeltıraşlık okulu, 2017 UNESCO — UNESCO
+2026-12-20 bilgi kartı: deniz kaplumbağası yavrularının cinsiyeti kum sıcaklığına bağlı (sıcak → dişi) — NOAA Fisheries
+2026-12-20 iyi geceler (küçük not, gökyüzü): 21 Aralık kış gündönümü, Kuzey Yarımküre'de en uzun gece — NASA
+SÖZ: 2026-12-20 POST seçenek "Bunu eşine gönder: Eskiden 'Bu akşam ne izlesek?' diye tartışırdık. Şimdi: 'Sen mi uyutursun, ben mi?' Ama hâlâ aynı koltukta, yan yanayız."
+SÖZ: 2026-12-20 POST seçenek "Uyku saatlerimiz: Bebeğinki: banyo, masaj, ninni, loş ışık. Benimki: koltukta, cümlenin tam ortasında."
+SÖZ: 2026-12-20 POST seçenek "Ailemize küçük bir not: Bu yıl üç kişi olduk. Az uyuduk, çok güldük, ilk kez 'ailem' dedik. İyi ki biz."
