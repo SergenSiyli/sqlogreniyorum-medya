@@ -1,0 +1,6 @@
+personel önce: [('Ali', 30000), ('Ayşe', 42000), ('Can', 28000), ('Ece', 35000)]
+EKRAN YANLIS guncellenen satir: 4 → [('Ali', 30000), ('Ayşe', 42000), ('Can', 28000), ('Ece', 35000)]
+NEDEN 10/100: [(0, 1)]
+EKRAN DOGRU (maas * 110 / 100): 4 → [('Ali', 33000), ('Ayşe', 46200), ('Can', 30800), ('Ece', 38500)]
+A/B 100.0 (A: zam girer): [('Ali', 33000), ('Ayşe', 46200.00000000001), ('Can', 30800.000000000004), ('Ece', 38500)]
+ANKET SELECT 7 / 2: [(3,)]
