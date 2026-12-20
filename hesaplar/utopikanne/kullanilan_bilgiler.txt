@@ -486,3 +486,15 @@ SÖZ: 2026-12-19 POST seçenek "Oğluma küçük bir not: Sen geldin, evimizin s
 SÖZ: 2026-12-20 POST seçenek "Bunu eşine gönder: Eskiden 'Bu akşam ne izlesek?' diye tartışırdık. Şimdi: 'Sen mi uyutursun, ben mi?' Ama hâlâ aynı koltukta, yan yanayız."
 SÖZ: 2026-12-20 POST seçenek "Uyku saatlerimiz: Bebeğinki: banyo, masaj, ninni, loş ışık. Benimki: koltukta, cümlenin tam ortasında."
 SÖZ: 2026-12-20 POST seçenek "Ailemize küçük bir not: Bu yıl üç kişi olduk. Az uyuduk, çok güldük, ilk kez 'ailem' dedik. İyi ki biz."
+2026-12-21 günaydın: bal arılarının 5 gözü (2 bileşik + 3 küçük basit göz, ışık algılar) — Britannica
+2026-12-21 hamilelik soru-cevap: hamilelikte saç daha az dökülür, doğumdan sonra fazla saç dökülür, normale döner — NHS
+2026-12-21 bebek soru-cevap: "anne/baba" dışında 1–2 kelime en geç 15. ay — CDC
+2026-12-21 temizlik soru-cevap: kışın çamaşırı evde kurutmak nem/küf; havalandır, mümkünse dışarıda, içerideyse kapı kapalı pencere açık oda — NHS
+2026-12-21 ek gıda soru-cevap: yemeğe elle dokunma/ezme/dağıtma normal öğrenme yolu, yanından ayrılma — NHS Start for Life
+2026-12-21 bilgi soru-cevap: dünyanın en derin ve en eski gölü Baykal (Sibirya, Rusya), donmamış tatlı suyun ~1/5'i — UNESCO
+2026-12-21 bilgi kartı: parşömen adı Bergama'dan (Pergamon), Bergama 2014 UNESCO — Britannica, UNESCO
+2026-12-21 bilgi kartı: ornitorenk yumurtlayan memeli, yavrusunu sütle besler — Avustralya Müzesi
+2026-12-21 iyi geceler (küçük not, tarihli): 22 Aralık 1882 Edward H. Johnson ilk elektrikli ağaç ışıkları, New York (ABD), 80 ampul — Smithsonian
+SÖZ: 2026-12-21 POST seçenek "Bu yıl yanımda olan birine küçük bir not: Gece yarısı mesajlarıma cevap verdin, 'İyi misin?' diye hep sen sordun. Bu yılın en güzel hediyesi sendin."
+SÖZ: 2026-12-21 POST seçenek "Bugün yılın en uzun gecesiymiş. Anneler: 'Hangisinden bahsediyorsunuz?'"
+SÖZ: 2026-12-21 POST seçenek "Kışın en sıcak yeri: Ne kalorifer, ne battaniye… Uyurken göğsüme sokulan o minik beden."

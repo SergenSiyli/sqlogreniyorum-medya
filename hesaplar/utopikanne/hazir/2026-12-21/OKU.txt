@@ -1,0 +1,19 @@
+21 ARALIK PAZARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bal arılarının beş gözü var (2 büyük + 3 küçük) (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Doğumdan sonra artan saç dökülmesi normal, zamanla geçer (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — "Anne/baba" dışında 1–2 kelime en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Kışın çamaşırı evde kurutunca nem/küf: havalandır, mümkünse dışarıda kurut (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Yemeği elle tutup ezmek, dağıtmak normal; böyle öğrenir (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Dünyanın en derin gölü Baykal (Rusya) (UNESCO) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Parşömen adını Bergama'dan (İzmir) alır; 2014 UNESCO (Britannica, UNESCO)
+bilgi_2.png — Ornitorenk yumurtlayan memeli (Avustralya Müzesi)
+iyi_geceler.png — Yarın için küçük not: 22 Aralık 1882 ilk elektrikli ağaç ışıkları, New York (ABD) (Smithsonian)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazartesi post günü):
+secenek_A.png — Bu yıl yanımda olan birine küçük bir not: "Bu yılın en güzel hediyesi sendin." (ETİKETLETİR, arkadaş/anne/eş)
+secenek_B.png — "Bugün yılın en uzun gecesiymiş. Anneler: 'Hangisinden bahsediyorsunuz?'" (MİZAH, bugüne özel: 21 Aralık)
+secenek_C.png — Kışın en sıcak yeri: "Uyurken göğsüme sokulan o minik beden." (DUYGUSAL / GÖNDERTİR)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
