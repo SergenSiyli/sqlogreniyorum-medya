@@ -241,6 +241,10 @@ VERİ (Metricool, takipçi en son gün 17 Aralık; Reels 18 Aralık'a kadar): ta
 YORUM: Veri 18 Aralık 22:10 KARAR'ındaki teşhisi doğruluyor (ileri konu + ≤16 sn kalıbı → yabancıya itilmiyor). 
 DEĞİŞİKLİK YOK: 18 Aralık 22:10 KARAR madde 4 (25 Aralık'a kadar yeni TEK DEĞİŞİKLİK yok, değişiklik yalnız Sergen onayıyla) geçerli. Gece ekibi 21 Aralık Gün 28'i o KARAR'ın 1-3. maddelerine göre (~23 sn yavaş tempo, A/B şeridi yok, başlangıç konusu + iş/para, kayıp-sonuç kancası) üretir. Ölçüm 22 Aralık sabah: 20 Aralık 12:30 derleme erişimi ≥1.000 ve 20 Aralık kazanılan ≥10.
 
+### Günlük düzeltme 20 Aralık (sabah nöbeti):
+VERİ (Metricool, takipçi en son gün 18 Aralık; Reels 19 Aralık'a kadar): takipçi 1.621; 18 Aralık +1 / -2 (sayıyla 1.620 → 1.621, +1), 12-18 Aralık kazanılan 15 / kaybedilen 8 → net +7 / 7 gün (sayıyla 11 → 18 Aralık 1.621 → 1.621, 0). Hedef 10-20 çok uzak. Reels: EN İYİ (son 3 gün, erişim) Gün 24/30 Alt sorgu (17 Aralık) 246 · 3 sn %30,0 · 3,6 sn · 0 paylaşım · 2 kayıt. EN KÖTÜ Gün 25/30 ROW_NUMBER (18 Aralık, 2 gün) 156 · %28,6 · 3,7 sn · 0 · 0. Gün 26/30 DENSE_RANK (19 Aralık, ~13 saat, 17 Aralık açıklama-kancası geri dönüşünün ilk videosu) 187 · 3 sn %37,0 (Gün 21'den beri en yüksek) · 4,0 sn · 0 · 0 → aynı yaşta Gün 25 141, Gün 24 167: tutma toparlandı, ama yabancıya itilmedi (hedef ≥450 tutmadı) ve paylaşım hâlâ 0. 19 Aralık 6/6 yayın zamanında (sapma 4-12 sn). Bağlantı testi 20 Aralık 07:33 ok (9/9 medya, kota 6/100).
+DEĞİŞİKLİK YOK: 18 Aralık 22:10 KARAR madde 4 (25 Aralık'a kadar yeni TEK DEĞİŞİKLİK yok; değişiklik yalnız Sergen onayıyla) geçerli. Bugün 12:30 derleme + 18:00 Gün 27 LAG hazır, dokunulmadı. Ölçüm 22 Aralık sabah: 12:30 derleme erişimi ≥1.000 ve 20 Aralık kazanılan ≥10; 21 Aralık sabah: Gün 26 kesin erişim ve atlama ≤%64.
+
 ## ⚡ HIZLANDIRMA v3 (8 Kasım 17:45, Sergen'in isteği) — EN ÜST KURAL
 Bu bölüm tetik talimatındaki "Haftada 2-3 TRIAL_REEL" kuralının YERİNE geçer.
 - HER GÜN 2 Reels: 12:30 normal REEL (takipçiler) + 20:30 TRIAL_REEL (takip etmeyenler, yeni takipçi kanalı). Haftada 7 deneme.
