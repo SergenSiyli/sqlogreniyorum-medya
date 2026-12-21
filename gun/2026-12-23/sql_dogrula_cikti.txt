@@ -1,0 +1,6 @@
+siparis: [('Ali', 1200), ('Ali', 300), ('Ece', 600), ('Ece', 700), ('Can', 500), ('Can', 650), ('Deniz', 900)]
+toplamlar: [('Ali', 1500), ('Can', 1150), ('Deniz', 900), ('Ece', 1300)]
+EKRAN YANLIS: [('Ali', 1200)]
+EKRAN DOGRU: [('Ali', 1500), ('Can', 1150), ('Ece', 1300)]
+SORU > 1200 (B: 2): [('Ali', 1500), ('Ece', 1300)]
+ANKET WHERE tutar > 150 SUM: [(500,)]

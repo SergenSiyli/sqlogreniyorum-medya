@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Siparişler: 100, 200, 300 TL.", "baslik": "SELECT SUM(tutar) ... WHERE tutar > 150;", "secenekler": ["500", "600"], "cevap_notu": "Cevap 21:00'de."}]}
