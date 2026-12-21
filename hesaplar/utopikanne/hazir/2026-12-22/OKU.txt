@@ -1,0 +1,19 @@
+22 ARALIK SALI — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: kutup tilkisinin kürkü kışın beyaz, yazın kahverengi-gri (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte varis: uzun süre ayakta kalma, bacak bacak üstüne atma, ayakları yükselt (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Telefon, bardak gibi eşyaları doğru kullanmayı en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Kombi/soba olan evde karbonmonoksit dedektörü; renksiz, kokusuz; yıllık kontrol (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Ek gıdaya az tatlı sebzelerle (brokoli, karnabahar, ıspanak) başlamak (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Genellikle en uzun nehir kabul edilen Nil (Afrika), ~6.650 km (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Diyarbakır Kalesi ve Hevsel Bahçeleri, 2015 UNESCO; surlar ~5,8 km (UNESCO)
+bilgi_2.png — Deniz yıldızı kaybettiği kolunu yeniden büyütebilir (NOAA)
+iyi_geceler.png — Yarın için küçük not: 23 Aralık 1986 Voyager uçağı, inmeden ve yakıt almadan ilk dünya turu (Smithsonian)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Salı Reels günü; beğendiğini Çarşamba post gününe saklayabilirsin):
+secenek_A.png — Anneme küçük bir not: "Sofrada hep sen kalkardın… Seni şimdi çok daha iyi anlıyorum anne." (GÖNDERTİR, anneye)
+secenek_B.png — Annelikte önemli haberler: "Eşim terfi aldı: 'Aa, güzel.' Bebek ilk kez ayağını yakaladı: 'HERKES BURAYA GELSİN!'" (MİZAH)
+secenek_C.png — Eşime küçük bir not: "…Ama sen bebeği her kucağına aldığında ben onu duydum." (ETİKETLETİR, eşe)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

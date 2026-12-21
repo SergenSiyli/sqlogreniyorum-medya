@@ -498,3 +498,15 @@ SÖZ: 2026-12-20 POST seçenek "Ailemize küçük bir not: Bu yıl üç kişi ol
 SÖZ: 2026-12-21 POST seçenek "Bu yıl yanımda olan birine küçük bir not: Gece yarısı mesajlarıma cevap verdin, 'İyi misin?' diye hep sen sordun. Bu yılın en güzel hediyesi sendin."
 SÖZ: 2026-12-21 POST seçenek "Bugün yılın en uzun gecesiymiş. Anneler: 'Hangisinden bahsediyorsunuz?'"
 SÖZ: 2026-12-21 POST seçenek "Kışın en sıcak yeri: Ne kalorifer, ne battaniye… Uyurken göğsüme sokulan o minik beden."
+2026-12-22 günaydın: kutup tilkisi kürkü kışın beyaz, yazın kahverengi-gri — Britannica
+2026-12-22 hamilelik soru-cevap: varis, uzun süre ayakta kalma, bacak bacak üstüne atma, ayakları yükselt; çoğu zaman doğumdan sonra azalır — NHS
+2026-12-22 bebek soru-cevap: telefon/bardak/kitap gibi eşyaları doğru kullanmayı deneme en geç 15. ay — CDC
+2026-12-22 temizlik soru-cevap: karbonmonoksit renksiz/kokusuz, dedektör tak, kombi/soba yıllık kontrol — NHS
+2026-12-22 ek gıda soru-cevap: az tatlı sebzelerle (brokoli, karnabahar, ıspanak) başlamak alışmaya yardımcı — NHS Start for Life
+2026-12-22 bilgi soru-cevap: genellikle en uzun nehir Nil (Afrika), ~6.650 km, Akdeniz'e dökülür — Britannica
+2026-12-22 bilgi kartı: Diyarbakır Kalesi ve Hevsel Bahçeleri 2015 UNESCO, surlar ~5,8 km — UNESCO
+2026-12-22 bilgi kartı: deniz yıldızı kaybettiği kolu yeniden büyütebilir — NOAA
+2026-12-22 iyi geceler (küçük not, tarihli): 23 Aralık 1986 Voyager uçağı inmeden ve yakıt almadan ilk dünya turu, ~9 gün, Kaliforniya (ABD) — Smithsonian NASM
+SÖZ: 2026-12-22 POST seçenek "Anneme küçük bir not: Sofrada hep sen kalkardın, 'Bir şey eksik' diye. Şimdi masadan kalkan benim. Seni şimdi çok daha iyi anlıyorum anne."
+SÖZ: 2026-12-22 POST seçenek "Annelikte önemli haberler: Eşim terfi aldı: 'Aa, güzel.' Bebek ilk kez ayağını yakaladı: 'HERKES BURAYA GELSİN!'"
+SÖZ: 2026-12-22 POST seçenek "Eşime küçük bir not: Bu yıl birbirimize belki daha az 'Seni seviyorum' dedik. Ama sen bebeği her kucağına aldığında ben onu duydum."
