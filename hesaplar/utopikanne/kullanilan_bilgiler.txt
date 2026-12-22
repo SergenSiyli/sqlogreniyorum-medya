@@ -510,3 +510,15 @@ SÖZ: 2026-12-21 POST seçenek "Kışın en sıcak yeri: Ne kalorifer, ne battan
 SÖZ: 2026-12-22 POST seçenek "Anneme küçük bir not: Sofrada hep sen kalkardın, 'Bir şey eksik' diye. Şimdi masadan kalkan benim. Seni şimdi çok daha iyi anlıyorum anne."
 SÖZ: 2026-12-22 POST seçenek "Annelikte önemli haberler: Eşim terfi aldı: 'Aa, güzel.' Bebek ilk kez ayağını yakaladı: 'HERKES BURAYA GELSİN!'"
 SÖZ: 2026-12-22 POST seçenek "Eşime küçük bir not: Bu yıl birbirimize belki daha az 'Seni seviyorum' dedik. Ama sen bebeği her kucağına aldığında ben onu duydum."
+2026-12-23 günaydın: bebeklerin dizkapağı doğuşta kıkırdak, çocuklukta kemikleşir — Cleveland Clinic
+2026-12-23 hamilelik soru-cevap: bebeğin ilk hareketleri genellikle 16–24. haftalar, azalırsa ebe/doktora haber — NHS
+2026-12-23 bebek soru-cevap: oyuncak bebeğe/pelüşe sarılma en geç 15. ay — CDC
+2026-12-23 temizlik soru-cevap: elleri sabun ve suyla en az 20 saniye, parmak araları/tırnak dipleri — NHS
+2026-12-23 ek gıda soru-cevap: üzüm/çeri domates gibi küçük yuvarlak besinler uzunlamasına dörde bölünür, yanından ayrılma — NHS Start for Life
+2026-12-23 bilgi soru-cevap: dünyanın en yüksek şelalesi Angel Şelalesi (Venezuela) ~979 m — Britannica
+2026-12-23 bilgi kartı: Ani Arkeolojik Alanı (Kars) Arpaçay kıyısında ortaçağ kenti, 2015 UNESCO — UNESCO
+2026-12-23 bilgi kartı: Tuz Gölü (Ankara–Konya–Aksaray) Türkiye'nin 2. büyük gölü, sığ, yazın kurur, tuz tabakası — Britannica
+2026-12-23 iyi geceler (küçük not, tarihli): 24 Aralık 1968 Apollo 8 "Dünya'nın Doğuşu" (Earthrise) fotoğrafı — NASA
+SÖZ: 2026-12-23 POST seçenek "Anne arkadaşıma küçük bir not: Yarım kalan sohbetlerimiz, cevabı üç gün sonra gelen mesajlarımız… Ama ne zaman 'Zor bir gün' yazsam, hep ilk sen cevap verdin."
+SÖZ: 2026-12-23 POST seçenek "Anne olunca 'biraz hava almak': Eskiden: kahve, alışveriş, sinema. Şimdi: çöpü atmaya inip apartman kapısında 2 dakika durmak."
+SÖZ: 2026-12-23 POST seçenek "Kendime küçük bir not: Bu yıl hiçbir şeyi kusursuz yapmadım. Ama her gece onu öpüp yatırdım, her sabah yeniden denedim. Bu da yeterliymiş."

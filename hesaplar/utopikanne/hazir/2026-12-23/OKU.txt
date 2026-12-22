@@ -1,0 +1,19 @@
+23 ARALIK ÇARŞAMBA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bebeklerin dizkapağı doğuşta kıkırdaktır, çocuklukta kemikleşir (Cleveland Clinic)
+soru_hamilelik.png + cevap_hamilelik.png — Bebeğin ilk hareketleri genellikle 16–24. haftalar; azalırsa ebe/doktora haber ver (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Oyuncak bebeğe/pelüşe sarılma en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Elleri sabun ve suyla en az 20 saniye yıkamak (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Üzüm, çeri domates gibi küçük yuvarlak besinleri uzunlamasına dörde böl (NHS Start for Life) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Dünyanın en yüksek şelalesi Angel Şelalesi (Venezuela), ~979 m (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Ani Arkeolojik Alanı (Kars), 2015 UNESCO (UNESCO)
+bilgi_2.png — Tuz Gölü (Ankara–Konya–Aksaray) yazın büyük ölçüde kurur, tuz tabakası kalır (Britannica)
+iyi_geceler.png — Yarın için küçük not: 24 Aralık 1968 Apollo 8, "Dünya'nın Doğuşu" (Earthrise) fotoğrafı (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Çarşamba post günü):
+secenek_A.png — Anne arkadaşıma küçük bir not: "…Ama ne zaman 'Zor bir gün' yazsam, hep ilk sen cevap verdin." (ETİKETLETİR, anne arkadaşına)
+secenek_B.png — Anne olunca "biraz hava almak": "Şimdi: çöpü atmaya inip apartman kapısında 2 dakika durmak." (MİZAH)
+secenek_C.png — Kendime küçük bir not: "Bu yıl hiçbir şeyi kusursuz yapmadım… Bu da yeterliymiş." (GÖNDERTİR, anneye moral)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
