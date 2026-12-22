@@ -252,6 +252,11 @@ VERİ (Metricool, takipçi en son gün 19 Aralık; Reels 20 Aralık'a kadar): ta
 YORUM: Derleme kalıbı tekrar edilemedi (3 sn %20, Aralık'ın en düşüğü): 12:30 Pazar + kanca "Raporun eksik ve SQL hata vermedi" somut sonuç/kod göstermiyor. Kayıp-sonuç kancalı tekil seri videosu (Gün 27) aynı gün 2,5 kat erişti → ikinci Reels takipçi getirmedi, "her Çarşamba + Pazar derleme" kalıcılaştırılmamalı.
 DEĞİŞİKLİK YOK: 18 Aralık 22:10 KARAR madde 4 (25 Aralık'a kadar yeni TEK DEĞİŞİKLİK yok; değişiklik yalnız Sergen onayıyla) geçerli. Bugün 18:00 Gün 28 Tarih + 5 story hazır, dokunulmadı. Ölçüm 22 Aralık sabah: Gün 28 ~13 saatte erişim ≥414 (Gün 27) ve 3 sn ≥%35.
 
+### Günlük düzeltme 22 Aralık (sabah nöbeti):
+VERİ (Metricool, takipçi en son gün 20 Aralık; Reels 21 Aralık'a kadar): takipçi 1.624; 20 Aralık +3 / -3 (sayıyla 1.623 → 1.624, +1), 14-20 Aralık sayıyla 1.624 → 1.624 net 0 / 7 gün. Hedef 10-20 çok uzak. Reels: EN İYİ (son 3 gün) Gün 27/30 LAG (20 Aralık 18:00, 2 gün) 895 erişim · 3 sn %35,2 · 3,9 sn · 0 paylaşım · 2 kayıt (Gün 21'den beri en iyi). EN KÖTÜ 20 Aralık 12:30 "4 hata" derlemesi (kesin) 171 · %21,5 · 3,1 sn · 0 · 0. Gün 28/30 Tarih (21 Aralık, ~13 saat) 373 · %34,2 · 5,1 sn (serinin en yüksek ort. süresi; ~23 sn yavaş tempo işe yarıyor) · 0 · 6 kayıt (serinin en yükseği). 21 Aralık 6/6 yayın zamanında (sapma 3-11 sn). Bağlantı testi 22 Aralık 07:34 ok (7/7 medya, kota 6/100).
+ÖLÇÜM: 20 Aralık derleme ≥1.000 TUTMADI (171), 20 Aralık kazanılan ≥10 TUTMADI (3); Gün 28 ≥414 TUTMADI (373, yakın), 3 sn ≥%35 TUTMADI (%34,2, yakın). Kalıcı sorun: son 8 Reels'te toplam paylaşım 1 → yabancıya itilme paylaşımsız gelmiyor; kayıt ve izlenme süresi artıyor ama takipçiye dönmüyor.
+DEĞİŞİKLİK YOK: 18 Aralık 22:10 KARAR madde 4 (25 Aralık'a kadar yeni TEK DEĞİŞİKLİK yok; değişiklik yalnız Sergen onayıyla) geçerli. Bugün 18:00 Gün 29 UPDATE + 5 story hazır (Salı, post günü değil), dokunulmadı. Ölçüm 23 Aralık sabah: Gün 29 ~13 saatte erişim ≥373 ve paylaşım ≥1.
+
 ## ⚡ HIZLANDIRMA v3 (8 Kasım 17:45, Sergen'in isteği) — EN ÜST KURAL
 Bu bölüm tetik talimatındaki "Haftada 2-3 TRIAL_REEL" kuralının YERİNE geçer.
 - HER GÜN 2 Reels: 12:30 normal REEL (takipçiler) + 20:30 TRIAL_REEL (takip etmeyenler, yeni takipçi kanalı). Haftada 7 deneme.
