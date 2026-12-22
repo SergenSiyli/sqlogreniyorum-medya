@@ -1,0 +1,8 @@
+siparis: [('Ali', 'teslim', 400), ('Ece', 'iptal', 250), ('Can', None, 300), ('Deniz', 'teslim', 500), ('Mert', None, 350), ('Ayşe', 'kargoda', 200)]
+EKRAN YANLIS: [('Ali', 400), ('Deniz', 500), ('Ayşe', 200)]
+YANLIS TOPLAM: [(1100,)]
+EKRAN DOGRU: [('Ali', 400), ('Can', 300), ('Deniz', 500), ('Mert', 350), ('Ayşe', 200)]
+DOGRU TOPLAM: [(1750,)]
+NULL <> 'iptal' -> [(None,)]
+SORU = 'iptal' OR <> 'iptal' COUNT (B: 4): [(4,)]
+ANKET SELECT 'iptal' <> NULL: [(None,)]
