@@ -1,0 +1,8 @@
+satis: [('Ali', 'Ankara', 400), ('Ece', 'İzmir', 250), ('Can', 'Ankara ', 450), ('Deniz', 'Ankara', 500), ('Mert', ' Ankara', 320), ('Ayşe', 'Bursa', 200)]
+EKRAN YANLIS: [('Ali', 400), ('Deniz', 500)]
+YANLIS TOPLAM: [(900,)]
+EKRAN DOGRU: [('Ali', 400), ('Can', 450), ('Deniz', 500), ('Mert', 320)]
+DOGRU TOPLAM: [(1670,)]
+ANKET SELECT 'Ankara' = 'Ankara '; [(0,)]
+SORU SELECT LENGTH('Ankara '); (B: 7) [(7,)]
+TRIM(' Ankara ') -> [('[Ankara]',)]

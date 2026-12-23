@@ -123,3 +123,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-23 23:00 iyi geceler: Wordle, Josh Wardle partneri için yazdı, Ekim 2021 herkese açık, 2022 NYT satın aldı — kaynak: NYT, Wikipedia
 2026-12-24 09:00 günaydın: Apache Spark 2009 Matei Zaharia UC Berkeley AMPLab, 2010 açık kaynak, 2013 Apache; mini soru boş değeri bulan → IS NULL (B) — kaynak: Apache Spark, Wikipedia
 2026-12-24 23:00 iyi geceler: Flappy Bird, Dong Nguyen 2013, Şubat 2014 'bağımlılık yapıyor' diyerek kaldırdı — kaynak: Forbes, Wikipedia
+2026-12-25 09:00 günaydın: CSV 1972 IBM Fortran (OS/360) virgüllü liste, RFC 4180 Ekim 2005; mini soru baş/son boşluğu silen → TRIM (A) — kaynak: IETF RFC 4180, Wikipedia
+2026-12-25 23:00 iyi geceler: Candy Crush 2011 King sitesinde tarayıcı oyunu, Nisan 2012 Facebook, Kasım 2012 mobil — kaynak: King, Wikipedia
