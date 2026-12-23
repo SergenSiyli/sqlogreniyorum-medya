@@ -1,0 +1,19 @@
+24 ARALIK PERŞEMBE — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bukalemunlar iki gözünü birbirinden bağımsız oynatabilir (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Yüzde/ellerde/ayaklarda ani şişlik ya da şiddetli baş ağrısı, görme bulanıklığı → hemen ebe/doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Bazı yiyecekleri parmaklarıyla kendi kendine yeme en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Toz akarlarını azaltmak için nevresimleri 60 °C'de yıka (NHS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Aile yemeğinde bebeğin payını tuz eklemeden önce ayır (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Ay'a ilk ayak basan Neil Armstrong (ABD), 20 Temmuz 1969 (NASA) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Ksantos ve Letoon (Antalya–Muğla), Likya'nın başkenti ve kutsal alanı, 1988 UNESCO (UNESCO)
+bilgi_2.png — Güneş Sistemi'nin en büyük yanardağı Olympus Mons (Mars), ~25 km, Everest'in ~3 katı (NASA)
+iyi_geceler.png — Yarın için küçük not: 25 Aralık 1642 Isaac Newton'ın doğumu, İngiltere (eski takvime göre) (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Perşembe Reels günü; beğendiğini sonraki post gününe sakla):
+secenek_A.png — Bebeğimin dedesine küçük bir not: "Meğer o sertlik hep sevgiymiş." (ETİKETLETİR, dedeye)
+secenek_B.png — Annelikte çoklu görev: "Özgeçmişime 'ahtapot' yazacağım." (MİZAH)
+secenek_C.png — İlk yılbaşımız: "Geçen yılbaşı karnımdaydın… Dileğim hiç değişmedi: Sağlıkla, hep yanımda ol." (GÖNDERTİR, yılbaşı)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

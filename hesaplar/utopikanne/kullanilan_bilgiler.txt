@@ -522,3 +522,15 @@ SÖZ: 2026-12-22 POST seçenek "Eşime küçük bir not: Bu yıl birbirimize bel
 SÖZ: 2026-12-23 POST seçenek "Anne arkadaşıma küçük bir not: Yarım kalan sohbetlerimiz, cevabı üç gün sonra gelen mesajlarımız… Ama ne zaman 'Zor bir gün' yazsam, hep ilk sen cevap verdin."
 SÖZ: 2026-12-23 POST seçenek "Anne olunca 'biraz hava almak': Eskiden: kahve, alışveriş, sinema. Şimdi: çöpü atmaya inip apartman kapısında 2 dakika durmak."
 SÖZ: 2026-12-23 POST seçenek "Kendime küçük bir not: Bu yıl hiçbir şeyi kusursuz yapmadım. Ama her gece onu öpüp yatırdım, her sabah yeniden denedim. Bu da yeterliymiş."
+2026-12-24 günaydın: bukalemun iki gözünü birbirinden bağımsız oynatır, aynı anda öne ve arkaya bakabilir — Britannica
+2026-12-24 hamilelik soru-cevap: akşam hafif bilek şişliği sık; yüz/el/ayakta ani şişlik ya da şiddetli baş ağrısı, görme bulanıklığı → hemen ebe/doktor — NHS
+2026-12-24 bebek soru-cevap: bazı yiyecekleri parmaklarıyla kendi kendine yeme en geç 15. ay — CDC
+2026-12-24 temizlik soru-cevap: toz akarlarını azaltmak için nevresim/çarşaf düzenli 60 °C'de yıkanır — NHS
+2026-12-24 ek gıda soru-cevap: aile yemeğinde bebeğin payını tuz eklemeden önce ayır; bebeğe tuz yok — NHS
+2026-12-24 bilgi soru-cevap: Ay'a ilk ayak basan Neil Armstrong (ABD), 20 Temmuz 1969, Apollo 11; Gagarin uzaya çıkan ilk insan — NASA
+2026-12-24 bilgi kartı: Ksantos-Letoon (Antalya–Muğla), Likya başkenti ve kutsal alanı, 1988 UNESCO — UNESCO
+2026-12-24 bilgi kartı: Olympus Mons (Mars) Güneş Sistemi'nin en büyük yanardağı, ~25 km, Everest'in ~3 katı — NASA
+2026-12-24 iyi geceler (küçük not, tarihli): 25 Aralık 1642 (eski takvim) Isaac Newton doğdu, İngiltere — Britannica
+SÖZ: 2026-12-24 POST seçenek "Bebeğimin dedesine küçük bir not: Bana hep sert görünürdün, 'Kızım, dikkat et' derdin, o kadar. Torununu ilk kucağına aldığında sesin titredi. Meğer o sertlik hep sevgiymiş."
+SÖZ: 2026-12-24 POST seçenek "Annelikte çoklu görev: Bir kolumda bebek, ayağımla çekmeceyi kapatıyorum, çenemle telefonu tutuyorum. Özgeçmişime 'ahtapot' yazacağım."
+SÖZ: 2026-12-24 POST seçenek "İlk yılbaşımız: Geçen yılbaşı karnımdaydın, minik kıpırtılarını bekliyordum. Bu yılbaşı kucağımdasın. Dileğim hiç değişmedi: Sağlıkla, hep yanımda ol."
