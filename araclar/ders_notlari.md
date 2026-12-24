@@ -70,3 +70,5 @@ Biçim: tarih · sorun · neden · kalıcı çözüm · sorumlu rol
 
 - 2026-12-15 (sabah nöbeti) · 7-13 Aralık net +40 takipçi (~+5,7/gün); Gün 21 EXISTS ~13 saatte 186 erişim (Gün 20 NOT IN aynı yaşta 469, sonra 1.364) · Kanca "6'sı da geldi" (fazla sonuç) idi; yabancıya itilenler hep kayıp/boş sonuç kancası · Gün 24'ten itibaren kanca 3. satırı kayıp/boş sonuç zorunlu · İçerik
 - 2026-12-16 (sabah nöbeti) · 14 Aralık yalnız +1/-1 takipçi; Gün 21 EXISTS 414 ve Gün 22 CASE WHEN ~13 saatte 215 / 3 sn %29,0 (Gün 20 NOT IN 1.364) · Kök neden: iki zayıf Reels de okul senaryosu (öğrenci ödev, sınav); yabancıya itilenlerin hepsi iş/para raporu (müşteri, sipariş, ciro, personel) · Gün 25'ten seri sonuna kadar senaryo iş/para raporu, okul/öğrenci/sınav tabloları yasak (strateji.md 16 Aralık).
+
+- 2026-12-24 (sabah nöbeti) · Gün 30/30 "çalışma sırası" ~14 saatte 186 erişim (Gün 29 aynı yaşta 619); 16-22 Aralık net +5 takipçi, 1.000+ erişimli Reels'lerde bile günde +1-3 · Kuramsal konu kayıp/para senaryosu taşımıyor; seri bitince izleyiciye yarın için sebep verilmiyor · 18:00'e kuramsal konu girmez; 26 Aralık'tan itibaren "SQL hatası #N" + yarının konusu kancası · İçerik/Büyüme
