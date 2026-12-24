@@ -1,0 +1,19 @@
+25 ARALIK CUMA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: deniz atlarında yavruları erkek (baba) taşır ve dünyaya getirir (National Geographic)
+soru_hamilelik.png + cevap_hamilelik.png — "Sabah bulantısı" günün her saatinde olabilir, çoğunda 16–20. haftalarda azalır; hiçbir şey tutamıyorsan ebe/doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Bir şey istemek için parmağıyla gösterme en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Yağ tavası alev alırsa su dökme; ocağı kapat, kapağı kapat (NFPA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — 6. aydan pastörize tam yağlı peynir; küflü yumuşak/pastörize edilmemiş peynir yok (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Mona Lisa: Leonardo da Vinci (İtalya), Louvre Müzesi, Paris (Fransa) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Anadolu'nun ahşap direkli 5 camisi (Afyonkarahisar, Ankara, Beyşehir, Kastamonu, Sivrihisar) 2023 UNESCO (UNESCO)
+bilgi_2.png — Bilinen en uzun göç: kutup sumrusu, yılda ~70.000 km (National Geographic)
+iyi_geceler.png — Yarın için küçük not: 26 Aralık 1898 Curie'ler radyumun keşfini duyurdu, Paris (Fransa) (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cuma post günü):
+secenek_A.png — Anneme ve babama küçük bir not: "Size borcum bir teşekkür değil; ömür boyu sürecek bir sarılma." (ETİKETLETİR, anne-babaya)
+secenek_B.png — İlk kelime yarışı: "Ben: günde yüz kez 'anne'… İlk kelime: 'Baba.' Bu nasıl adalet?" (MİZAH, babayı etiketletir)
+secenek_C.png — Yeni anneye küçük bir not: "Yeni yılın ilk alkışı senin." (GÖNDERTİR, yılbaşı haftası)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

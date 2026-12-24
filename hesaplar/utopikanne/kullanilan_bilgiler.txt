@@ -534,3 +534,15 @@ SÖZ: 2026-12-23 POST seçenek "Kendime küçük bir not: Bu yıl hiçbir şeyi 
 SÖZ: 2026-12-24 POST seçenek "Bebeğimin dedesine küçük bir not: Bana hep sert görünürdün, 'Kızım, dikkat et' derdin, o kadar. Torununu ilk kucağına aldığında sesin titredi. Meğer o sertlik hep sevgiymiş."
 SÖZ: 2026-12-24 POST seçenek "Annelikte çoklu görev: Bir kolumda bebek, ayağımla çekmeceyi kapatıyorum, çenemle telefonu tutuyorum. Özgeçmişime 'ahtapot' yazacağım."
 SÖZ: 2026-12-24 POST seçenek "İlk yılbaşımız: Geçen yılbaşı karnımdaydın, minik kıpırtılarını bekliyordum. Bu yılbaşı kucağımdasın. Dileğim hiç değişmedi: Sağlıkla, hep yanımda ol."
+2026-12-25 günaydın: deniz atında yumurtaları erkeğin kesesine bırakılır, yavruları baba taşır ve doğurur — National Geographic
+2026-12-25 hamilelik soru-cevap: sabah bulantısı günün her saatinde, çoğunda 16–20. haftalarda azalır; hiçbir şey tutamıyorsan ebe/doktor — NHS
+2026-12-25 bebek soru-cevap: bir şey istemek/yardım için parmağıyla gösterme en geç 15. ay — CDC
+2026-12-25 temizlik soru-cevap: yağ tavası alev alırsa su dökülmez; ocağı kapat, kapağı kaydırarak kapat, büyürse çık 112 — NFPA
+2026-12-25 ek gıda soru-cevap: 6. aydan pastörize tam yağlı peynir; küflü yumuşak/pastörize edilmemiş peynir pişirilmedikçe yok (listeria) — NHS
+2026-12-25 bilgi soru-cevap: Mona Lisa Leonardo da Vinci (İtalya), Louvre Müzesi Paris (Fransa) — Louvre
+2026-12-25 bilgi kartı: Anadolu'nun ahşap hipostil (direkli) 5 camisi, 13.–14. yy, 2023 UNESCO — UNESCO
+2026-12-25 bilgi kartı: kutup sumrusu Kuzey Kutbu–Antarktika göçü, yılda ~70.000 km, bilinen en uzun göç — National Geographic
+2026-12-25 iyi geceler (küçük not, tarihli): 26 Aralık 1898 Marie ve Pierre Curie radyumu duyurdu, Paris (Fransa); Marie Curie Nobel alan ilk kadın — Britannica
+SÖZ: 2026-12-25 POST seçenek "Anneme ve babama küçük bir not: Bir çocuğu büyütmek bu kadar yorucuymuş. Siz bunu hiç şikâyet etmeden yaptınız. Size borcum bir teşekkür değil; ömür boyu sürecek bir sarılma."
+SÖZ: 2026-12-25 POST seçenek "İlk kelime yarışı: Ben: günde yüz kez 'anne'. Babası: bir kez, geçerken 'baba'. İlk kelime: 'Baba.' Bu nasıl adalet?"
+SÖZ: 2026-12-25 POST seçenek "Yeni anneye küçük bir not: Bu yıl adın 'anne' oldu. Ne kadar yorulduğunu takvim bilmez, ama o minik kalp bilir. Yeni yılın ilk alkışı senin."
