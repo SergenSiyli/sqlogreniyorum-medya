@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "musteri tablosunda 6 satır var. Bu komut kaç satır siler?", "baslik": "DELETE FROM musteri WHERE id = NULL;", "secenekler": ["6 satır", "0 satır"], "cevap_notu": "Cevap 21:00'de."}]}

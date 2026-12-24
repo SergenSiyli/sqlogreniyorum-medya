@@ -1,0 +1,9 @@
+Tablo: [(1, 'Ali', 1200), (2, 'Ece', 450), (3, 'Can', 800), (4, 'Deniz', 300), (5, 'Mert', 950), (6, 'Ayşe', 650)] toplam bakiye (4350,)
+Hata: OperationalError near "WHERE": syntax error
+Yanlış sonrası COUNT(*): (0,)
+Önce SELECT: [(4, 'Deniz', 300)]
+Silinen: 1
+Kalan: (5,) [('Ali',), ('Ece',), ('Can',), ('Mert',), ('Ayşe',)]
+ROLLBACK sonrası: (6,)
+id > 4 silince kalan: (4,)
+WHERE id = NULL silinen: 0
