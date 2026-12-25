@@ -1,0 +1,19 @@
+26 ARALIK CUMARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Tromsø'da (Norveç) kasım sonu–ocak ortası "kutup gecesi", Güneş hiç doğmuyor (Visit Norway)
+soru_hamilelik.png + cevap_hamilelik.png — "Su gelmesi" = amniyon kesesinin açılması; su gelirse ebe/doktora hemen haber (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Beğendiği eşyayı sana gösterme en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Bebeğin yeni giysi/çarşafları ilk kullanımdan önce yıkanır (AAP) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Sosis, salam gibi tuzlu işlenmiş etler 1 yaştan önce verilmez (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En büyük çöl Antarktika, en büyük sıcak çöl Sahra (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — İstanbul'un Tarihi Alanları 1985'ten beri UNESCO listesinde (UNESCO)
+bilgi_2.png — Çin Seddi Ay'dan çıplak gözle görünmez, yaygın efsane (NASA)
+iyi_geceler.png — Yarın için küçük not: 27 Aralık 1822 Louis Pasteur doğdu, Dole (Fransa); pastörizasyon adını ondan alır (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cumartesi; Pazartesi post gününe de saklanabilir):
+secenek_A.png — Babama küçük bir not: "Bir şey olmaz kızım… Meğer o cümle senin sihrinmiş baba." (ETİKETLETİR, babaya)
+secenek_B.png — Anne olunca kazandığım yetenek: kapı aralığından uyudu mu kontrolü, "Özel kuvvetler bile bu kadar sessiz değil." (MİZAH)
+secenek_C.png — Cumartesi sabahı, Eskiden/Şimdi: "Sen biraz daha uyu… Meğer aşk buymuş." (ETİKETLETİR, eşe)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

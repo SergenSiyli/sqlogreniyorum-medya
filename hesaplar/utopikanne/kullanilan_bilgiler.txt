@@ -546,3 +546,15 @@ SÖZ: 2026-12-24 POST seçenek "İlk yılbaşımız: Geçen yılbaşı karnımda
 SÖZ: 2026-12-25 POST seçenek "Anneme ve babama küçük bir not: Bir çocuğu büyütmek bu kadar yorucuymuş. Siz bunu hiç şikâyet etmeden yaptınız. Size borcum bir teşekkür değil; ömür boyu sürecek bir sarılma."
 SÖZ: 2026-12-25 POST seçenek "İlk kelime yarışı: Ben: günde yüz kez 'anne'. Babası: bir kez, geçerken 'baba'. İlk kelime: 'Baba.' Bu nasıl adalet?"
 SÖZ: 2026-12-25 POST seçenek "Yeni anneye küçük bir not: Bu yıl adın 'anne' oldu. Ne kadar yorulduğunu takvim bilmez, ama o minik kalp bilir. Yeni yılın ilk alkışı senin."
+2026-12-26 günaydın: Tromsø (Norveç) kasım sonu–ocak ortası kutup gecesi, Güneş doğmaz; yazın gece yarısı güneşi — Visit Norway
+2026-12-26 hamilelik soru-cevap: "su gelmesi" amniyon kesesinin açılması, su gelirse ebe/doktora hemen haber — NHS
+2026-12-26 bebek soru-cevap: beğendiği eşyayı sana gösterme en geç 15. ay — CDC
+2026-12-26 temizlik soru-cevap: bebeğin yeni giysi/çarşaf/battaniyeleri ilk kullanımdan önce yıka — AAP
+2026-12-26 ek gıda soru-cevap: sosis, salam, cips, kraker, hazır yemek gibi tuzlu besinler 1 yaş öncesi yok — NHS
+2026-12-26 bilgi soru-cevap: en büyük çöl Antarktika, en büyük sıcak çöl Sahra — Britannica
+2026-12-26 bilgi kartı: İstanbul'un Tarihi Alanları 1985 UNESCO (Sultanahmet, Süleymaniye, Zeyrek, kara surları) — UNESCO
+2026-12-26 bilgi kartı: Çin Seddi Ay'dan çıplak gözle görünmez — NASA
+2026-12-26 iyi geceler (küçük not, tarihli): 27 Aralık 1822 Louis Pasteur doğdu, Dole (Fransa), pastörizasyon — Britannica
+SÖZ: 2026-12-26 POST seçenek "Babama küçük bir not: Küçükken düşünce 'Bir şey olmaz kızım' derdin, acım hemen geçerdi. Şimdi oğluma aynı cümleyi söylüyorum. Meğer o cümle senin sihrinmiş baba."
+SÖZ: 2026-12-26 POST seçenek "Anne olunca kazandığım yetenek: Bebeğin uyuyup uyumadığını kapı aralığından, nefesimi tutarak, tek gözle anlayabiliyorum. Özel kuvvetler bile bu kadar sessiz değil."
+SÖZ: 2026-12-26 POST seçenek "Cumartesi sabahı: Eskiden öğlene kadar uyur, kahvaltıya çıkardık. Şimdi o bebeği kucağına alıp 'Sen biraz daha uyu' diyor. Meğer aşk buymuş."
