@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-27_0900_story_gunaydin_v5",
+  "hedef": "2026-12-27T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-27_1300_story_anket_v5",
+  "hedef": "2026-12-27T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-27_1800_reel_sql_hatasi_4_between_31_aralik",
+  "hedef": "2026-12-27T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/reel_sql_hatasi_4_between_31_aralik.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/reel_sql_hatasi_4_between_31_aralik_kapak.png",
+  "aciklama": "Aralık cirosu 14.200 TL olmalıydı, rapor 7.350 TL dedi 😅\n✈️ Ay sonu raporu hazırlayan iş arkadaşına gönder, 31 Aralık'tan önce görsün.\nYarın #5: JOIN ciroyu ikiye katladı — takip et, kaçırma.\n📌 Kaydet: tarih filtresi kopya kartı videonun içinde.\n\nWHERE tarih BETWEEN '2026-12-01' AND '2026-12-31'\n→ tarih sütununda saat de var. '2026-12-31' = 31 Aralık 00:00 demek; '2026-12-31 10:40' ondan büyük sayıldı. 31 Aralık'taki 2 fatura (4.200 + 2.650 = 6.850 TL) rapora girmedi.\nDoğrusu: WHERE tarih >= '2026-12-01' AND tarih < '2027-01-01' → 14.200 TL, 5 fatura.\nKural: saatli tarihte BETWEEN yerine < ertesi günün başı.\n\nSoru: SELECT * FROM fatura WHERE tarih = '2026-12-31'; kaç satır döner? A) 2 · B) 0 → yoruma harfi yaz.\n\n#sql #sqlöğreniyorum #veribilimi #veranalizi #yazılım #mülakat #between #veritabanı"
+ },
+ {
+  "id": "2026-12-27_1805_story_duyuru_sql_hatasi_4",
+  "hedef": "2026-12-27T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-27_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-27T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-27_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-27T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6041d6ae1a7ec30bc0e51c68fcbc5707a5090f02/gun/2026-12-27/story_2300_iyigeceler_v5.png"
+ }
+]
