@@ -558,3 +558,15 @@ SÖZ: 2026-12-25 POST seçenek "Yeni anneye küçük bir not: Bu yıl adın 'ann
 SÖZ: 2026-12-26 POST seçenek "Babama küçük bir not: Küçükken düşünce 'Bir şey olmaz kızım' derdin, acım hemen geçerdi. Şimdi oğluma aynı cümleyi söylüyorum. Meğer o cümle senin sihrinmiş baba."
 SÖZ: 2026-12-26 POST seçenek "Anne olunca kazandığım yetenek: Bebeğin uyuyup uyumadığını kapı aralığından, nefesimi tutarak, tek gözle anlayabiliyorum. Özel kuvvetler bile bu kadar sessiz değil."
 SÖZ: 2026-12-26 POST seçenek "Cumartesi sabahı: Eskiden öğlene kadar uyur, kahvaltıya çıkardık. Şimdi o bebeği kucağına alıp 'Sen biraz daha uyu' diyor. Meğer aşk buymuş."
+2026-12-27 günaydın: Eyfel Kulesi 1889 Dünya Fuarı için 20 yıllık izinle yapıldı, radyo antenleri sayesinde sökülmedi — Britannica
+2026-12-27 hamilelik soru-cevap: lohusa kanaması birkaç hafta sürebilir, azalır; çok yoğun/büyük pıhtı/kötü koku → ebe/doktor — NHS
+2026-12-27 bebek soru-cevap: sarılarak, sokularak, öpücük vererek sevgi gösterme en geç 15. ay — CDC
+2026-12-27 temizlik soru-cevap: soyulacak meyve-sebze de soymadan önce akan suda yıkanır (bıçakla mikrop geçer) — FDA
+2026-12-27 ek gıda soru-cevap: sebzeyi buharda/az suda, fazla pişirmeden hazırlamak vitamin kaybını azaltır; tuz yok — NHS
+2026-12-27 bilgi soru-cevap: dünyanın en kalabalık ülkesi Hindistan, 2023'te Çin'i geçti — UNFPA
+2026-12-27 bilgi kartı: okyanus tabanı Ay ve Mars yüzeyinden daha az ayrıntılı haritalanmış — NOAA
+2026-12-27 bilgi kartı: Jüpiter'in Büyük Kırmızı Lekesi Dünya'dan büyük fırtına, en az 150 yıldır gözleniyor — NASA
+2026-12-27 iyi geceler (küçük not, tarihli): 28 Aralık 1895 Lumière kardeşler Paris'te (Fransa) ilk biletli halka film gösterimi — Britannica
+SÖZ: 2026-12-27 POST seçenek "Gelecekteki gelinime küçük bir not: Oğlum uykusu gelince gözlerini ovuyor, acıkınca önce bana bakıyor, sarılmadan da asla uyumuyor. Sarılmayı ben öğrettim; sen de eksik etme."
+SÖZ: 2026-12-27 POST seçenek "6 aylık bebekli evde envanter: Kumanda, şarj kablosu, kitabın köşesi: tadına bakıldı. Bu evde ağza girmeyen tek şey: benim yemeğim."
+SÖZ: 2026-12-27 POST seçenek "Yılın son pazarı: Bu yıl çok uykusuz kaldım, çok kahve soğuttum, çok ninni uydurdum. Ama ilk gülüşünü gördüm. Yıl dediğin buymuş."

@@ -1,0 +1,19 @@
+27 ARALIK PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Eyfel Kulesi (Paris, Fransa) 20 yıllık izinle yapıldı, radyo antenleri sayesinde sökülmedi (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Lohusa kanaması birkaç hafta sürebilir; çok yoğun/pıhtı/kötü koku → ebe/doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Sarılarak, öpücük vererek sevgi gösterme en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Soyulacak meyve-sebze de soymadan önce yıkanır (FDA) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Sebzeyi buharda/az suda pişirmek vitamin kaybını azaltır; tuz yok (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Dünyanın en kalabalık ülkesi Hindistan, 2023'te Çin'i geçti (UNFPA) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Okyanus tabanı Ay'ın yüzeyinden daha az ayrıntılı haritalanmış (NOAA)
+bilgi_2.png — Jüpiter'in Büyük Kırmızı Lekesi Dünya'dan büyük bir fırtına, en az 150 yıldır gözleniyor (NASA)
+iyi_geceler.png — Yarın için küçük not: 28 Aralık 1895 Lumière kardeşler Paris'te (Fransa) ilk biletli film gösterimi (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazar; Pazartesi post gününe de saklanabilir):
+secenek_A.png — Gelecekteki gelinime küçük bir not: "Sarılmayı ben öğrettim; sen de eksik etme." (ETİKETLETİR, erkek annelerine; tatlı mizah)
+secenek_B.png — 6 aylık bebekli evde envanter: kumanda, şarj kablosu, kitap "tadına bakıldı" (MİZAH)
+secenek_C.png — Yılın son pazarı: "Ama ilk gülüşünü gördüm. Yıl dediğin buymuş." (DUYGUSAL, gönderilir; yalnızca 27 Aralık'a uygun)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
