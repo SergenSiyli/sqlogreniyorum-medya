@@ -1,0 +1,10 @@
+siparis: [(1, 'Ece', 2400), (2, 'Can', 3100), (3, 'Mert', 2400), (4, 'Deniz', 1850)]
+odeme: [(1, 1, 1, 2400), (2, 2, 1, 1550), (3, 2, 2, 1550), (4, 3, 1, 800), (5, 3, 2, 800), (6, 3, 3, 800)]
+YANLIŞ SUM: (15800,)
+JOIN satırları: [('Ece', 1, 2400), ('Can', 1, 3100), ('Can', 2, 3100), ('Mert', 1, 2400), ('Mert', 2, 2400), ('Mert', 3, 2400)]
+DOĞRU SUM: (7900,) sipariş sayısı: (3,)
+Tüm siparişler SUM (ödenmemiş dahil): (9750,)
+JOIN COUNT(*): (6,)
+Mert JOIN satır sayısı (anket, 3 taksit): (3,)
+Reels sorusu SELECT COUNT(*) FROM siparis s JOIN odeme o ON o.siparis_id = s.id WHERE s.musteri = 'Can'; (2,)
+Anket Mert SUM(s.tutar) JOIN: (7200,)

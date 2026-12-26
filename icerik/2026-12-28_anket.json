@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Mert'in 2.400 TL'lik siparişi 3 taksit. JOIN sonrası SUM(s.tutar) Mert için kaç TL?", "baslik": "JOIN odeme o ON o.siparis_id = s.id", "secenekler": ["2.400 TL", "7.200 TL"], "cevap_notu": "Cevap 21:00'de."}]}
