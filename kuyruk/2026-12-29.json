@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-29_0900_story_gunaydin_v5",
+  "hedef": "2026-12-29T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-29_1300_story_anket_v5",
+  "hedef": "2026-12-29T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-29_1800_reel_30_sql_hatasi_6_yilbasi_indirimi",
+  "hedef": "2026-12-29T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/reel_30_sql_hatasi_6_yilbasi_indirimi.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/reel_30_sql_hatasi_6_yilbasi_indirimi_kapak.png",
+  "aciklama": "Yılbaşı indirimi 490 TL olmalıydı, kasadan 14.990 TL gitti 😅\n👇 Bu indirimi giren iş arkadaşını yorumda etiketle, kasayı boşaltmasın.\nYarın 7/30: Müşteri sayısı 3'e katlandı — takip et, kaçırma.\n📌 Kaydet: NOT IN kopya kartı videonun içinde.\n30 SQL Hatası · 6/30. Her bölüm tek başına izlenir; 1/30'dan başlamak için profile bak.\n\nUPDATE urun SET fiyat = fiyat * 80 / 100 WHERE kategori <> 'Elektronik' OR kategori <> 'Beyaz eşya'\n→ Telefon Elektronik ama Beyaz eşya değil; Buzdolabı Beyaz eşya ama Elektronik değil. OR'da biri doğruysa yeter: 7 ürünün 7'si indirime girdi (+14.500 TL fazladan).\nDoğrusu: WHERE kategori NOT IN ('Elektronik', 'Beyaz eşya') → 4 ürün, 490 TL indirim.\nKural: hariç tutarken OR değil, NOT IN (ya da AND). UPDATE'ten önce aynı WHERE ile SELECT çalıştır.\n\nSoru: WHERE kategori <> 'Elektronik' AND kategori <> 'Oyuncak' kaç ürün döndürür? A) 7 · B) 3 → yoruma harfi yaz.\n\n#sql #sqlöğreniyorum #30sqlhatası #veribilimi #veranalizi #yazılım #mülakat #update #veritabanı"
+ },
+ {
+  "id": "2026-12-29_1805_story_duyuru_30_sql_hatasi_6",
+  "hedef": "2026-12-29T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-29_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-29T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-29_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-29T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_2300_iyigeceler_v5.png"
+ }
+]
