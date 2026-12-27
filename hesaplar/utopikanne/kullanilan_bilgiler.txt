@@ -570,3 +570,15 @@ SÖZ: 2026-12-26 POST seçenek "Cumartesi sabahı: Eskiden öğlene kadar uyur, 
 SÖZ: 2026-12-27 POST seçenek "Gelecekteki gelinime küçük bir not: Oğlum uykusu gelince gözlerini ovuyor, acıkınca önce bana bakıyor, sarılmadan da asla uyumuyor. Sarılmayı ben öğrettim; sen de eksik etme."
 SÖZ: 2026-12-27 POST seçenek "6 aylık bebekli evde envanter: Kumanda, şarj kablosu, kitabın köşesi: tadına bakıldı. Bu evde ağza girmeyen tek şey: benim yemeğim."
 SÖZ: 2026-12-27 POST seçenek "Yılın son pazarı: Bu yıl çok uykusuz kaldım, çok kahve soğuttum, çok ninni uydurdum. Ama ilk gülüşünü gördüm. Yıl dediğin buymuş."
+2026-12-28 günaydın: "Methuselah" kılçıklı çamı (Kaliforniya, ABD) 4.800 yaşını geçti, yeri gizli — ABD Orman Servisi
+2026-12-28 hamilelik soru-cevap: folik asit gebelik planlarken başlanır, ilk 12 hafta, nöral tüp; doz için doktor — NHS
+2026-12-28 bebek soru-cevap: adıyla seslenince dönüp bakma en geç 9. ay — CDC
+2026-12-28 temizlik soru-cevap: ıslak mendil klozete değil çöpe, tesisatı/kanalizasyonu tıkar — İSKİ
+2026-12-28 ek gıda soru-cevap: bebeğe tavuk/et iyice pişmiş (pembe yok), ezilmiş/kıyılmış/didiklenmiş, tuzsuz — NHS
+2026-12-28 bilgi soru-cevap: Türkiye 8 ülkeyle kara sınırı paylaşır — Britannica
+2026-12-28 bilgi kartı: Salda Gölü (Burdur) NASA Jezero kraterini (Mars) anlamak için inceledi — NASA
+2026-12-28 bilgi kartı: dünyanın en küçük kuşu arı sinekkuşu (Küba) 5–6 cm — Britannica
+2026-12-28 iyi geceler (küçük not, tarihli): 29 Aralık 1800 Charles Goodyear doğdu, New Haven (ABD), 1839 vulkanize kauçuk — Britannica
+SÖZ: 2026-12-28 POST seçenek "Eşime küçük bir not: Bebek kucağımda uyuyakalınca tabağımı alıp bana lokma lokma yedirdin. Romantik bir akşam yemeği değildi belki; ama bu yılın en güzel yemeği oydu."
+SÖZ: 2026-12-28 POST seçenek "Diş çıkarıyoruz: Bebek: huysuz, salyalı, gece uyanık. Ben: huysuz, uykusuz, gece uyanık. Tek fark: onun dişi çıkıyor, benim aklım."
+SÖZ: 2026-12-28 POST seçenek "Yeni yılda oğluma dileklerim: Bol bol kahkaha, sağlıkla atılan ilk adımlar, sonra düşmeler, sonra yeniden kalkmalar. Ve her düştüğünde, uzanan ilk el benim elim olsun."

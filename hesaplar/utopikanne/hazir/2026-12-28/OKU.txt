@@ -1,0 +1,19 @@
+28 ARALIK PAZARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Kaliforniya'daki (ABD) "Methuselah" çamı 4.800 yaşını geçti, yeri gizli (ABD Orman Servisi)
+soru_hamilelik.png + cevap_hamilelik.png — Folik asit gebelik planlarken başlanır, ilk 12 hafta; doz için doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Adıyla seslenince dönüp bakma en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Islak mendil klozete değil çöpe; tesisatı tıkar (İSKİ) → Öne çıkan: Aren
+soru_ekgida.png + cevap_ekgida.png — Bebeğe tavuk: iyice pişmiş, ince didiklenmiş/ezilmiş, tuzsuz (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Türkiye 8 ülkeyle kara sınırı paylaşır (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Salda Gölü (Burdur, Türkiye) NASA'nın Mars'taki Jezero kraterine benzettiği göl (NASA)
+bilgi_2.png — Dünyanın en küçük kuşu arı sinekkuşu (Küba), 5–6 cm (Britannica)
+iyi_geceler.png — Yarın için küçük not: 29 Aralık 1800 Charles Goodyear doğdu, dayanıklı lastik (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazartesi = post günü):
+secenek_A.png — Eşime küçük bir not: "Lokma lokma yedirdin… bu yılın en güzel yemeği oydu." (ETİKETLETİR, eşe)
+secenek_B.png — Diş çıkarıyoruz: "Tek fark: onun dişi çıkıyor, benim aklım." (MİZAH)
+secenek_C.png — Yeni yılda oğluma dileklerim: "uzanan ilk el benim elim olsun" (DUYGUSAL, göndertir; yılbaşı haftası)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
