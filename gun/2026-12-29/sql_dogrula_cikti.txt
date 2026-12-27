@@ -1,0 +1,11 @@
+urun: [(1, 'Lego', 'Oyuncak', 1500), (2, 'Roman', 'Kitap', 250), (3, 'Defter', 'Kırtasiye', 100), (4, 'Puzzle', 'Oyuncak', 600), (5, 'Telefon', 'Elektronik', 30000), (6, 'Kulaklık', 'Elektronik', 2500), (7, 'Buzdolabı', 'Beyaz eşya', 40000)]
+YANLIŞ güncellenen satır: 7 verilen indirim TL: 14990
+YANLIŞ sonrası: [('Lego', 1200), ('Roman', 200), ('Defter', 80), ('Puzzle', 480), ('Telefon', 24000), ('Kulaklık', 2000), ('Buzdolabı', 32000)]
+Satır satır OR: [('Lego', 1, 1, 1), ('Roman', 1, 1, 1), ('Defter', 1, 1, 1), ('Puzzle', 1, 1, 1), ('Telefon', 0, 1, 1), ('Kulaklık', 0, 1, 1), ('Buzdolabı', 1, 0, 1)]
+DOĞRU güncellenen satır: 4 verilen indirim TL: 490
+DOĞRU sonrası: [('Lego', 1200), ('Roman', 200), ('Defter', 80), ('Puzzle', 480), ('Telefon', 30000), ('Kulaklık', 2500), ('Buzdolabı', 40000)]
+AND ile satır: (4,)
+Reels sorusu: WHERE kategori <> 'Elektronik' AND kategori <> 'Oyuncak' kaç ürün? (3,)
+Anket: SELECT 'Kitap' <> 'Elektronik' OR 'Kitap' <> 'Kitap' (1,)
+Anket2: SELECT 'Telefon' <> 'Telefon' OR 'Telefon' <> 'Laptop' (1,)
+Günaydın mini: 'Kitap' NOT IN ('Elektronik','Kitap') (0,)
