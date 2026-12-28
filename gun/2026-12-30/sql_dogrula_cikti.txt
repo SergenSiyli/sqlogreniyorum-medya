@@ -1,0 +1,7 @@
+siparis: [(1, 'Ayşe', 400), (2, 'Mehmet', 250), (3, 'Ayşe', 900), (4, 'Can', 300), (5, 'Ece', 650), (6, 'Ayşe', 150), (7, 'Mehmet', 500), (8, 'Deniz', 1200), (9, 'Can', 200), (10, 'Ayşe', 350), (11, 'Mehmet', 450), (12, 'Ece', 100), (13, 'Ayşe', 800), (14, 'Can', 700), (15, 'Mehmet', 300)]
+YANLIŞ SELECT COUNT(musteri) FROM siparis; (15,)
+Kim kaç kez: [('Ayşe', 5), ('Mehmet', 4), ('Can', 3), ('Ece', 2), ('Deniz', 1)]
+DOĞRU SELECT COUNT(DISTINCT musteri) FROM siparis; (5,)
+Reels sorusu: COUNT(DISTINCT musteri) WHERE musteri <> 'Ayşe' (4,) | COUNT(musteri) aynı WHERE: (10,)
+Anket: COUNT(DISTINCT musteri) WHERE musteri='Ayşe' (1,) | COUNT(musteri): (5,)
+8/30 ön: COUNT(*) HAVING = 0: [] | COUNT(s.id)=0: [('Bora',), ('Cem',)]

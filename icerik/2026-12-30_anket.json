@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Ayşe 5 sipariş verdi. WHERE musteri = 'Ayşe' ile ne döner?", "baslik": "COUNT(DISTINCT musteri)", "secenekler": ["1", "5"], "cevap_notu": "Cevap 21:00'de."}]}

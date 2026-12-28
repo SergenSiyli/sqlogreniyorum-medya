@@ -129,3 +129,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-28 23:00 iyi geceler: Instagram ilk adı Burbn (Kevin Systrom konum uygulaması), 2010'da fotoğrafa odaklanıp Instagram (instant camera + telegram) — kaynak: Instagram, Wikipedia
 2026-12-29 09:00 günaydın: Lotus 1-2-3 1983, ad 3 işinden (tablo, grafik, veritabanı), IBM PC'yi ofislere soktu; mini soru iki kategoriyi hariç tutmak → NOT IN (A) — kaynak: Wikipedia
 2026-12-29 23:00 iyi geceler: WhatsApp 2009 Jan Koum, önce durum uygulaması, ad 'What's up' — kaynak: WhatsApp, Wikipedia
+2026-12-30 09:00 günaydın: Kaggle 2010 Anthony Goldbloom & Ben Hamner, veri yarışması sitesi, Google 2017 satın aldı; mini soru farklı müşteri sayısı → COUNT(DISTINCT musteri) (B) — kaynak: Kaggle, Wikipedia
+2026-12-30 23:00 iyi geceler: Shazam 2002 İngiltere, 2580'i arayıp telefonu müziğe tutma, şarkı adı SMS ile — kaynak: Shazam, Wikipedia
