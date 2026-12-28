@@ -1,0 +1,19 @@
+29 ARALIK SALI — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: kurşun kalemde kurşun yok, ucu kil + grafit (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — İlk (tarihleme) ultrasonu genellikle 10–14. hafta; takvimi doktor belirler (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Elini uzatıp "Oyuncağı ver" deyince verme en geç 15. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Derin çizikli kesme tahtası yenisiyle değiştirilir (USDA FSIS) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Tuz yerine taze otlar / hafif baharatlar; bulyon, soya sosu yok (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — En büyük tek çiçek Rafflesia (Sumatra ve Borneo) (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Venedik (İtalya) 118 küçük adanın üzerine kurulu (UNESCO)
+bilgi_2.png — Dünyanın en büyük adası Grönland, ~%80'i buz (Britannica)
+iyi_geceler.png — Yarın için küçük not: 30 Aralık 1865 Rudyard Kipling doğdu, Orman Çocuğu, Nobel 1907 (Britannica)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Salı = senin Reels günün; bunlar sonraki post günü için saklanabilir):
+secenek_A.png — Anne arkadaşıma küçük bir not: "Kahvelerimiz soğusa da biz hiç soğumayalım." (ETİKETLETİR)
+secenek_B.png — 6 ayda yeni bir dil öğrendim: "Ingaa = acıktım… Tek çözemediğim: Gece 3'te neden uyanığız?" (MİZAH)
+secenek_C.png — Bu yılı tek kelimeyle anlat deseler: "'Sen' derim oğlum." (DUYGUSAL, yıl sonu, kısa)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

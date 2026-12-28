@@ -582,3 +582,15 @@ SÖZ: 2026-12-27 POST seçenek "Yılın son pazarı: Bu yıl çok uykusuz kaldı
 SÖZ: 2026-12-28 POST seçenek "Eşime küçük bir not: Bebek kucağımda uyuyakalınca tabağımı alıp bana lokma lokma yedirdin. Romantik bir akşam yemeği değildi belki; ama bu yılın en güzel yemeği oydu."
 SÖZ: 2026-12-28 POST seçenek "Diş çıkarıyoruz: Bebek: huysuz, salyalı, gece uyanık. Ben: huysuz, uykusuz, gece uyanık. Tek fark: onun dişi çıkıyor, benim aklım."
 SÖZ: 2026-12-28 POST seçenek "Yeni yılda oğluma dileklerim: Bol bol kahkaha, sağlıkla atılan ilk adımlar, sonra düşmeler, sonra yeniden kalkmalar. Ve her düştüğünde, uzanan ilk el benim elim olsun."
+2026-12-29 günaydın: kurşun kalemde kurşun yok, ucu kil + grafit, grafit eskiden kurşun sanıldı — Britannica
+2026-12-29 hamilelik soru-cevap: ilk (tarihleme) ultrasonu genellikle 10–14. hafta, doğum tarihi netleşir; takvimi doktor belirler — NHS
+2026-12-29 bebek soru-cevap: elini uzatıp "Oyuncağı ver" deyince verme (jest + söz) en geç 15. ay — CDC
+2026-12-29 temizlik soru-cevap: derin çizikli/oyuklu kesme tahtası yenisiyle değiştirilir — USDA FSIS
+2026-12-29 ek gıda soru-cevap: tuz yerine taze otlar/hafif baharatlar; bulyon, soya sosu çok tuzlu, 1 yaş öncesi tuz yok — NHS
+2026-12-29 bilgi soru-cevap: en büyük tek çiçek Rafflesia arnoldii (Sumatra, Borneo), ~1 m çap, çürük et kokusu — Britannica
+2026-12-29 bilgi kartı: Venedik (İtalya) 118 küçük ada üzerinde, UNESCO Dünya Mirası — UNESCO
+2026-12-29 bilgi kartı: en büyük ada Grönland (Danimarka Krallığı'na bağlı özerk), ~%80 buz; Avustralya kıta — Britannica
+2026-12-29 iyi geceler (küçük not, tarihli): 30 Aralık 1865 Rudyard Kipling doğdu, Bombay (Mumbai, Hindistan), Orman Çocuğu, Nobel 1907 — Britannica
+SÖZ: 2026-12-29 POST seçenek "Anne arkadaşıma küçük bir not: Bu yıl buluşmalarımızın yarısı iptal oldu, yarısı bebek ağlayınca yarım kaldı. Yine de en çok seninle güldüm. Kahvelerimiz soğusa da biz hiç soğumayalım."
+SÖZ: 2026-12-29 POST seçenek "6 ayda yeni bir dil öğrendim: 'Ingaa' = acıktım. 'Hı-hı-hı' = uykum geldi. 'Aaaa!' = o kumandayı hemen ver. Tek çözemediğim: 'Gece 3'te neden uyanığız?'"
+SÖZ: 2026-12-29 POST seçenek "Bu yılı tek kelimeyle anlat deseler: 'Zor' demem, 'yorucu' da demem. 'Sen' derim oğlum."
