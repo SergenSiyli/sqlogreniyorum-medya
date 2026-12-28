@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-27T21:50:23+03:00",
+ "zaman": "2026-12-28T07:34:15+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
@@ -20,12 +20,12 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_0900_gunaydin_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/reel_30_sql_hatasi_6_yilbasi_indirimi.mp4": "video/mp4",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_2100_cevap_kart_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/story_2300_iyigeceler_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@80489e2ccc91499d902b4319510b436f7952f490/gun/2026-12-29/reel_30_sql_hatasi_6_yilbasi_indirimi_kapak.png": "image/png"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/story_0900_gunaydin_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/story_1300_anket_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/reel_sql_hatasi_5_join_ciro_ikiye_katladi.mp4": "video/mp4",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/reel_sql_hatasi_5_join_ciro_ikiye_katladi_kapak.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/story_1805_duyuru_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/story_2100_cevap_kart_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@6ffabdb01d2ee1943d2ecbd4e86dc079b251cc3b/gun/2026-12-28/story_2300_iyigeceler_v5.png": "image/png"
  }
 }
