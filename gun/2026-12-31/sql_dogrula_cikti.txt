@@ -1,0 +1,8 @@
+YANLIŞ: []
+DOĞRU: [('Burak',), ('Selin',), ('Zeynep',)]
+Kişi başı COUNT(*) / COUNT(s.id): [('Ayşe', 3, 3), ('Mehmet', 2, 2), ('Can', 1, 1), ('Ece', 1, 1), ('Zeynep', 1, 0), ('Burak', 1, 0), ('Selin', 1, 0)]
+LEFT JOIN Zeynep satırı: [('Zeynep', None, None)]
+Reels sorusu COUNT(*) Zeynep: (1,)
+Anket: Cem için COUNT(*):
+   [('Ali', 2, 2), ('Cem', 1, 0)]
+9/30 ön: SUM(tutar) (3450,) | SUM(tutar+kargo) (1500,) | COALESCE (3600,)

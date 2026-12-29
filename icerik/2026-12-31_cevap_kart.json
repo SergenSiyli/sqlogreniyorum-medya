@@ -1,0 +1,1 @@
+{"ad": "story_2100_cevap_kart", "seri": "BUGÜNÜN CEVAPLARI 🎯", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "Reels sorusu: Zeynep için COUNT(*) ne döner?", "baslik": "Cevap: *A* (1)", "alt": "LEFT JOIN, sipariş vermeyen Zeynep'e de 1 boş satır açar; COUNT(*) onu sayar. COUNT(s.id) 0 der. Anket: 1. Günaydın sorusu: B) COUNT(s.id)."}]}
