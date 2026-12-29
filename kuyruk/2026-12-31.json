@@ -1,0 +1,46 @@
+[
+ {
+  "id": "2026-12-31_0900_story_gunaydin_v5",
+  "hedef": "2026-12-31T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2026-12-31_1015_story_ozelgun_yilbasi",
+  "hedef": "2026-12-31T10:15",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_1015_ozelgun_yilbasi_v5.png"
+ },
+ {
+  "id": "2026-12-31_1300_story_anket_v5",
+  "hedef": "2026-12-31T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2026-12-31_1800_reel_30_sql_hatasi_8_kupon_listesi_bos",
+  "hedef": "2026-12-31T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/reel_30_sql_hatasi_8_kupon_listesi_bos.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/reel_30_sql_hatasi_8_kupon_listesi_bos_kapak.png",
+  "aciklama": "Sipariş vermeyenlere yılbaşı kuponu atacaktım, liste 0 kişi çıktı 😅\n👇 Kupon listesini hazırlayan iş arkadaşını yorumda etiketle, kimse kuponsuz kalmasın.\nYarın 9/30: Kargoyu ekledim, ciro düştü — takip et, kaçırma.\n📌 Kaydet: LEFT JOIN + COUNT kopya kartı videonun içinde.\n30 SQL Hatası · 8/30. Her bölüm tek başına izlenir; 1/30'dan başlamak için profile bak.\n\nSELECT m.ad FROM musteri m LEFT JOIN siparis s ON s.musteri_id = m.id GROUP BY m.ad HAVING COUNT(*) = 0; → 0 satır\n→ LEFT JOIN sipariş vermeyen Zeynep, Burak ve Selin'e de 1 boş (NULL) satır açar. COUNT(*) o satırı da sayar, kimse 0 olmaz.\nDoğrusu: HAVING COUNT(s.id) = 0 → Burak, Selin, Zeynep\nKural: LEFT JOIN'den sonra COUNT(*) değil, sağ tablonun id sütununu say.\n\nSoru: Zeynep için SELECT COUNT(*) FROM musteri m LEFT JOIN siparis s ON s.musteri_id = m.id WHERE m.ad = 'Zeynep' ne döndürür? A) 1 · B) 0 → yoruma harfi yaz.\n\n#sql #sqlöğreniyorum #30sqlhatası #veribilimi #veranalizi #yazılım #mülakat #leftjoin #veritabanı"
+ },
+ {
+  "id": "2026-12-31_1805_story_duyuru_30_sql_hatasi_8",
+  "hedef": "2026-12-31T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2026-12-31_2100_story_cevap_kart_v5",
+  "hedef": "2026-12-31T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2026-12-31_2300_story_iyigeceler_v5",
+  "hedef": "2026-12-31T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_2300_iyigeceler_v5.png"
+ }
+]
