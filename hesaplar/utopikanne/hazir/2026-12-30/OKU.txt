@@ -1,0 +1,19 @@
+30 ARALIK ÇARŞAMBA — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: kaplanın çizgileri derisinde de var, desen her kaplanda farklı (San Diego Hayvanat Bahçesi, ABD)
+soru_hamilelik.png + cevap_hamilelik.png — Birçok havayolu 37. haftadan sonra (ikizde ~32) almayabilir; 28'den sonra doktor yazısı istenebilir (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Oyuncağı bir elinden öbür eline geçirme en geç 9. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Dökülen sıvı ovulmaz, temiz bezle bastırarak emdirilir (American Cleaning Institute) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Kaşıkla ezme + parmak yiyecek birlikte olabilir; dik oturt, yanından ayrılma (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Yeni yıla ilk girenlerden: Kiritimati Adası (Kiribati), UTC+14 (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Çatalhöyük (Konya): ~9.000 yıl önce, sokak yok, evlere damdan girilirdi; UNESCO 2012
+bilgi_2.png — Göller yüzeyden donar: su ~4 °C'de en yoğun, buz üstte kalır (USGS)
+iyi_geceler.png — Yarın için küçük not: 31 Aralık 1879 Edison ampullü aydınlatmayı Menlo Park'ta (New Jersey, ABD) halka gösterdi
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Çarşamba = post günü):
+secenek_A.png — Bu yıl yanımda olan herkese küçük bir not: "Siz farkında olmadan bir anneyi ayakta tuttunuz." (ETİKETLETİR)
+secenek_B.png — Yeni yıl kararlarım: "Anne olduktan sonra: Çayımı soğumadan içmek. Dürüst olalım, o bile iddialı." (MİZAH)
+secenek_C.png — Hoş geldin 2027: "Kucağımda uyuyan bu minik kalbi sağlıkla büyüt, yeter." (DUYGUSAL — Cuma 1 Ocak için saklanabilir)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

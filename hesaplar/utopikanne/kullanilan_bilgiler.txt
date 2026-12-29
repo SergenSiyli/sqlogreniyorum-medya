@@ -594,3 +594,15 @@ SÖZ: 2026-12-28 POST seçenek "Yeni yılda oğluma dileklerim: Bol bol kahkaha,
 SÖZ: 2026-12-29 POST seçenek "Anne arkadaşıma küçük bir not: Bu yıl buluşmalarımızın yarısı iptal oldu, yarısı bebek ağlayınca yarım kaldı. Yine de en çok seninle güldüm. Kahvelerimiz soğusa da biz hiç soğumayalım."
 SÖZ: 2026-12-29 POST seçenek "6 ayda yeni bir dil öğrendim: 'Ingaa' = acıktım. 'Hı-hı-hı' = uykum geldi. 'Aaaa!' = o kumandayı hemen ver. Tek çözemediğim: 'Gece 3'te neden uyanığız?'"
 SÖZ: 2026-12-29 POST seçenek "Bu yılı tek kelimeyle anlat deseler: 'Zor' demem, 'yorucu' da demem. 'Sen' derim oğlum."
+2026-12-30 günaydın: kaplanın çizgileri derisinde de var, desen her kaplanda farklı — San Diego Hayvanat Bahçesi
+2026-12-30 hamilelik soru-cevap: birçok havayolu tekil gebelikte 37. haftadan sonra (ikizde ~32) uçağa almayabilir; 28. haftadan sonra doktor yazısı — NHS
+2026-12-30 bebek soru-cevap: oyuncağı bir elinden diğer eline geçirme en geç 9. ay — CDC
+2026-12-30 temizlik soru-cevap: dökülen sıvı ovulmaz, temiz bezle bastırarak emdirilir, sonra etiket talimatı — American Cleaning Institute
+2026-12-30 ek gıda soru-cevap: kaşıkla ezme + parmak yiyecek birlikte sunulabilir; dik oturt, yanından ayrılma — NHS
+2026-12-30 bilgi soru-cevap: yeni yıla ilk girenlerden Kiritimati Adası (Kiribati), UTC+14 — Britannica
+2026-12-30 bilgi kartı: Çatalhöyük (Konya) ~9.000 yıl önce, sokaksız bitişik evler, damdan giriş, 2012 UNESCO — UNESCO
+2026-12-30 bilgi kartı: göller yüzeyden donar, su ~4 °C'de en yoğun, buz üstte — USGS
+2026-12-30 iyi geceler (küçük not, tarihli): 31 Aralık 1879 Edison ampullü aydınlatmayı Menlo Park'ta (New Jersey, ABD) halka gösterdi — Rutgers Üniversitesi Edison Arşivi
+SÖZ: 2026-12-30 POST seçenek "Bu yıl yanımda olan herkese küçük bir not: Bana yemek getiren, bebeği beş dakika tutan, 'Sen nasılsın?' diye soran herkese: Siz farkında olmadan bir anneyi ayakta tuttunuz."
+SÖZ: 2026-12-30 POST seçenek "Yeni yıl kararlarım: Anne olmadan önce: spor, kitap, yeni bir dil. Anne olduktan sonra: Çayımı soğumadan içmek. Dürüst olalım, o bile iddialı."
+SÖZ: 2026-12-30 POST seçenek "Hoş geldin 2027: Senden büyük bir şey istemiyorum. Kucağımda uyuyan bu minik kalbi sağlıkla büyüt, yeter."
