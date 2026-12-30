@@ -1,0 +1,19 @@
+31 ARALIK PERŞEMBE (YILBAŞI GECESİ) — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: Dünya bu yıl Güneş'in çevresinde ~940 milyon km yol aldı, saatte ~107.000 km (NASA)
+soru_hamilelik.png + cevap_hamilelik.png — Karında ritmik tıkırtılar: bebeğin hıçkırığı, çoğu zaman normal; hareket azalırsa ebe/doktor (Cleveland Clinic) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — "Anne/baba" gibi özel sözcükle seslenme en geç 12. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Biberon parçaları/kaşıklar yıkandıktan sonra bezle kurulanmaz, havada kurur (CDC) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Ek gıdaya hazır olma işaretleri: desteklenerek dik oturma vb.; gece uyanma işaret değil (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Yeni yıla en son girenlerden: Amerikan Samoası (ABD) (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Havai fişek renkleri metallerden: stronsiyum kırmızı, baryum yeşil, bakır mavi, sodyum sarı (ACS)
+bilgi_2.png — Türkiye'de miladi takvim 1 Ocak 1926'dan beri; bu gece 102. yılbaşı (TBMM)
+iyi_geceler.png — Yarın için küçük not: 2027'nin ilk günü, ocak başında Kuadrantid meteor yağmuru (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Perşembe = Reels günü; seçenekler Cuma 1 Ocak'a da saklanabilir):
+secenek_A.png — Eşime küçük bir not: "Bu gece geri sayımı belki uykuda kaçıracağız. Olsun. Bu yıl her gece yarısı zaten yan yanaydık." (ETİKETLETİR)
+secenek_B.png — Yılbaşı gecesi kıyafetim: "Pijama, topuz, omzumda kurumuş mama lekesi. Yine de bence çok şık." (MİZAH)
+secenek_C.png — Anneme küçük bir not: "Sen hep bizim için dilemişsin. Ben de artık öyle yapıyorum." (ANNEYE GÖNDERMELİK)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

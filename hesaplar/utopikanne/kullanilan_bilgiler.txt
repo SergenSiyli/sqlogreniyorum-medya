@@ -606,3 +606,15 @@ SÖZ: 2026-12-29 POST seçenek "Bu yılı tek kelimeyle anlat deseler: 'Zor' dem
 SÖZ: 2026-12-30 POST seçenek "Bu yıl yanımda olan herkese küçük bir not: Bana yemek getiren, bebeği beş dakika tutan, 'Sen nasılsın?' diye soran herkese: Siz farkında olmadan bir anneyi ayakta tuttunuz."
 SÖZ: 2026-12-30 POST seçenek "Yeni yıl kararlarım: Anne olmadan önce: spor, kitap, yeni bir dil. Anne olduktan sonra: Çayımı soğumadan içmek. Dürüst olalım, o bile iddialı."
 SÖZ: 2026-12-30 POST seçenek "Hoş geldin 2027: Senden büyük bir şey istemiyorum. Kucağımda uyuyan bu minik kalbi sağlıkla büyüt, yeter."
+2026-12-31 günaydın: Dünya bir yılda Güneş çevresinde ~940 milyon km, saatte ~107.000 km — NASA
+2026-12-31 hamilelik soru-cevap: anne karnında bebek hıçkırığı ritmik tıkırtı, çoğu zaman normal; hareket azalırsa ebe/doktor — Cleveland Clinic
+2026-12-31 bebek soru-cevap: anne/baba ya da özel sözcükle seslenme en geç 12. ay — CDC
+2026-12-31 temizlik soru-cevap: biberon parçaları/kaşıklar yıkandıktan sonra bezle kurulanmaz, havada kurur, kuruyunca kapalı sakla — CDC
+2026-12-31 ek gıda soru-cevap: ek gıdaya hazır olma işaretleri (desteklenerek dik oturma, baş kontrolü, tut-ağzına götür, yutma); gece uyanma/yumruk emme işaret değil — NHS
+2026-12-31 bilgi soru-cevap: yeni yıla en son girenlerden Amerikan Samoası (ABD), UTC−11 — Britannica
+2026-12-31 bilgi kartı: havai fişek renkleri metallerden (stronsiyum kırmızı, baryum yeşil, bakır mavi, sodyum sarı) — ACS
+2026-12-31 bilgi kartı: Türkiye'de miladi takvim 1 Ocak 1926'dan beri (Aralık 1925 kanunu) — TBMM
+2026-12-31 iyi geceler (küçük not, gökyüzü): 1 Ocak 2027, ocak başında Kuadrantid meteor yağmuru zirvesi — NASA
+SÖZ: 2026-12-31 POST seçenek "Eşime küçük bir not: Bu gece geri sayımı belki uykuda kaçıracağız. Olsun. Bu yıl her gece yarısı zaten yan yanaydık."
+SÖZ: 2026-12-31 POST seçenek "Yılbaşı gecesi kıyafetim: Eskiden: parıltılı elbise, topuklu ayakkabı. Bu yıl: pijama, topuz, omzumda kurumuş bir mama lekesi. Yine de bence çok şık."
+SÖZ: 2026-12-31 POST seçenek "Anneme küçük bir not: Her yılbaşı 'Ne dilek tuttun?' diye sorardın. Şimdi anlıyorum: Sen hep bizim için dilemişsin. Ben de artık öyle yapıyorum."
