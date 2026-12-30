@@ -131,3 +131,6 @@ QWERTY Sholes 1870ler (2026-11-08)
 2026-12-29 23:00 iyi geceler: WhatsApp 2009 Jan Koum, önce durum uygulaması, ad 'What's up' — kaynak: WhatsApp, Wikipedia
 2026-12-30 09:00 günaydın: Kaggle 2010 Anthony Goldbloom & Ben Hamner, veri yarışması sitesi, Google 2017 satın aldı; mini soru farklı müşteri sayısı → COUNT(DISTINCT musteri) (B) — kaynak: Kaggle, Wikipedia
 2026-12-30 23:00 iyi geceler: Shazam 2002 İngiltere, 2580'i arayıp telefonu müziğe tutma, şarkı adı SMS ile — kaynak: Shazam, Wikipedia
+2027-01-01 09:00 günaydın: SQL Server ilk sürümü 1989, OS/2 için, Sybase ve Ashton-Tate ortaklığı; mini soru NULL kargoyu 0 sayan → COALESCE(kargo, 0) (A) — kaynak: Microsoft, Wikipedia
+2027-01-01 10:15 özel gün: Yeni yıl, INSERT INTO hedefler VALUES ('SQL'); birlikte öğrenecek arkadaşını etiketle
+2027-01-01 23:00 iyi geceler: Spotify adı Daniel Ek'in ortağı Lorentzon'u yanlış duymasından, 'spot + identify' sonradan — kaynak: Spotify, Wikipedia

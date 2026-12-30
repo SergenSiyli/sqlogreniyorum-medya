@@ -1,0 +1,8 @@
+SUM(tutar): (3450,)
+YANLIŞ SUM(tutar + kargo): (1500,)
+Satır satır tutar + kargo: [(1, 400, 50, 450), (2, 900, None, None), (3, 300, 50, 350), (4, 1200, None, None), (5, 650, 50, 700)]
+DOĞRU SUM(tutar + COALESCE(kargo, 0)): (3600,)
+Reels sorusu SELECT 900 + NULL: (None,)
+Anket COUNT(kargo) / COUNT(*): (3, 5)
+Günaydın: COALESCE(NULL, 0): (0,)
+10/30 ön: WHERE'siz UPDATE etkilenen: 6 | farklı telefon: (1,)
