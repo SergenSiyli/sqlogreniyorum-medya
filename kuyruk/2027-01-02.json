@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2027-01-02_0900_story_gunaydin_v5",
+  "hedef": "2027-01-02T09:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_0900_gunaydin_v5.png"
+ },
+ {
+  "id": "2027-01-02_1300_story_anket_v5",
+  "hedef": "2027-01-02T13:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_1300_anket_v5.png"
+ },
+ {
+  "id": "2027-01-02_1800_reel_30_sql_hatasi_10_telefon_ayni_numara",
+  "hedef": "2027-01-02T18:00",
+  "tur": "REEL",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/reel_30_sql_hatasi_10_telefon_ayni_numara.mp4",
+  "kapak": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/reel_30_sql_hatasi_10_telefon_ayni_numara_kapak.png",
+  "aciklama": "Ayşe'nin telefonunu düzelttim, 6 müşterinin numarası aynı oldu 😅\n📌 Kaydet: yazma komutundan önceki 3 saniyelik kontrol videonun sonunda.\n30 SQL Hatası · 10/30. Yarın 11/30: Kalemi 40 TL'ye ekledim, kasada 12 TL çıktı — takip et.\n\nUPDATE musteri SET telefon = '0532 999 99 99'; → 6 satır değişti\n→ WHERE yoksa tablodaki her satır değişir; 5 müşterinin eski numarası gitti, geri alma tuşu yok.\nDoğrusu: önce SELECT * FROM musteri WHERE id = 1; (1 satır: Ayşe), sonra aynı WHERE ile UPDATE → 1 satır.\nKural: UPDATE / DELETE'ten önce aynı WHERE ile SELECT çalıştır.\n\n#sql #sqlöğreniyorum #30sqlhatası #veribilimi #veranalizi #yazılım #mülakat #update #veritabanı"
+ },
+ {
+  "id": "2027-01-02_1805_story_duyuru_30_sql_hatasi_10",
+  "hedef": "2027-01-02T18:05",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_1805_duyuru_v5.png"
+ },
+ {
+  "id": "2027-01-02_2100_story_cevap_kart_v5",
+  "hedef": "2027-01-02T21:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_2100_cevap_kart_v5.png"
+ },
+ {
+  "id": "2027-01-02_2300_story_iyigeceler_v5",
+  "hedef": "2027-01-02T23:00",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_2300_iyigeceler_v5.png"
+ }
+]
