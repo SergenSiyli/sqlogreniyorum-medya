@@ -38,6 +38,12 @@
   "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@47d00ad32e79dd4f31e76a0a2363146a12a541f8/gun/2026-12-31/story_2100_cevap_kart_v5.png"
  },
  {
+  "id": "2026-12-31_2208_story_yeniyil",
+  "hedef": "2026-12-31T22:08",
+  "tur": "STORY",
+  "medya": "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@5464d4b23c5ecd266f0a7c9dbb77156bcf9effe1/gun/2026-12-31/story_2205_yeniyil_v5.png"
+ },
+ {
   "id": "2026-12-31_2300_story_iyigeceler_v5",
   "hedef": "2026-12-31T23:00",
   "tur": "STORY",
