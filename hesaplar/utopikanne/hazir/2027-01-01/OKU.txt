@@ -1,0 +1,20 @@
+1 OCAK 2027 CUMA (YENİ YIL) — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın + mutlu yıllar: 1582'de takvim değişirken 10 gün atlandı, 4 Ekim'i 15 Ekim izledi (Britannica)
+soru_hamilelik.png + cevap_hamilelik.png — Yerden bir şey alırken dizleri bük, sırtı düz tut; ağrı geçmezse ebe/doktor (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Ev işinde seni taklit etme (süpürür gibi yapma) en geç 18. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Kızartma yağı lavaboya/tuvalete dökülmez, şişede biriktir, atık yağ kutusuna (İSKİ) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Pirinç sütü 5 yaş altına içecek olarak verilmez (arsenik) (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — January adını Roma tanrısı Janus'tan alır (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Ağaçkakanın dili kafatasının çevresine sarılır (Britannica)
+bilgi_2.png — Salyangozun ağzında binlerce minik diş var (Britannica)
+iyi_geceler.png — Yarın için küçük not: 2 Ocak 1959 Luna 1 fırlatıldı, Dünya'nın çekiminden kurtulan ilk araç (NASA)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cuma = post günü; yeni yıl günü):
+secenek_A.png — Mutlu yıllar sevgilim: "Bu yıl bana en güzel hediyeyi erkenden verdin: bebeği alıp 'Sen biraz uyu' dediğin sabahları." (ETİKETLETİR, eşe)
+secenek_B.png — Yeni yılın ilk sabahı: "Biz: 'Bugün tatil…' Bebek: 'Kimse bana tatil olduğunu söylemedi.' Mutlu yıllar, mesai başladı." (MİZAH)
+secenek_C.png — Kendime küçük bir not: "Bu yıl da her şeyi yetiştiremeyeceğim. Olsun. Yetiştirdiğim en güzel şey zaten kucağımda." (ANNEYE GÖNDERMELİK)
+Dünkü (31 Aralık) seçenekler de hâlâ kullanılabilir.
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

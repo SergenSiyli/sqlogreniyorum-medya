@@ -618,3 +618,15 @@ SÖZ: 2026-12-30 POST seçenek "Hoş geldin 2027: Senden büyük bir şey istemi
 SÖZ: 2026-12-31 POST seçenek "Eşime küçük bir not: Bu gece geri sayımı belki uykuda kaçıracağız. Olsun. Bu yıl her gece yarısı zaten yan yanaydık."
 SÖZ: 2026-12-31 POST seçenek "Yılbaşı gecesi kıyafetim: Eskiden: parıltılı elbise, topuklu ayakkabı. Bu yıl: pijama, topuz, omzumda kurumuş bir mama lekesi. Yine de bence çok şık."
 SÖZ: 2026-12-31 POST seçenek "Anneme küçük bir not: Her yılbaşı 'Ne dilek tuttun?' diye sorardın. Şimdi anlıyorum: Sen hep bizim için dilemişsin. Ben de artık öyle yapıyorum."
+2027-01-01 günaydın: 1582 takvim değişiminde 10 gün atlandı, 4 Ekim'i 15 Ekim izledi (İtalya, İspanya) — Britannica
+2027-01-01 hamilelik soru-cevap: yerden alırken dizleri bük, sırt düz, yükü vücuda yakın tut; bağlar gevşer; ağrı geçmezse ebe/doktor — NHS
+2027-01-01 bebek soru-cevap: ev işlerinde taklit (süpürür gibi yapma) en geç 18. ay — CDC
+2027-01-01 temizlik soru-cevap: kızartma yağı lavabo/tuvalete dökülmez, şişede biriktir, atık yağ noktasına — İSKİ
+2027-01-01 ek gıda soru-cevap: pirinç içeceği 5 yaş altına verilmez (arsenik); 1 yaş öncesi anne sütü/mama, 6. aydan bardakla su — NHS
+2027-01-01 bilgi soru-cevap: January adı Roma tanrısı Janus'tan (kapılar/başlangıçlar, iki yüzlü) — Britannica
+2027-01-01 bilgi kartı: ağaçkakanın dili dil kemiğiyle kafatasının çevresine sarılır — Britannica
+2027-01-01 bilgi kartı: salyangozun dil gibi şeridinde binlerce minik diş — Britannica
+2027-01-01 iyi geceler (küçük not, tarihli): 2 Ocak 1959 Luna 1 (SSCB), Ay yakınından geçti, Dünya çekiminden kurtulan ilk araç — NASA
+SÖZ: 2027-01-01 POST seçenek "Mutlu yıllar sevgilim: Bu yıl bana en güzel hediyeyi erkenden verdin: bebeği alıp 'Sen biraz uyu' dediğin sabahları."
+SÖZ: 2027-01-01 POST seçenek "Yeni yılın ilk sabahı: Biz: 'Bugün tatil, öğlene kadar uyuruz.' Bebek: 'Kimse bana tatil olduğunu söylemedi.' Mutlu yıllar, mesai başladı."
+SÖZ: 2027-01-01 POST seçenek "Kendime küçük bir not: Bu yıl da her şeyi yetiştiremeyeceğim. Olsun. Yetiştirdiğim en güzel şey zaten kucağımda."
