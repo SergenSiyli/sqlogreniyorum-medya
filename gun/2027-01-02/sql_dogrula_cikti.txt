@@ -1,0 +1,10 @@
+YANLIŞ UPDATE etkilenen satır: 6
+Sonra: [('Ayşe', '0532 999 99 99'), ('Mehmet', '0532 999 99 99'), ('Can', '0532 999 99 99'), ('Ece', '0532 999 99 99'), ('Zeynep', '0532 999 99 99'), ('Burak', '0532 999 99 99')]
+Farklı telefon: 1
+Kaybolan eski numara (Ayşe hariç): 5
+ÖNCE SELECT * ... WHERE id = 1: [(1, 'Ayşe', '0532 111 11 11', 'Ankara')]
+DOĞRU UPDATE etkilenen satır: 1 | farklı telefon: 6
+Anket UPDATE ... WHERE id > 4 etkilenen: 2
+Günaydın: WHERE'siz UPDATE / toplam: 6 6
+11/30 ön: sütunsuz INSERT → [('Kalem', 40, 12)]
+11/30 ön: sütun listeli → [('Kalem', 12, 40)]
