@@ -1,0 +1,19 @@
+2 OCAK 2027 CUMARTESİ — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: bilinen en eski fotoğraf, Niépce 1826–1827, pencereden avlu (Harry Ransom Center, Teksas Üniv., ABD)
+soru_hamilelik.png + cevap_hamilelik.png — Salam gibi kurutulmuş pişmemiş etler iyice pişirilerek (toksoplazma) (NHS) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Kalemle karalama en geç 18. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Mermer tezgâhta sirke/limon kullanılmaz, aşındırır (Natural Stone Institute) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — Gluten içeren besinler (buğday, arpa, çavdar) 6. aydan, teker teker ve az (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Kare bayrak: İsviçre (ve Vatikan) (Britannica) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Karpuzun ~%92'si su (USDA)
+bilgi_2.png — Bukalemun rengini iletişim ve vücut ısısı için de değiştirir (Smithsonian)
+iyi_geceler.png — Yarın için küçük not: 3 Ocak Dünya Güneş'e yılın en yakın noktasında (~147 milyon km); mevsimi eksen eğikliği belirler (NASA, EarthSky)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Cumartesi = Reels günü; bunlar saklanır, Pazartesi ya da sonraki post gününde kullanılabilir):
+secenek_A.png — Hamile arkadaşıma küçük bir not: "Doğumdan sonra gece 3'te uyanık kalırsan… Bana yaz. Nasılsa ben de uyanığım." (ETİKETLETİR)
+secenek_B.png — Bebeğimin en sevdiği oyuncaklar: pahalı oyuncak 2 dk, kutusu 45 dk, kumanda sonsuza kadar (MİZAH)
+secenek_C.png — Oğluma küçük bir not: "Bir gün 'Anne, bırak ben yaparım' diyeceksin… Acelemiz yok." (DUYGUSAL, anneye gönder)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt

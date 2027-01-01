@@ -630,3 +630,15 @@ SÖZ: 2026-12-31 POST seçenek "Anneme küçük bir not: Her yılbaşı 'Ne dile
 SÖZ: 2027-01-01 POST seçenek "Mutlu yıllar sevgilim: Bu yıl bana en güzel hediyeyi erkenden verdin: bebeği alıp 'Sen biraz uyu' dediğin sabahları."
 SÖZ: 2027-01-01 POST seçenek "Yeni yılın ilk sabahı: Biz: 'Bugün tatil, öğlene kadar uyuruz.' Bebek: 'Kimse bana tatil olduğunu söylemedi.' Mutlu yıllar, mesai başladı."
 SÖZ: 2027-01-01 POST seçenek "Kendime küçük bir not: Bu yıl da her şeyi yetiştiremeyeceğim. Olsun. Yetiştirdiğim en güzel şey zaten kucağımda."
+2027-01-02 günaydın: bilinen en eski fotoğraf, Niépce 1826–1827, pencereden avlu, saatler süren pozlama — Harry Ransom Center (Teksas Üniv.)
+2027-01-02 hamilelik soru-cevap: salam gibi kurutulmuş pişmemiş etler iyice pişirilerek, toksoplazma — NHS
+2027-01-02 bebek soru-cevap: kalemle karalama en geç 18. ay — CDC
+2027-01-02 temizlik soru-cevap: mermer tezgâhta sirke/limon yok (asit aşındırır), ılık su + az deterjan + yumuşak bez — Natural Stone Institute
+2027-01-02 ek gıda soru-cevap: gluten içeren besinler (buğday, arpa, çavdar) 6. aydan, teker teker, az — NHS
+2027-01-02 bilgi soru-cevap: kare bayraklı iki devlet İsviçre ve Vatikan — Britannica
+2027-01-02 bilgi kartı: karpuzun ~%92'si su — USDA
+2027-01-02 bilgi kartı: bukalemun renk değiştirmeyi iletişim ve ısı ayarı için de kullanır — Smithsonian Ulusal Hayvanat Bahçesi
+2027-01-02 iyi geceler (küçük not, gökyüzü): 3 Ocak 2027 günberi, Dünya–Güneş ~147 milyon km, mevsimleri eksen eğikliği belirler — NASA, EarthSky
+SÖZ: 2027-01-02 POST seçenek "Hamile arkadaşıma küçük bir not: Doğumdan sonra gece 3'te uyanık kalırsan, bil ki yalnız değilsin. Bana yaz. Nasılsa ben de uyanığım."
+SÖZ: 2027-01-02 POST seçenek "Bebeğimin en sevdiği oyuncaklar: Aldığımız pahalı oyuncak: 2 dakika. Oyuncağın kutusu: 45 dakika. Televizyon kumandası: sonsuza kadar."
+SÖZ: 2027-01-02 POST seçenek "Oğluma küçük bir not: Bir gün 'Anne, bırak ben yaparım' diyeceksin. O güne kadar her düğmeni ben ilikleyeceğim, her kaşığını ben tutacağım. Acelemiz yok."
