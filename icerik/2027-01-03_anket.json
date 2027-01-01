@@ -1,0 +1,1 @@
+{"ad": "story_1300_anket", "seri": "ANKET · HANGİSİ DÖNER?", "tema": "koyu", "hesap": "sqlogreniyorum", "slaytlar": [{"tip": "kapak", "ust": "urun(ad, stok, fiyat): INSERT INTO urun (ad, fiyat) VALUES ('Makas', 15); Stok ne olur?", "baslik": "Sence?", "secenekler": ["NULL", "0"], "cevap_notu": "Cevap 21:00'de."}]}

@@ -134,3 +134,5 @@ QWERTY Sholes 1870ler (2026-11-08)
 2027-01-01 09:00 günaydın: SQL Server ilk sürümü 1989, OS/2 için, Sybase ve Ashton-Tate ortaklığı; mini soru NULL kargoyu 0 sayan → COALESCE(kargo, 0) (A) — kaynak: Microsoft, Wikipedia
 2027-01-01 10:15 özel gün: Yeni yıl, INSERT INTO hedefler VALUES ('SQL'); birlikte öğrenecek arkadaşını etiketle
 2027-01-01 23:00 iyi geceler: Spotify adı Daniel Ek'in ortağı Lorentzon'u yanlış duymasından, 'spot + identify' sonradan — kaynak: Spotify, Wikipedia
+2027-01-03 09:00 günaydın: R dili adı Ross Ihaka & Robert Gentleman baş harfleri, Auckland Üniversitesi 1990'lar başı; mini soru yeni satır ekleyen → INSERT (A) — kaynak: R Project, Wikipedia
+2027-01-03 23:00 iyi geceler: Nokia 1865 Fredrik Idestam kâğıt hamuru fabrikası, ad Nokia kasabasından — kaynak: Nokia, Wikipedia

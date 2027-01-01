@@ -1,0 +1,7 @@
+YANLIŞ sütunsuz INSERT → Kalem: [('Kalem', 40, 12)]
+Sütun sırası: ['ad', 'stok', 'fiyat']
+Kasa: 3 kalem = 36 TL
+Tablo: [('Defter', 25, 60), ('Silgi', 80, 15), ('Cetvel', 30, 35), ('Kalem', 40, 12)]
+DOĞRU sütun listeli → Kalem: [('Kalem', 12, 40)]
+Anket stok: [(None, 1)]
+12/30 ön: WHERE ad = 'Ayşe' etkilenen: 3
