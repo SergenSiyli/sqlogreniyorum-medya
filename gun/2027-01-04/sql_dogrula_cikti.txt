@@ -1,0 +1,9 @@
+YANLIŞ WHERE ad = 'Ayşe' → değişen satır: 3
+Tablo: [(1, 'Ayşe', 'Ankara', 0), (2, 'Mehmet', 'İzmir', 1), (3, 'Ayşe', 'İstanbul', 0), (4, 'Can', 'Bursa', 1), (5, 'Ayşe', 'İzmir', 0), (6, 'Ece', 'Antalya', 1)]
+Aktif kalan: 3
+SELECT id, sehir … WHERE ad = 'Ayşe': [(1, 'Ankara'), (3, 'İstanbul'), (5, 'İzmir')]
+DOĞRU WHERE id = 1 → değişen satır: 1 [(1, 'Ayşe', 'Ankara', 0)]
+Anket WHERE id = 7 → hata yok, değişen: 0
+PK tekrar reddedildi: UNIQUE constraint failed: musteri.id
+13/30 ön YANLIŞ stok = 10 → Defter stok: 10
+13/30 ön DOĞRU stok = stok - 10 → Defter stok: 50
