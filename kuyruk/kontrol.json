@@ -1,16 +1,16 @@
 {
- "zaman": "2027-01-02T07:34:19+03:00",
+ "zaman": "2027-01-02T21:49:16+03:00",
  "anahtar_turu": "facebook",
  "anahtar_uzunlugu": 259,
  "hesap": {
   "id": "17841460768999553",
-  "media_count": 157,
+  "media_count": 158,
   "username": "sqlogreniyorum"
  },
  "kota": {
   "data": [
    {
-    "quota_usage": 7,
+    "quota_usage": 6,
     "config": {
      "quota_total": 100,
      "quota_duration": 86400
@@ -20,12 +20,12 @@
  },
  "durum": "ok",
  "medya": {
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_0900_gunaydin_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_1300_anket_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/reel_30_sql_hatasi_10_telefon_ayni_numara.mp4": "video/mp4",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_1805_duyuru_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_2100_cevap_kart_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/story_2300_iyigeceler_v5.png": "image/png",
-  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@4e3246f9d6677f69562843cb9c590cbdeba5cc0c/gun/2027-01-02/reel_30_sql_hatasi_10_telefon_ayni_numara_kapak.png": "image/png"
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/story_0900_gunaydin_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/story_1300_anket_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/reel_30_sql_hatasi_12_ayse_3_kisi.mp4": "video/mp4",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/reel_30_sql_hatasi_12_ayse_3_kisi_kapak.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/story_1805_duyuru_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/story_2100_cevap_kart_v5.png": "image/png",
+  "https://cdn.jsdelivr.net/gh/SergenSiyli/sqlogreniyorum-medya@98ad6f3fa9572e82d31a070cef939ca63e787a0c/gun/2027-01-04/story_2300_iyigeceler_v5.png": "image/png"
  }
 }
