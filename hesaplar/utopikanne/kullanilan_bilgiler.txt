@@ -642,3 +642,15 @@ SÖZ: 2027-01-01 POST seçenek "Kendime küçük bir not: Bu yıl da her şeyi y
 SÖZ: 2027-01-02 POST seçenek "Hamile arkadaşıma küçük bir not: Doğumdan sonra gece 3'te uyanık kalırsan, bil ki yalnız değilsin. Bana yaz. Nasılsa ben de uyanığım."
 SÖZ: 2027-01-02 POST seçenek "Bebeğimin en sevdiği oyuncaklar: Aldığımız pahalı oyuncak: 2 dakika. Oyuncağın kutusu: 45 dakika. Televizyon kumandası: sonsuza kadar."
 SÖZ: 2027-01-02 POST seçenek "Oğluma küçük bir not: Bir gün 'Anne, bırak ben yaparım' diyeceksin. O güne kadar her düğmeni ben ilikleyeceğim, her kaşığını ben tutacağım. Acelemiz yok."
+2027-01-03 günaydın: dünyada her saniye ~4 bebek doğuyor, yılda ~130 milyon — BM Dünya Nüfus Beklentileri 2024
+2027-01-03 hamilelik soru-cevap: bağlar gevşer, ayak kemeri basıklaşır, ayak uzayabilir, bazen kalıcı; ağrı/ani şişlikte ebe/doktor — Cleveland Clinic
+2027-01-03 bebek soru-cevap: kaşığı kendi kullanmayı deneme en geç 18. ay — CDC
+2027-01-03 temizlik soru-cevap: çamaşır makinesi kapağı ve deterjan çekmecesi yıkamadan sonra açık bırakılır (conta küfü/koku) — Which?
+2027-01-03 ek gıda soru-cevap: 6 ayda parmak yiyecek olgun avokado dilimi; bütün üzüm/çiğ havuç boğulma riski — NHS
+2027-01-03 bilgi soru-cevap: ana dil olarak en çok konuşulan dil Mandarin Çincesi; toplamda İngilizce — Ethnologue
+2027-01-03 bilgi kartı: dev pandalar günde 10–16 saat yemek yer, neredeyse tamamı bambu — Smithsonian Ulusal Hayvanat Bahçesi
+2027-01-03 bilgi kartı: uğur böceği tehlikede bacak eklemlerinden kötü tatlı sıvı salar — Britannica
+2027-01-03 iyi geceler (küçük not, özel gün): 4 Ocak Dünya Braille Günü, Louis Braille 4 Ocak 1809 Fransa, alfabeyi 15 yaşında — BM
+SÖZ: 2027-01-03 POST seçenek "Eşime küçük bir not: Bebeğe ninni söylerken sesin hiç güzel değil, biliyorsun. Ama o uyuyor. Ben de her seferinde biraz daha âşık oluyorum."
+SÖZ: 2027-01-03 POST seçenek "Bebeği uyutma aşamaları: Kucakta: uyudu ✔ Koridorda: mışıl mışıl ✔ Yatağa bırakırken: hâlâ uyuyor… Elimi çekince: 'Merhaba anne!'"
+SÖZ: 2027-01-03 POST seçenek "Minik ellerine küçük bir not: Bu kadar küçüksünüz ama bütün günümü siz tutuyorsunuz. Büyürken de arada bir elimi tutun, olur mu?"

@@ -1,0 +1,19 @@
+3 OCAK 2027 PAZAR — HİKÂYE SEÇENEK HAVUZU (beğendiklerini seç, kendi sıranla at; saat yok)
+
+gunaydin.png — Günaydın: dünyada her saniye ~4 bebek doğuyor, yılda ~130 milyon (BM Dünya Nüfus Beklentileri 2024)
+soru_hamilelik.png + cevap_hamilelik.png — Hamilelikte bağlar gevşer, ayak kemeri basıklaşır, ayak uzayabilir (Cleveland Clinic) → Öne çıkan: Hamilelik
+soru_bebek.png + cevap_bebek.png — Kaşığı kendi kullanmayı deneme en geç 18. ay (CDC) → Öne çıkan: Aren
+soru_temizlik.png + cevap_temizlik.png — Çamaşır makinesi kapağı ve deterjan çekmecesi yıkamadan sonra açık kalsın, küf/koku olmaz (Which?) → Öne çıkan: Temizlik
+soru_ekgida.png + cevap_ekgida.png — 6 ayda parmak yiyecek: olgun avokado dilimi; bütün üzüm/çiğ havuç boğulma riski (NHS) → Öne çıkan: Ek Gıda
+soru_bilgi.png + cevap_bilgi.png — Ana dil olarak en çok konuşulan dil Mandarin Çincesi (Ethnologue) → Öne çıkan: Aren (ya da eklemeden)
+bilgi_1.png — Dev pandalar günde 10–16 saat yemek yer (Smithsonian Ulusal Hayvanat Bahçesi)
+bilgi_2.png — Uğur böceği tehlikede bacak eklemlerinden tadı kötü sıvı salar (Britannica)
+iyi_geceler.png — Yarın için küçük not: 4 Ocak Dünya Braille Günü, Louis Braille 1809 Fransa (BM)
+
+Soru görsellerinin altı boş: anket/çıkartmanı oraya ekle.
+
+POST SEÇENEKLERİ (Pazar = boş gün; bunlar saklanır, Pazartesi ya da sonraki post gününde kullanılabilir):
+secenek_A.png — Eşime küçük bir not: "Ninni söylerken sesin hiç güzel değil… Ama o uyuyor, ben de her seferinde biraz daha âşık oluyorum." (ETİKETLETİR + tatlı mizah)
+secenek_B.png — Bebeği uyutma aşamaları: kucakta ✔, koridorda ✔, yatağa bırakırken… elimi çekince "Merhaba anne!" (MİZAH)
+secenek_C.png — Minik ellerine küçük bir not: "Büyürken de arada bir elimi tutun, olur mu?" (DUYGUSAL, anneye gönder)
+Açıklamalar, etiketler, sabit yorumlar: post_aciklama.txt
